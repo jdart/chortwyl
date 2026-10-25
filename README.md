@@ -1,6 +1,6 @@
 # Chortwyl keyboard hardware
 
-A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Earlier workspace experiments are retained locally, outside Git.
+A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Earlier scripts and notes remain local, outside Git; obsolete geometry snapshots were removed during disk cleanup.
 
 ## Start here
 
