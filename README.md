@@ -1,6 +1,6 @@
 # Chortwyl keyboard hardware
 
-A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Earlier scripts and notes remain local, outside Git; obsolete geometry snapshots were removed during disk cleanup.
+A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Legacy scripts, references and notes are grouped under ignored `local-archive/legacy-workspace/`; obsolete geometry snapshots were removed during disk cleanup.
 
 ## Start here
 
@@ -18,7 +18,7 @@ A custom unibody keyboard enclosure, maintained in FreeCAD. This repository star
 
 **Requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
 
-Firmware has its own repository: [chortwyl-zmk-config](https://github.com/jdart/chortwyl-zmk-config). It is not duplicated here.
+Firmware is checked out separately at sibling `../chortwyl-zmk-config/` and has its own repository: [chortwyl-zmk-config](https://github.com/jdart/chortwyl-zmk-config). It is not duplicated here.
 
 ## Downloads
 
@@ -34,3 +34,11 @@ python3 scripts/package_print_set.py
 The first checks exact imported-baseline hashes, not CAD validity. The second makes `dist/chortwyl-print-set.zip` from the current tracked print files. Neither requires FreeCAD. See `docs/workflow.md` for geometry checks.
 
 No license is granted by this initial private import. Review third-party design provenance before publishing or selecting a license.
+
+## Local folders outside version control
+
+- `dist/`: generated print/STEP bundles and the current Fiverr handoff ZIP.
+- `local-archive/`: two MCU recovery ZIPs, cleanup logs and `legacy-workspace/` for old references, layouts and experimental scripts.
+- The sibling `../modeling/` folder contains unrelated modeling projects.
+
+There are no active `exports/`, `reference/`, `src/`, `config/`, `tools/`, `handoff/` or `firmware/` folders at this repository root. Their former contents were either archived or moved to the separate firmware checkout.

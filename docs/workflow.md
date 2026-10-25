@@ -8,7 +8,7 @@ The requirements brief describes the downloadable handoff bundle's numbered fold
 
 Current STLs are tracked for convenient access. After a geometry change, export the affected parts and commit them with the CAD change once checked. STEP and large handoff/ZIP snapshots belong in GitHub Releases, not every commit. Preserve native assembly coordinates for STEP and document each STL's print orientation.
 
-The initial baseline was copied exactly from the former `exports/keyboard-current` production set. Roughly 585 experimental tool scripts, notes, other projects and firmware remain local and ignored. On 25 October 2026, obsolete keyboard geometry, slicer projects and large mesh data files were removed at the owner's request to recover disk space. Two verified recovery bundles remain in ignored `local-archive/`: `Keyboard-before-MCU-relocation-r172.zip` and `Original-printed-case-MCU-repair.zip`. The former is the complete matched pre-relocation case; its keypad predates the current 20 mm insert. These are fallbacks, not the current production source. The removal log is retained beside them. The root ignore rules are an explicit allowlist; deliberately add a new top-level directory before expecting Git to track it.
+The initial baseline was copied exactly from the former `exports/keyboard-current` production set. Legacy keyboard scripts, references, layout source/configuration and handoff notes are now grouped in ignored `local-archive/legacy-workspace/`. Unrelated modeling projects are in sibling `../modeling/`; the separate firmware checkout is at `../chortwyl-zmk-config/`. On 25 October 2026, obsolete keyboard geometry, slicer projects and large mesh data files were removed at the owner's request to recover disk space. Two verified recovery bundles remain in ignored `local-archive/`: `Keyboard-before-MCU-relocation-r172.zip` and `Original-printed-case-MCU-repair.zip`. The former is the complete matched pre-relocation case; its keypad predates the current 20 mm insert. These are fallbacks, not the current production source. The removal log is retained beside them. The root ignore rules are an explicit allowlist; deliberately add a new top-level directory before expecting Git to track it.
 
 ## Each accepted change
 
@@ -29,4 +29,4 @@ Keep trials in an ignored local directory or a disposable branch. Merge useful r
 
 ## Firmware
 
-Develop firmware in https://github.com/jdart/chortwyl-zmk-config. Record a specific firmware commit in build notes when needed; do not vendor its build caches into this hardware repository.
+Develop firmware in the separate sibling checkout `../chortwyl-zmk-config/`, backed by https://github.com/jdart/chortwyl-zmk-config. Record a specific firmware commit in build notes when needed; do not vendor its build caches into this hardware repository.
