@@ -1,0 +1,20 @@
+# Design status
+
+## Imported baseline: r176
+
+- Current shells, covers, 20 mm pitch center keypad, battery carrier and three MCU retention parts.
+- MCU mount is shifted 10 mm outward, with matching right-shell anchors and USB opening. Use this matched set; it does not fit the original shell's MCU interface.
+- Recessed, through-hole seam inserts and accepted thumb-junction geometry are included on corresponding halves.
+- The 20 mm center keypad fit is physically confirmed. A seam coupon fit was confirmed; the final complete assembly is not thereby validated.
+- The thumb coupon's slicer preview was accepted. This is not a physical print result.
+- The offset MCU mount and actual wired-board assembly still need physical fit testing.
+
+## Requested work
+
+The requirements in `requirements/` describe future refinement, not completed CAD. These include underside continuity and support access, removing unintended fins/protrusions, improving palm/outer-shell transitions, a keywell chamfer, less vertical thumb-surround walls, and a slight forward slope of the center keypad. Keep established main keywell/thumb-key/palm positions and generous service space.
+
+## Geometry limits
+
+The source contains hidden historical features and overlapping construction solids. This import preserves them; it is not a clean parametric rebuild. STL shells must remain single slicer objects containing their source components. Native coordinates describe assembly alignment; individual STL print placements differ. Clearance guides do not fully describe actual solder, wires or tools.
+
+The baseline manifest proves file identity only. Check actual slicing and physical fit before committing to a complete print.

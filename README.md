@@ -1,0 +1,36 @@
+# Chortwyl keyboard hardware
+
+A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Earlier workspace experiments are retained locally, outside Git.
+
+## Start here
+
+| Path | Purpose |
+| --- | --- |
+| `cad/Keyboard.FCStd` | Authoritative editable assembly; useful source history remains inside the file |
+| `cad/reference/` | Modeled clearance guides, **not manufacturing parts** |
+| `print/stl/` | Nine current printable parts, separately placed for printing, in millimeters |
+| `docs/requirements/` | CAD designer brief in Word and plain text |
+| `docs/photos/` | Nine reference photographs and their index |
+| `docs/design-status.md` | Baseline, pending changes and validation limits |
+| `docs/assembly.md` | Hardware and print notes |
+| `docs/workflow.md` | How to edit, validate, commit and publish |
+| `baseline-manifest.json` | Checksums identifying the imported CAD/STL baseline |
+
+**Requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
+
+Firmware has its own repository: [chortwyl-zmk-config](https://github.com/jdart/chortwyl-zmk-config). It is not duplicated here.
+
+## Downloads
+
+Use GitHub Releases for the STEP exchange files and complete CAD-designer handoff bundle. Use the native FreeCAD model for continued editing; STL is manufacturing output. Released snapshots remain fixed as development continues.
+
+## Quick checks
+
+```sh
+python3 scripts/check_baseline.py
+python3 scripts/package_print_set.py
+```
+
+The first checks exact imported-baseline hashes, not CAD validity. The second makes `dist/chortwyl-print-set.zip` from the current tracked print files. Neither requires FreeCAD. See `docs/workflow.md` for geometry checks.
+
+No license is granted by this initial private import. Review third-party design provenance before publishing or selecting a license.

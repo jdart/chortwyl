@@ -1,0 +1,37 @@
+P01_Underside_void_and_palm_recess.jpg
+Underside void and palm recess
+Close the gap beneath the short wall where it fails to meet the shell. Review the wall and bottom-cover lip overhang. Level the recessed palm underside to the intended surrounding bed-contact plane.
+
+P02_Underside_overhang_and_fins.jpg
+Overhang and unintended fins
+Review the broad internal wall and lip transition for supports trapped on permanent geometry. Remove the two small unintended fins on the underside near the thumb PCBs.
+
+P03_Palm_insert_context.jpg
+Palm insert context
+Reference view of the palm insert, surrounding rim and adjacent flat surface. Improve the fillet-to-flat transition without changing the working insert seating dimensions.
+
+P04_Thumb_keypad_shell_junction.jpg
+Thumb and center keypad junction
+Remove the unwanted protrusion beside the thumb opening. Blend the convergence of the thumb surround, center-keypad slope and outer shell into a cohesive transition. Preserve the removable keypad interface.
+
+P05_Rear_thumb_wall_transition.jpg
+Rear thumb wall transition
+Improve the abrupt wedge and pinched junction where the wall behind the thumb keys meets the adjacent keywell surface. Preserve switch positions and full keycap travel.
+
+P06_Palm_rim_hole_and_blend.jpg
+Palm rim hole and surface transition
+Fill the literal narrow hole beside the palm rim with adequately thick connected stock. Smooth its transition into the adjoining keywell surround while preserving palm fit.
+
+P07_Thumb_palm_outer_wall_blend.jpg
+Thumb palm and outer wall junction
+Replace the clunky convergence and pinched valley with a more organic blend. Locally lowering the outer wall is an option to investigate, not a required dimension change.
+
+P08_Palm_rim_hole_duplicate.jpg
+Second view of the same palm hole
+Duplicate evidence for P06. This is not an additional hole or separate scope item.
+
+P09_Thumb_rear_clearance.jpg
+Thumb key rear clearance
+Make the walls behind the thumb keys less vertical by sloping them away from the keycap area. Preserve switch positions and verify keycap travel, PCB and wiring clearance, and adequate wall thickness.
+
+Photos are original unmarked images; captions record the owner's marked-up explanations.

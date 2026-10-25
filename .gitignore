@@ -1,0 +1,18 @@
+# Curated repository: the rest of this mixed-project workspace stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/baseline-manifest.json
+!/cad/
+!/print/
+!/docs/
+!/scripts/
+!/AGENTS.md
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+**/*.FCStd1
+**/*.FCStd2
+**/*.FCBak
+**/*.log

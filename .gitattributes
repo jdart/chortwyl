@@ -1,0 +1,6 @@
+* text=auto
+*.FCStd binary
+*.stl binary
+*.docx binary
+*.jpg binary
+*.step binary

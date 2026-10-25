@@ -1,0 +1,130 @@
+Owner instructions for a CAD designer | 24 October 2026 | Production baseline r176
+
+I have a working printed keyboard prototype and want the enclosure refined for FDM printability, sound connections and more cohesive surfaces. Please work from the supplied current model and preserve the established keyboard layout and working interfaces. The requested areas are illustrated in the numbered photo references later in this document. I want to continue modifying the model in FreeCAD after this work.
+
+
+Software and future editing
+
+
+Work directly in FreeCAD. The primary deliverable must be a well-organized, editable .FCStd project with meaningful feature names, usable sketches and feature history for the new or reworked geometry, and no missing external dependencies. Preserve useful existing source features and explain how to make later edits. A STEP import saved as .FCStd, or a collection of opaque replacement solids alone, does not satisfy this requirement. Supply STEP and STL files as secondary exchange and manufacturing exports. Record the FreeCAD version and any required add-ons, and confirm that I can open and edit the project in FreeCAD.
+
+
+Files to start from
+
+
+- 02_FreeCAD contains the full r176 source with historical features and a production-only snapshot for navigating the current parts. Hidden history and clearance references are not additional parts to manufacture.
+
+- 03_STEP contains neutral native-coordinate assembly and part exports. Shells preserve overlapping construction solids rather than forcing an unreliable global union. Resolve or organize these as needed for a clean CAD deliverable.
+
+- 04_STL contains the current print exports. STL is tessellated reference and manufacturing output, not the editing master. These parts have separate print-placement transforms; use FreeCAD or STEP for assembled alignment. All dimensions are millimeters.
+
+- 05_Photos contains numbered original photos of an earlier print. Captions and the photo index record my marked-up instructions.
+
+
+Main constraints
+
+
+I am open to design suggestions and alternative approaches that improve appearance, printability or serviceability. Keep the keywells, thumb keys and palm rests in their existing positions, and retain generous usable space inside for hands, tools, soldering, wiring and maintenance. Please present suggestions that go beyond the listed changes for review before implementing them.
+
+Preserve main switch locations, angles, mounting-hole fit and full keycap travel. Preserve the palm insert seating and fit, bottom-cover mounting and fit, and removable center-keypad interface, except for the forward slope requested below. Changes to these interfaces, or to switch layout or electronics location, require agreement before implementation.
+
+
+
+Required enclosure improvements
+
+
+
+Underside continuity and printability
+
+
+- P01: close the underside void at the short wall and top-shell junction with a real, adequately thick connection. Audit similar thin, edge-only or disconnected junctions throughout both halves.
+
+- P01 and P02: simplify underside nooks, narrow recesses and wall-to-cover-lip transitions that need supports which are awkward to remove. Close or reshape these pockets where feasible, retaining cover clearance and locating features. Do not bulk-fill usable electronics space or encroach on soldering access, PCB removal, wire routing, wire bends or tool clearance. Preserve room to assemble and service the wired keyboard.
+
+- P02: remove the two unintended thin fins near the underside thumb PCB area. Remove comparable stray fins and protrusions elsewhere.
+
+- P01: level the recessed palm-rest underside flush with the surrounding intended bed-contact plane. Preserve bottom-cover fit and palm seating.
+
+
+Palm and shell surface integration
+
+
+- Add a chamfer around the keywell perimeter to soften the tall, square transition into the surrounding case, particularly below the bottom row. Propose the chamfer width for review. Preserve keywell and switch positions, full keycap travel, PCB and wiring clearance, and adequate wall thickness.
+
+- P03: blend the palm-surround fillet into the neighboring flat area without an abrupt ridge or kink. Preserve palm opening and seating dimensions.
+
+- P06 and duplicate P08: fill the actual hole beside the palm rim and improve the clunky transition into the neighboring keywell surround. Maintain printable stock through the junction.
+
+- P07: make the thumb-surround, palm-rim and outer-wall junction more cohesive and organic. Explore a locally shorter outer wall if it improves the blend without compromising fit, wall thickness or clearance.
+
+
+Center keypad angle
+
+
+- Give the center 3x3 keypad a slight forward slope, with its front edge lower than its rear edge toward the user/palm rests. Propose a subtle angle for review. Retain the 20 mm switch spacing, removable mounting, keycap travel and PCB/wiring clearance; adapt the panel supports and surrounding transition as needed.
+
+
+Thumb surround and clearance
+
+
+- P04: remove the unwanted protrusion beside the thumb opening and blend the thumb surround, keypad slope and outer shell without a pinched convergence.
+
+- P05: improve the abrupt wedge where the rear thumb wall meets the adjacent keywell surface.
+
+- Make the walls around the thumb keys, particularly behind them, less vertical by sloping them away from the keycap area. Keep switch positions unchanged. Verify full keycap travel, PCB and wiring clearance, adequate wall thickness and support-removal access.
+
+These photos illustrate both real holes and surface-shape issues. Ordinary FDM layer lines are not themselves a CAD defect; the requested surface work concerns abrupt geometry, ridges, valleys and unwanted protrusions.
+
+
+
+Delivery and acceptance
+
+
+
+Required deliverables
+
+
+- A native FreeCAD .FCStd project as the primary editing master, with meaningful names, usable sketches and feature history for new or reworked geometry, and no missing external dependencies. Include the FreeCAD version, required add-ons and brief editing instructions. A STEP import merely saved as .FCStd is insufficient. Supply assembly and individual-part STEP exports and fresh STL files as secondary deliverables.
+
+- Clear part names, millimeter units, assembly coordinates, print-placement notes and an explanation of which dimensions/features can be edited later in FreeCAD. Record any limits of imported-feature editing.
+
+- A short change log mapping each numbered photo request to the change made or the reason it was not feasible. Apply corresponding changes to both keyboard halves where appropriate, preserving intentional asymmetry for electronics and fasteners.
+
+
+Acceptance checks
+
+
+- Open the delivered STEP and FreeCAD files in FreeCAD; verify closed manufactured solids, units, alignment and named parts. Eliminate unintended voids, fins and edge-only load-bearing joins. Document intentional openings and any retained separate overlapping bodies.
+
+- Verify switch fit and full keycap travel, palm seating, bottom-cover fit, keypad mounting, hardware envelopes and assembly/removal paths. Keep PCB/component/solder/wire space clear; supplied clearance envelopes are modeled assumptions, not a complete measurement of actual wiring.
+
+- Slice both halves cleanly in OrcaSlicer or a comparable slicer such as Bambu Studio or PrusaSlicer. Supply the project/profile and critical-layer screenshots. Verify continuous intended perimeters, adequate printable wall thickness, and no unintended holes, floating regions, duplicate internal walls or mesh-repair warnings. Supports must be accessible for removal, especially between permanent features. Record nozzle size, layer height and orientation.
+
+Please raise any necessary tradeoff between appearance, printability, strength and the locked interfaces before changing the design. Physical printed fit and strength remain the final check.
+
+
+
+Photo references 1 to 2
+
+
+
+
+Photo references 3 to 4
+
+
+
+
+Photo references 5 to 6
+
+
+
+
+Photo references 7 to 8
+
+
+
+
+Photo reference 9
+
+
+See 05_Photos/Photo_index.txt for the full numbered photo descriptions.
