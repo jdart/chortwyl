@@ -1,0 +1,33 @@
+{
+  "case_source_sha256": "f690a159ee21f7bcdbc68ad4f4d1982a59ddd925f18e43667114a44cc2b2a56f",
+  "native_crop_min_mm": [
+    -7.0,
+    25.0,
+    -2.0
+  ],
+  "native_crop_max_mm": [
+    66.0,
+    96.0,
+    32.0
+  ],
+  "print_translation_from_full_shell_mm": [
+    -33.484195709228516,
+    -184.87111282348633,
+    -0.0
+  ],
+  "dimensions_mm": [
+    72.0,
+    64.51260375976562,
+    34.0
+  ],
+  "retained_components": 7,
+  "closed_float32_components": true,
+  "holder_copies_byte_identical": {
+    "SuperMini-Cradle.stl": "5332ff13e713f169ac63c9617c5c369f005563c44174d47449f16d6739532e52",
+    "SuperMini-USBClamp.stl": "070ac14e52631cdb035f7846ba522651c7c9476f998c07de92ee83a8a4717b6b",
+    "MCU-EndKeeper.stl": "1077ba013284d3f18204b101e319019faacdec3c10056f72cbaced5ca1625ae1"
+  },
+  "no_added_reinforcement_or_mount_redesign": true,
+  "case_coupon_sha256": "3856aa181cb8b390cba6e5e210badc3f60e62d75afcae72ca7f1e344d66c8888",
+  "slicer_and_physical_test": "pending"
+}

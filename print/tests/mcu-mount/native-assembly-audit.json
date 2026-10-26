@@ -1,0 +1,46 @@
+{
+  "native_case_components": 4,
+  "holder_case_overlap_mm3": {
+    "MCUCradle": 0.0,
+    "SuperMiniUSBClamp": 0.0,
+    "MCUEndKeeper": 0.0
+  },
+  "reference_interference_mm3": {
+    "MCUCradle": {
+      "MCUBoardEnvelope": 0.0,
+      "SuperMiniUSBMeasuredFlush": 0.0,
+      "SuperMiniEndComponent": 0.0,
+      "USBCableOvermoldAllowance": 0.0,
+      "SuperMiniRowWiresLeft": 0.0,
+      "SuperMiniRowWiresRight": 0.0,
+      "SuperMiniTopRowWiresLeft": 0.0,
+      "SuperMiniTopRowWiresRight": 0.0,
+      "SuperMiniBatteryWireLeft": 0.0,
+      "SuperMiniBatteryWireRight": 0.0
+    },
+    "SuperMiniUSBClamp": {
+      "MCUBoardEnvelope": 0.0,
+      "SuperMiniUSBMeasuredFlush": 0.0,
+      "SuperMiniEndComponent": 0.0,
+      "USBCableOvermoldAllowance": 0.0,
+      "SuperMiniRowWiresLeft": 0.0,
+      "SuperMiniRowWiresRight": 0.0,
+      "SuperMiniTopRowWiresLeft": 0.0,
+      "SuperMiniTopRowWiresRight": 0.0,
+      "SuperMiniBatteryWireLeft": 0.0,
+      "SuperMiniBatteryWireRight": 0.0
+    },
+    "MCUEndKeeper": {
+      "MCUBoardEnvelope": 0.0,
+      "SuperMiniUSBMeasuredFlush": 0.0,
+      "SuperMiniEndComponent": 0.0,
+      "USBCableOvermoldAllowance": 0.0,
+      "SuperMiniRowWiresLeft": 0.0,
+      "SuperMiniRowWiresRight": 0.0,
+      "SuperMiniTopRowWiresLeft": 0.0,
+      "SuperMiniTopRowWiresRight": 0.0,
+      "SuperMiniBatteryWireLeft": 0.0,
+      "SuperMiniBatteryWireRight": 0.0
+    }
+  }
+}
