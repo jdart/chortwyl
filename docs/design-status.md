@@ -42,3 +42,7 @@ Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller 
 ## Full-footprint silhouette test
 
 `print/tests/palm-lift/Case-half-silhouette-20mm.stl` fills the complete left shell outer XY outline and extrudes it 20 mm vertically, approximately 220.83 x 203.74 x 20 mm overall. Editable extrusion: `cad/tests/Case-half-silhouette.FCStd`. No holes, chamfer or slits. Native and mesh checks pass; slicer and physical results are pending. Material savings depend on slicer settings; this solid extrusion does not reproduce the original wall distribution. Main production files are unchanged.
+
+## Original tray lift reproduced, 26 October 2026
+
+The owner physically printed the original flat-bottom tray with a slicer negative-part crop and reported lifting. This is evidence that the underside recess is not necessary for the problem. Exact material/profile/crop parameters have not been supplied. `print/tests/original-tray/Original-tray-half-one-slit.stl` adds one 1.2 mm vertical slit at the outer/front palm arc, retaining a 1.2 mm bottom bridge and unchanged coordinates/first-layer contact. An unchanged original control is included. The existing slicer crop must be reused; its shape was not inferred from the screenshot. Mesh closure/connectivity checks pass; modified slicing and physical lifting results are pending. Main production geometry is unchanged.
