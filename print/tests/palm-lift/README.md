@@ -1,5 +1,13 @@
 # Palm bed-lift test
 
+## Full case-half silhouette
+
+`Case-half-silhouette-20mm.stl` is the full left case half's outer top-view outline, filled across all internal openings and extruded vertically 20 mm. Dimensions: approximately 220.83 x 203.74 x 20 mm. It has a flat bottom, straight vertical sides, no slits and no chamfer. The footprint remains at 100% scale and the original XY orientation is retained.
+
+The separate native file `cad/tests/Case-half-silhouette.FCStd` has an editable `SilhouetteExtrusion.LengthFwd`. This is a solid model: actual material consumption depends on slicer walls, top/bottom layers and infill. It is not a preconfigured low-material wall-only print. Preview the estimated time and filament before printing and record the chosen settings. Its uniform walls/floor differ from the case, so failure or success does not directly validate the complete shell.
+
+Regenerate the mesh with `python3 scripts/make_case_silhouette_test.py` (numpy/manifold3d), then the native file with FreeCAD's Python running `scripts/make_case_silhouette_freecad.py`. Native solid/volume and exported mesh closure checks pass; slicing and physical results are pending. Production geometry is unchanged.
+
 ## Bottom chamfer experiment
 
 `Palm-lift-test-left-flat-bottom-chamfer-0p5.stl` is a separate flat-bottom coupon with a nominal 0.5 mm x 45-degree chamfer on the outer bottom perimeter and **no slits**. Print in the supplied orientation as one object. Compare against `Palm-lift-test-left-flat-bottom.stl` with identical settings. It retains the same overall dimensions, recess and floor. The bevel removes stock only in the bottom 0.5 mm and slightly reduces first-layer contact; it has not been proven to reduce lifting.

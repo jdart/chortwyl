@@ -38,3 +38,7 @@ Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller 
 ## Palm bottom chamfer experiment
 
 `print/tests/palm-lift/Palm-lift-test-left-flat-bottom-chamfer-0p5.stl` adds a nominal 0.5 mm x 45-degree outer bottom bevel to the flat-bottom coupon without slits. Cuts are confined to the bottom 0.5 mm; the original control is retained. Component closure checks pass; slicing and lifting behavior are pending. This does not change the native case, production shell STLs or bottom plates. A shared assembled shell/plate bevel is not yet implemented.
+
+## Full-footprint silhouette test
+
+`print/tests/palm-lift/Case-half-silhouette-20mm.stl` fills the complete left shell outer XY outline and extrudes it 20 mm vertically, approximately 220.83 x 203.74 x 20 mm overall. Editable extrusion: `cad/tests/Case-half-silhouette.FCStd`. No holes, chamfer or slits. Native and mesh checks pass; slicer and physical results are pending. Material savings depend on slicer settings; this solid extrusion does not reproduce the original wall distribution. Main production files are unchanged.
