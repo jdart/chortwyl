@@ -1,0 +1,35 @@
+{
+  "source_sha256": "220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7",
+  "rear_trimmed": true,
+  "wall_slits": [],
+  "outer_bottom_chamfer_mm": 0.5,
+  "chamfer_angle_deg": 45,
+  "chamfer_removed_volume_mm3": 50.688071125184095,
+  "crop_native_min_mm": [
+    -225.0,
+    -115.0,
+    -2.0
+  ],
+  "crop_native_max_mm": [
+    -90.0,
+    25.0,
+    55.0
+  ],
+  "print_translation_only_mm": [
+    -38.03419494628906,
+    -48.1286735534668,
+    0.0
+  ],
+  "dimensions_mm": [
+    123.16688537597656,
+    113.98322296142578,
+    30.0
+  ],
+  "source_components_retained": 14,
+  "triangles": 44364,
+  "float32_component_manifold_checks_pass": true,
+  "crop_adds_no_geometry_beyond_current_source": true,
+  "slicer_validation": "pending",
+  "physical_print": "pending",
+  "stl_sha256": "1b3f44af0676ce63c635ba79615bcca559fc2662c2774fac863490b516651641"
+}

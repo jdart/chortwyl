@@ -34,3 +34,7 @@ Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller 
 ## Palm wall slit experiment
 
 `print/tests/palm-lift/Palm-lift-test-left-flat-bottom-two-slits.stl` is a separate flat-bottom test with two 1.2 mm vertical slots at the outer/front palm arc, stopping 1.2 mm above the bed. Each cut reaches slightly into the adjoining floor edge. First-layer contact area matches the version without slots. Component closure checks pass; slicing, strength and lifting results are pending. Production case geometry is unchanged by this experiment.
+
+## Palm bottom chamfer experiment
+
+`print/tests/palm-lift/Palm-lift-test-left-flat-bottom-chamfer-0p5.stl` adds a nominal 0.5 mm x 45-degree outer bottom bevel to the flat-bottom coupon without slits. Cuts are confined to the bottom 0.5 mm; the original control is retained. Component closure checks pass; slicing and lifting behavior are pending. This does not change the native case, production shell STLs or bottom plates. A shared assembled shell/plate bevel is not yet implemented.

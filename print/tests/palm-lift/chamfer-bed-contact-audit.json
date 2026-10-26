@@ -1,0 +1,8 @@
+{
+  "bed_plane_area_mm2": {
+    "Palm-lift-test-left-flat-bottom.stl": 10148.615442311975,
+    "Palm-lift-test-left-flat-bottom-chamfer-0p5.stl": 9947.58363713193
+  },
+  "bevel_height_and_width_mm": 0.5,
+  "slicer_and_lifting_results": "pending"
+}

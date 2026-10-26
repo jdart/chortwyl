@@ -1,5 +1,11 @@
 # Palm bed-lift test
 
+## Bottom chamfer experiment
+
+`Palm-lift-test-left-flat-bottom-chamfer-0p5.stl` is a separate flat-bottom coupon with a nominal 0.5 mm x 45-degree chamfer on the outer bottom perimeter and **no slits**. Print in the supplied orientation as one object. Compare against `Palm-lift-test-left-flat-bottom.stl` with identical settings. It retains the same overall dimensions, recess and floor. The bevel removes stock only in the bottom 0.5 mm and slightly reduces first-layer contact; it has not been proven to reduce lifting.
+
+Regenerate with `python3 scripts/make_palm_lift_test.py --trim-rear --bottom-chamfer`. This is a coupon-only change. The full case and bottom covers are unchanged; a continuous assembled case/cover chamfer has not been implemented. Inspect the first few sliced layers to confirm the bevel is represented and record physical results. Component closure checks pass; slicing and physical results are pending.
+
 ## Two-slit wall experiment
 
 `Palm-lift-test-left-flat-bottom-two-slits.stl` adds two 1.2 mm-wide vertical slits on the outer/front arc where lifting was reported. The cuts pass through the wall, extend slightly into the adjoining floor edge, and stop 1.2 mm above the original bed plane, leaving bottom bridges. They are open at the top. The first-layer contact area matches the flat-bottom version without slits. Overall dimensions remain approximately 123 x 114 x 30 mm.
