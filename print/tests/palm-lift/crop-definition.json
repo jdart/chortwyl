@@ -1,8 +1,8 @@
 {
   "source": "print/stl/case/CaseLeft.stl",
-  "source_sha256": "40780a6ac0fd50a4fb744c8fad37d2bcbcb38297455d5b77cc524f02e4e18678",
+  "source_sha256": "220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7",
   "component_triangle_counts": [
-    61656,
+    61894,
     1564,
     12,
     12,

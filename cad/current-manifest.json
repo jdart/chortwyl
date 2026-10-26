@@ -1,0 +1,61 @@
+{
+  "design": "r176 plus flush palm undersides",
+  "date": "2026-10-25",
+  "files": [
+    {
+      "file": "cad/Keyboard.FCStd",
+      "bytes": 16679709,
+      "sha256": "ce35126f75b9d35eb4256185d82a48527d0b20eb3eb532c5d76c8b75e0d6cdc2"
+    },
+    {
+      "file": "cad/reference/Clearance-reference-bodies-NOT-PRINT.FCStd",
+      "bytes": 312455,
+      "sha256": "9f5f97b227a229677ecf9f43054434c06b7a2b729fcf71ecac86d7b9fe24b785"
+    },
+    {
+      "file": "print/stl/case/BottomCoverLeft.stl",
+      "bytes": 1117384,
+      "sha256": "c72291f744398edbf034797e5b4acceb650813e3defc2057a6c91beb7b9a01d3"
+    },
+    {
+      "file": "print/stl/case/BottomCoverRight.stl",
+      "bytes": 1113384,
+      "sha256": "56f2b3ce3d65ffa3a907d58405d591a3cf5567ab03ec16c0885b938fdcd341ba"
+    },
+    {
+      "file": "print/stl/case/CaseLeft.stl",
+      "bytes": 9893384,
+      "sha256": "220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7"
+    },
+    {
+      "file": "print/stl/case/CaseRight.stl",
+      "bytes": 9958384,
+      "sha256": "ab933a7ccb03050c711e2e50238da85633f1912bc1680aa7878f54d9acb0b6da"
+    },
+    {
+      "file": "print/stl/case/CenterKeypadInsert.stl",
+      "bytes": 396884,
+      "sha256": "7e98ef457fc8b14b308780d9222891077681c8e046b2d27ed1c31528517417a6"
+    },
+    {
+      "file": "print/stl/holders/BatteryCarrier.stl",
+      "bytes": 118084,
+      "sha256": "ecec61c94b1c8f1f03edd3f3d6979994ca8862a4b10312b6711dc511f148848f"
+    },
+    {
+      "file": "print/stl/holders/MCU-EndKeeper.stl",
+      "bytes": 116884,
+      "sha256": "1077ba013284d3f18204b101e319019faacdec3c10056f72cbaced5ca1625ae1"
+    },
+    {
+      "file": "print/stl/holders/SuperMini-Cradle.stl",
+      "bytes": 232984,
+      "sha256": "5332ff13e713f169ac63c9617c5c369f005563c44174d47449f16d6739532e52"
+    },
+    {
+      "file": "print/stl/holders/SuperMini-USBClamp.stl",
+      "bytes": 120984,
+      "sha256": "070ac14e52631cdb035f7846ba522651c7c9476f998c07de92ee83a8a4717b6b"
+    }
+  ]
+}

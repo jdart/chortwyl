@@ -1,29 +1,25 @@
-# Left palm bed-lift test
+# Palm bed-lift test
 
-## Trimmed version
+## Files
 
-Use `Palm-lift-test-left-trimmed.stl` for the palm-only version requested after slicer review. It removes the raised rear slope and switch-opening remnants, retaining the complete recess, original floor and rounded outer edge. Approximately 123.17 x 113.98 x 30.00 mm. The crop follows the native palm outline with a 9 mm margin and removes rear stock above native Z28. This produces an artificial flat cut on the rear collar. No new floor or reinforcement was added; print orientation and bed plane are unchanged. Import as one object.
+- **Palm-lift-test-left-flat-bottom.stl**: current smaller test, approximately 123.17 x 113.98 x 30 mm. Raised rear stock and switch remnants removed; original palm recess, floor and rounded outer edge retained, with the underside recess filled flush. This matches the updated production shell.
+- **Palm-lift-test-left-trimmed.stl**: the earlier recessed-underside control, same overall footprint and height. Keep for a direct comparison.
+- **Palm-lift-test-left.stl**: larger crop of the updated filled shell with adjoining rear geometry, approximately 131 x 137 x 50 mm.
 
-Regenerate with `python3 scripts/make_palm_lift_test.py --trim-rear`. `palm-outline.json` records the sampled native reference outline. The untrimmed file remains available for comparison. Removing more adjoining stock further changes contraction loads; neither version is guaranteed to reproduce full-shell lifting. Trimmed component mesh checks pass; slicing and physical print remain pending.
+Print in the supplied orientation as **one object**. Do not split and rearrange overlapping source components. No crop rotates the model or changes the original bed plane. The smaller versions follow the native palm outline with a 9 mm margin and have an artificial rear collar cut at native Z28.
 
-## Original larger crop
+## Test procedure
 
-Print `Palm-lift-test-left.stl` in the orientation supplied. Dimensions are approximately 130.93 x 136.74 x 50.01 mm. This is a cropped copy of the current left shell, retaining the complete palm opening/surround, full-height outer wall and adjacent shell. No floor, reinforcement or anti-warp feature was added. The original bed plane is retained; the mesh was translated in X/Y only.
+Inspect the slice and provide accessible supports where required. To compare the recessed control and flat-bottom variant, keep printer, material, plate preparation, temperatures, cooling, layer/wall/infill settings, supports and brim settings the same. Record any differences from the original full-shell print. The flat-bottom version deliberately increases first-layer contact area by about 6445 mm2.
 
-Import as **one object**. Do not split and rearrange its overlapping source components. Inspect the slice and provide accessible supports where required, as for the full shell. The cut edges and partial key openings are artificial test boundaries, not new case features.
+Watch the outer/front palm edge identified in the owner's photograph. Record whether lifting starts during printing or only after cooling, and the approximate layer/time. After cooling, photograph it against a flat reference and measure the largest gap if practical. Use the same inspection method each time. Save the slicer project/profile. Change one factor at a time in subsequent tests.
 
-## First print: establish a baseline
-
-Use the material, plate, preparation, orientation relative to the printer, layer/wall/infill settings, temperatures, cooling, supports and brim settings from the shell that lifted, as closely as you can reproduce them. Record any differences. Do not introduce several anti-warp changes in this first test.
-
-Watch the outer/front palm edge identified in the owner's photograph. Record whether it starts lifting during printing or only after cooling, and the approximate layer/time. After cooling, photograph the side against a flat reference and measure the largest gap if practical. Use the same inspection method for later tests.
-
-A reduced part changes cooling, adhesion footprint and contraction loads. If it stays flat, that does **not** prove the full shell will stay flat. This is a screening test, not a validated substitute for a full-shell print. The current baseline may also differ from the originally printed shell.
-
-For comparisons, change one factor per test and retain the same crop. Record printer, material, slicer/profile and observed result. A saved slicer project is useful for reproducing the baseline.
+The reduced parts change cooling, adhesion footprint and contraction loads. Staying flat does **not** prove the complete shell will stay flat. These are screening tests, not validated substitutes for a full-shell print.
 
 ## Generation and validation
 
-Run `python3 scripts/make_palm_lift_test.py` from the repository with `numpy` and `manifold3d` installed. The generator checks the source STL checksum, clips each original closed component independently and verifies each float32 exported component. It does not globally merge the shell. `crop-definition.json` records the crop and original component boundaries; `audit.json` records dimensions and checksums. These checks do not establish successful slicing or physical behavior.
+Requires `numpy` and `manifold3d`. Run `python3 scripts/make_palm_lift_test.py --trim-rear` for the flat-bottom smaller test, or omit the flag for the larger crop. The recessed control is retained from the earlier Git revision and is not regenerated from the updated shell.
 
-Slicer validation: pending. Physical print: pending.
+The generator verifies the source checksum, clips original closed components independently, preserves orientation and verifies the exported float32 components. It does not globally unite the shell. `crop-definition.json` and `palm-outline.json` record the boundaries; audits record hashes, dimensions and bed-contact area. Those checks do not establish successful slicing or physical behavior.
+
+Slicer validation: pending. Physical print and lifting result: pending.

@@ -17,7 +17,7 @@ A custom unibody keyboard enclosure, maintained in FreeCAD. This repository star
 | `docs/workflow.md` | How to edit, validate, commit and publish |
 | `baseline-manifest.json` | Checksums identifying the imported CAD/STL baseline |
 
-**Requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
+The palm undersides have been leveled flush with the bed-contact plane on both shells. **Other requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
 
 Firmware is checked out separately at sibling `../chortwyl-zmk-config/` and has its own repository: [chortwyl-zmk-config](https://github.com/jdart/chortwyl-zmk-config). It is not duplicated here.
 
@@ -28,11 +28,11 @@ Use GitHub Releases for the STEP exchange files and complete CAD-designer handof
 ## Quick checks
 
 ```sh
-python3 scripts/check_baseline.py
+python3 scripts/check_current.py
 python3 scripts/package_print_set.py
 ```
 
-The first checks exact imported-baseline hashes, not CAD validity. The second makes `dist/chortwyl-print-set.zip` from the current tracked print files. Neither requires FreeCAD. See `docs/workflow.md` for geometry checks.
+The first checks current CAD/STL hashes, not CAD validity. The frozen r176 import hashes remain in `baseline-manifest.json`. The second makes `dist/chortwyl-print-set.zip` from the current tracked print files. Neither requires FreeCAD. See `docs/workflow.md` for geometry checks.
 
 No license is granted by this initial private import. Review third-party design provenance before publishing or selecting a license.
 

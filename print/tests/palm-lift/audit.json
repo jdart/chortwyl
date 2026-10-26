@@ -1,5 +1,6 @@
 {
-  "source_sha256": "40780a6ac0fd50a4fb744c8fad37d2bcbcb38297455d5b77cc524f02e4e18678",
+  "source_sha256": "220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7",
+  "rear_trimmed": false,
   "crop_native_min_mm": [
     -225.0,
     -115.0,
@@ -21,10 +22,10 @@
     50.0146598815918
   ],
   "source_components_retained": 33,
-  "triangles": 73170,
+  "triangles": 73048,
   "float32_component_manifold_checks_pass": true,
-  "no_added_floor_or_reinforcement": true,
   "slicer_validation": "pending",
   "physical_print": "pending",
-  "stl_sha256": "a9b7530efd1fbf3c632ba8571256c6385a94b5f3012e532666f7ef070cf8379d"
+  "stl_sha256": "ac120b8b84082ea05fccd49f2662bcd5c5273aaa3d5d32ee118bca9cb3ff02df",
+  "crop_adds_no_geometry_beyond_current_source": true
 }

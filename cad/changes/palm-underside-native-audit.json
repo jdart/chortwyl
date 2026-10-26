@@ -1,0 +1,24 @@
+[
+  {
+    "side": "Left",
+    "pocket_depth_mm": 1,
+    "added_volume_mm3": 6444.734377902338,
+    "removed_volume_mm3": 0.0,
+    "bottom_cover_overlap_mm3": 0.0,
+    "native_valid_closed": true,
+    "native_solids_before": 3,
+    "native_solids_after": 4,
+    "native_fill_is_overlapping_construction_solid": true
+  },
+  {
+    "side": "Right",
+    "pocket_depth_mm": 1,
+    "added_volume_mm3": 6444.734377902031,
+    "removed_volume_mm3": 0.0,
+    "bottom_cover_overlap_mm3": 0.0,
+    "native_valid_closed": true,
+    "native_solids_before": 8,
+    "native_solids_after": 9,
+    "native_fill_is_overlapping_construction_solid": true
+  }
+]

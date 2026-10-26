@@ -68,7 +68,7 @@ for s in parts:
     assert q.status() == M.Error.NoError
     chunks.append(a)
 a = np.concatenate(chunks)
-stem = 'Palm-lift-test-left' + ('-trimmed' if args.trim_rear else '')
+stem = 'Palm-lift-test-left' + ('-flat-bottom' if args.trim_rear else '')
 f = out / (stem + '.stl')
 f.write_bytes(b'Left palm lift test; original orientation; component crop'.ljust(80, b'\0') + struct.pack('<I', len(a)) + a.tobytes())
 report = {
@@ -79,9 +79,9 @@ report = {
     'dimensions_mm': np.ptp(a['v'].reshape(-1, 3), axis=0).tolist(),
     'source_components_retained': len(parts), 'triangles': len(a),
     'float32_component_manifold_checks_pass': True,
-    'no_added_floor_or_reinforcement': True,
+    'crop_adds_no_geometry_beyond_current_source': True,
     'slicer_validation': 'pending', 'physical_print': 'pending',
     'stl_sha256': hashlib.sha256(f.read_bytes()).hexdigest(),
 }
-(out / ('audit-trimmed.json' if args.trim_rear else 'audit.json')).write_text(json.dumps(report, indent=2) + '\n')
+(out / ('audit-flat-bottom.json' if args.trim_rear else 'audit.json')).write_text(json.dumps(report, indent=2) + '\n')
 print(json.dumps(report, indent=2))

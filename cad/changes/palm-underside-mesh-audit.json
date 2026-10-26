@@ -1,0 +1,22 @@
+[
+  {
+    "side": "Left",
+    "added_volume_mm3": 6444.734055207936,
+    "outside_fill_region_volume_mm3": 0.0,
+    "old_base_triangles": 61656,
+    "new_base_triangles": 61894,
+    "all_other_chunks_byte_identical": true,
+    "float32_base_mesh_closed": true,
+    "sha256": "220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7"
+  },
+  {
+    "side": "Right",
+    "added_volume_mm3": 6444.7338762455865,
+    "outside_fill_region_volume_mm3": -6.109727032191746e-13,
+    "old_base_triangles": 60794,
+    "new_base_triangles": 61238,
+    "all_other_chunks_byte_identical": true,
+    "float32_base_mesh_closed": true,
+    "sha256": "ab933a7ccb03050c711e2e50238da85633f1912bc1680aa7878f54d9acb0b6da"
+  }
+]

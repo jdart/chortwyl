@@ -23,6 +23,8 @@ Keep trials in an ignored local directory or a disposable branch. Merge useful r
 
 ## Checks and packaging
 
+`python3 scripts/check_current.py` checks the accepted files against `cad/current-manifest.json`; update that manifest deliberately with accepted CAD/STL changes.
+
 `python3 scripts/check_baseline.py` verifies the frozen r176 import hashes. After intentional changes it will report differences; do not overwrite baseline hashes to make a changed model appear unchanged.
 
 `python3 scripts/package_print_set.py` packages the current nine STLs with checksums into ignored `dist/`. It does not regenerate meshes or validate CAD. The historical export scripts depend on intermediate geometry and local paths; they have not been presented as a portable build system. Future export automation must explicitly select production objects and preserve print transforms.
