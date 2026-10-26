@@ -46,3 +46,7 @@ Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller 
 ## Original tray lift reproduced, 26 October 2026
 
 The owner physically printed the original flat-bottom tray with a slicer negative-part crop and reported lifting. This is evidence that the underside recess is not necessary for the problem. Exact material/profile/crop parameters have not been supplied. `print/tests/original-tray/Original-tray-half-one-slit.stl` adds one 1.2 mm vertical slit at the outer/front palm arc, retaining a 1.2 mm bottom bridge and unchanged coordinates/first-layer contact. An unchanged original control is included. The existing slicer crop must be reused; its shape was not inferred from the screenshot. Mesh closure/connectivity checks pass; modified slicing and physical lifting results are pending. Main production geometry is unchanged.
+
+## Original tray slit result and 0.3 mm follow-up
+
+The owner reports the original-tray 1.2 mm slit appears to have prevented lifting in the tested crop. A separate `print/tests/original-tray/Original-tray-half-one-slit-0p3mm.stl` narrows that same slit to 0.3 mm, retaining the centerline, 1.2 mm base bridge, coordinates and bed-contact area. Exported gap and connected-mesh checks pass. Slicing, gap remaining open during printing, and physical lifting behavior for the narrow version are pending. No production geometry change.

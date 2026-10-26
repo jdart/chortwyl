@@ -16,3 +16,11 @@ Use identical printer, filament, plate preparation, wall/infill/top/bottom setti
 The slit model is one connected closed mesh after float32 STL export. Added volume is zero; approximately 96.72 mm3 is removed. First-layer contact area is unchanged. This is geometry verification, not proof of successful slicing or reduced lifting. Physical slit-test result is pending.
 
 Regenerate with `python3 scripts/make_original_tray_slit_test.py` using numpy and manifold3d. The current production native model and print files are not affected.
+
+## Physical result and narrower slit
+
+The owner reports that the 1.2 mm slit appears to have stopped the observed lifting in this test. This is a reported successful trial, not proof across materials/profiles or the current shell.
+
+`Original-tray-half-one-slit-0p3mm.stl` reduces only the slit width to 0.3 mm, keeping its centerline, radial reach, 1.2 mm bottom bridge, placement and first-layer footprint unchanged. Reuse the exact negative crop and print profile. Inspect the sliced toolpaths: if the gap is closed or the printed edges fuse, the intended stress break may no longer be present. Record whether the physical gap remains open and whether lifting recurs. Narrower test result is pending.
+
+Regenerate with `python3 scripts/make_original_tray_slit_test.py --width 0.3`. The original 1.2 mm file is retained for comparison.

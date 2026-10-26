@@ -1,0 +1,31 @@
+{
+  "original_source": "legacy beam-tray-half.stl; tracked control is byte-identical",
+  "control_sha256": "ab41f7cdbefb14c79c5d1e3d619ae9f5179b23e1901f65a288ff6b1c946a9cec",
+  "output_sha256": "89ed40000abea6efc030221d7764cdec18bdfba9fdaea94b886748b885017e53",
+  "slit_min_native_xyz_mm": [
+    304.0,
+    249.85,
+    -1.8
+  ],
+  "slit_box_size_mm": [
+    12.0,
+    0.3,
+    20.0
+  ],
+  "slit_width_mm": 0.3,
+  "bottom_bridge_mm": 1.2,
+  "original_native_bed_z_mm": -3.0,
+  "original_coordinates_preserved": true,
+  "dimensions_mm": [
+    245.51300048828125,
+    207.69944763183594,
+    18.0
+  ],
+  "removed_volume_mm3": 24.19017806049696,
+  "control_bed_contact_area_mm2": 31592.478973508114,
+  "test_bed_contact_area_mm2": 31592.478973508114,
+  "float32_mesh_closed_connected": true,
+  "slicer_negative_crop": "Not reproduced; retain original slicer crop and object transform",
+  "physical_result": "Owner reports 1.2 mm slit prevented observed lifting; narrower slit tests pending",
+  "measured_float32_slot_gap_mm": 0.29998779296875
+}
