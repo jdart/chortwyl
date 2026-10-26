@@ -2,6 +2,10 @@
 
 A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Legacy scripts, references and notes are grouped under ignored `local-archive/legacy-workspace/`; obsolete geometry snapshots were removed during disk cleanup.
 
+## Controlled shell rebuild
+
+For a fresh session continuing the organic shell redesign, read [the rebuild handoff](docs/rebuild-handoff.md). Start with a separate thumb–palm–outer-wall regional prototype; preserve the current case as the baseline. Provide individual files; do not create ZIP archives unless requested.
+
 ## Start here
 
 | Path | Purpose |
@@ -29,10 +33,9 @@ Use GitHub Releases for the STEP exchange files and complete CAD-designer handof
 
 ```sh
 python3 scripts/check_current.py
-python3 scripts/package_print_set.py
 ```
 
-The first checks current CAD/STL hashes, not CAD validity. The frozen r176 import hashes remain in `baseline-manifest.json`. The second makes `dist/chortwyl-print-set.zip` from the current tracked print files. Neither requires FreeCAD. See `docs/workflow.md` for geometry checks.
+This checks current CAD/STL hashes, not CAD validity. The frozen r176 import hashes remain in `baseline-manifest.json`. This check does not require FreeCAD. Packaging scripts are available for explicit archive requests but should not be run by default. See `docs/workflow.md` for geometry checks.
 
 No license is granted by this initial private import. Review third-party design provenance before publishing or selecting a license.
 

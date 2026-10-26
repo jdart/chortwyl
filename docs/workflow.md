@@ -17,7 +17,7 @@ The initial baseline was copied exactly from the former `exports/keyboard-curren
 3. Check affected manufactured solids, fit, assembly/removal paths and mirrored counterparts.
 4. Export affected STLs and inspect critical layers and support access in the slicer. Record what was actually tested in `design-status.md`.
 5. Commit the model, affected print files and explanatory documentation together. A Git commit replaces incrementing checkpoint filenames.
-6. Tag milestones and attach the corresponding STEP/print/handoff bundles to a GitHub Release. Never replace an old release's files silently.
+6. Tag milestones and publish requested individual STEP/STL/native deliverables. Create ZIP bundles only when explicitly requested. Never replace an old release's files silently.
 
 Keep trials in an ignored local directory or a disposable branch. Merge useful results; abandoned trials need not enter the main branch. Native FreeCAD files are binary: compare screenshots/measurements and document changes because ordinary text diffs cannot explain shape changes. No LFS is configured for this small initial baseline; reassess storage as binary history grows.
 
@@ -27,7 +27,7 @@ Keep trials in an ignored local directory or a disposable branch. Merge useful r
 
 `python3 scripts/check_baseline.py` verifies the frozen r176 import hashes. After intentional changes it will report differences; do not overwrite baseline hashes to make a changed model appear unchanged.
 
-`python3 scripts/package_print_set.py` packages the current nine STLs with checksums into ignored `dist/`. It does not regenerate meshes or validate CAD. The historical export scripts depend on intermediate geometry and local paths; they have not been presented as a portable build system. Future export automation must explicitly select production objects and preserve print transforms.
+Only on an explicit ZIP request, `python3 scripts/package_print_set.py` packages the current nine STLs with checksums into ignored `dist/`. It does not regenerate meshes or validate CAD. The historical export scripts depend on intermediate geometry and local paths; they have not been presented as a portable build system. Future export automation must explicitly select production objects and preserve print transforms.
 
 ## Firmware
 

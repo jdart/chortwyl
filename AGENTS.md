@@ -8,3 +8,5 @@
 - The remaining local workspace is an ignored historical archive and includes unrelated projects. Do not delete it or add it wholesale to Git.
 - Do not claim a clean parametric rebuild, successful slicing or physical fit based only on checksums or closed individual solids.
 - Use relative paths in repository documentation and portable scripts.
+- Do not create ZIP archives unless explicitly asked; provide individual files or folder links.
+- For the controlled outer-shell rebuild, read docs/rebuild-handoff.md and keep regional prototypes separate from the production master until accepted.
