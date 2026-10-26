@@ -13,7 +13,9 @@ import manifold3d as M
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--trim-rear', action='store_true', help='Keep palm outline plus 9 mm; remove raised rear stock above native Z28')
+parser.add_argument('--wall-slits', action='store_true', help='Add two 1.2 mm wall slits, leaving a 1.2 mm bottom bridge; requires --trim-rear')
 args = parser.parse_args()
+assert not args.wall_slits or args.trim_rear, '--wall-slits requires --trim-rear'
 root = Path(__file__).resolve().parents[1]
 out = root / 'print/tests/palm-lift'
 meta = json.loads((out / 'crop-definition.json').read_text())
@@ -52,9 +54,32 @@ minima = np.min(np.array([s.bounding_box()[:3] for s in parts]), axis=0)
 # Translation only. Preserve the original bed plane: never lower raised material.
 assert abs(minima[2]) < 1e-4, minima
 translation = (-float(minima[0]), -float(minima[1]), 0.0)
+slits = []
+slit_records = []
+if args.wall_slits:
+    # Place cuts on the front/outside arc identified in the owner's photo.
+    polygon = np.array(outline['native_xy_outline_mm'], dtype=float)
+    center = np.array([-159.55, -55.0])
+    for target in [np.array([-205., -95.]), np.array([-185., -103.])]:
+        boundary = polygon[np.argmin(np.linalg.norm(polygon - target, axis=1))]
+        direction = boundary - center
+        direction /= np.linalg.norm(direction)
+        start = boundary - direction * 2.0
+        angle = float(np.degrees(np.arctan2(direction[1], direction[0])))
+        # 16 mm radial depth spans the rim; 1.2 mm of the original base remains.
+        slot = M.Manifold.cube((16., 1.2, 40.)).translate((0., -.6, 1.2))
+        slot = slot.rotate((0., 0., angle)).translate((float(start[0] + shift[0] + translation[0]), float(start[1] + shift[1] + translation[1]), 0.))
+        slits.append(slot)
+        slit_records.append({'native_inner_end_xy_mm': start.tolist(), 'angle_deg': angle, 'width_mm': 1.2, 'radial_depth_mm': 16., 'bottom_bridge_mm': 1.2})
 chunks = []
 for s in parts:
-    mesh = s.translate(translation).to_mesh64()
+    positioned = s.translate(translation)
+    for slot in slits:
+        positioned = positioned - slot
+    assert positioned.status() == M.Error.NoError
+    if positioned.volume() < 1e-7:
+        continue
+    mesh = positioned.to_mesh64()
     tri = mesh.vert_properties[mesh.tri_verts, :3]
     a = np.zeros(len(tri), dtype=dtype)
     a['v'] = tri
@@ -68,12 +93,13 @@ for s in parts:
     assert q.status() == M.Error.NoError
     chunks.append(a)
 a = np.concatenate(chunks)
-stem = 'Palm-lift-test-left' + ('-flat-bottom' if args.trim_rear else '')
+stem = 'Palm-lift-test-left' + ('-flat-bottom' if args.trim_rear else '') + ('-two-slits' if args.wall_slits else '')
 f = out / (stem + '.stl')
 f.write_bytes(b'Left palm lift test; original orientation; component crop'.ljust(80, b'\0') + struct.pack('<I', len(a)) + a.tobytes())
 report = {
     'source_sha256': meta['source_sha256'],
     'rear_trimmed': args.trim_rear,
+    'wall_slits': slit_records,
     'crop_native_min_mm': low.tolist(), 'crop_native_max_mm': high.tolist(),
     'print_translation_only_mm': list(translation),
     'dimensions_mm': np.ptp(a['v'].reshape(-1, 3), axis=0).tolist(),
@@ -83,5 +109,5 @@ report = {
     'slicer_validation': 'pending', 'physical_print': 'pending',
     'stl_sha256': hashlib.sha256(f.read_bytes()).hexdigest(),
 }
-(out / ('audit-flat-bottom.json' if args.trim_rear else 'audit.json')).write_text(json.dumps(report, indent=2) + '\n')
+(out / ('audit-flat-bottom-two-slits.json' if args.wall_slits else ('audit-flat-bottom.json' if args.trim_rear else 'audit.json'))).write_text(json.dumps(report, indent=2) + '\n')
 print(json.dumps(report, indent=2))

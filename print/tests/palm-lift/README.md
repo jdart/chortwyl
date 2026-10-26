@@ -1,5 +1,13 @@
 # Palm bed-lift test
 
+## Two-slit wall experiment
+
+`Palm-lift-test-left-flat-bottom-two-slits.stl` adds two 1.2 mm-wide vertical slits on the outer/front arc where lifting was reported. The cuts pass through the wall, extend slightly into the adjoining floor edge, and stop 1.2 mm above the original bed plane, leaving bottom bridges. They are open at the top. The first-layer contact area matches the flat-bottom version without slits. Overall dimensions remain approximately 123 x 114 x 30 mm.
+
+Compare this against `Palm-lift-test-left-flat-bottom.stl` using identical print settings. Inspect that the slicer leaves both slots open above the bridges; do not add support inside them. Record lifting as described below. These are only test-piece cuts; the native case and production shells have not received slits. Neither reduced lifting nor strength is established yet.
+
+Regenerate with `python3 scripts/make_palm_lift_test.py --trim-rear --wall-slits`.
+
 ## Files
 
 - **Palm-lift-test-left-flat-bottom.stl**: current smaller test, approximately 123.17 x 113.98 x 30 mm. Raised rear stock and switch remnants removed; original palm recess, floor and rounded outer edge retained, with the underside recess filled flush. This matches the updated production shell.
