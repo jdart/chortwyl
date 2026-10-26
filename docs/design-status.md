@@ -22,3 +22,5 @@ The baseline manifest proves file identity only. Check actual slicing and physic
 ## Palm lifting test
 
 `print/tests/palm-lift/Palm-lift-test-left.stl` is an unchanged-geometry crop retaining the complete left palm surround, outer wall height and some adjoining shell, in the original print orientation. Approximately 131 x 137 x 50 mm. Exported component closure checks pass; slicer validation and physical test are pending. The crop changes thermal/mechanical behavior, so a flat coupon does not establish that the complete shell will stay flat. See the test README for baseline recording.
+
+After slicer review, a palm-only variant was added: `print/tests/palm-lift/Palm-lift-test-left-trimmed.stl`, approximately 123 x 114 x 30 mm. The rear slope and switch remnants are removed; the original recess/floor and rounded outer edge remain. It has an artificial rear collar cut and is a further-reduced thermal test. Component checks pass; slicing and physical results are pending. The main case is unchanged.

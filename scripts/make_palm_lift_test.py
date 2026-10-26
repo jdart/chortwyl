@@ -4,12 +4,16 @@ Requires numpy and manifold3d. Run from any directory. Component boundaries
 and source checksum are pinned in the test's crop definition.
 """
 from pathlib import Path
+import argparse
 import hashlib
 import json
 import struct
 import numpy as np
 import manifold3d as M
 
+parser = argparse.ArgumentParser()
+parser.add_argument('--trim-rear', action='store_true', help='Keep palm outline plus 9 mm; remove raised rear stock above native Z28')
+args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 out = root / 'print/tests/palm-lift'
 meta = json.loads((out / 'crop-definition.json').read_text())
@@ -22,6 +26,15 @@ low = np.array(meta['native_crop_min'], dtype=float)
 high = np.array(meta['native_crop_max'], dtype=float)
 shift = np.array(meta['native_to_print_translation_mm'], dtype=float)
 tool = M.Manifold.cube(tuple(high - low)).translate(tuple(low + shift))
+if args.trim_rear:
+    outline = json.loads((out / 'palm-outline.json').read_text())
+    polygon = np.array(outline['native_xy_outline_mm'], dtype=float)
+    area2 = np.sum(polygon[:, 0] * np.roll(polygon[:, 1], -1) - polygon[:, 1] * np.roll(polygon[:, 0], -1))
+    if area2 < 0:
+        polygon = polygon[::-1]
+    footprint = M.CrossSection([polygon]).offset(outline['outer_margin_mm'], circular_segments=128)
+    trim = footprint.extrude(outline['native_top_limit_mm'] - low[2]).translate((shift[0], shift[1], low[2] + shift[2]))
+    tool = tool ^ trim
 offset = 84
 parts = []
 for num in sizes:
@@ -55,10 +68,12 @@ for s in parts:
     assert q.status() == M.Error.NoError
     chunks.append(a)
 a = np.concatenate(chunks)
-f = out / 'Palm-lift-test-left.stl'
+stem = 'Palm-lift-test-left' + ('-trimmed' if args.trim_rear else '')
+f = out / (stem + '.stl')
 f.write_bytes(b'Left palm lift test; original orientation; component crop'.ljust(80, b'\0') + struct.pack('<I', len(a)) + a.tobytes())
 report = {
     'source_sha256': meta['source_sha256'],
+    'rear_trimmed': args.trim_rear,
     'crop_native_min_mm': low.tolist(), 'crop_native_max_mm': high.tolist(),
     'print_translation_only_mm': list(translation),
     'dimensions_mm': np.ptp(a['v'].reshape(-1, 3), axis=0).tolist(),
@@ -68,5 +83,5 @@ report = {
     'slicer_validation': 'pending', 'physical_print': 'pending',
     'stl_sha256': hashlib.sha256(f.read_bytes()).hexdigest(),
 }
-(out / 'audit.json').write_text(json.dumps(report, indent=2) + '\n')
+(out / ('audit-trimmed.json' if args.trim_rear else 'audit.json')).write_text(json.dumps(report, indent=2) + '\n')
 print(json.dumps(report, indent=2))

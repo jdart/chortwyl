@@ -1,5 +1,13 @@
 # Left palm bed-lift test
 
+## Trimmed version
+
+Use `Palm-lift-test-left-trimmed.stl` for the palm-only version requested after slicer review. It removes the raised rear slope and switch-opening remnants, retaining the complete recess, original floor and rounded outer edge. Approximately 123.17 x 113.98 x 30.00 mm. The crop follows the native palm outline with a 9 mm margin and removes rear stock above native Z28. This produces an artificial flat cut on the rear collar. No new floor or reinforcement was added; print orientation and bed plane are unchanged. Import as one object.
+
+Regenerate with `python3 scripts/make_palm_lift_test.py --trim-rear`. `palm-outline.json` records the sampled native reference outline. The untrimmed file remains available for comparison. Removing more adjoining stock further changes contraction loads; neither version is guaranteed to reproduce full-shell lifting. Trimmed component mesh checks pass; slicing and physical print remain pending.
+
+## Original larger crop
+
 Print `Palm-lift-test-left.stl` in the orientation supplied. Dimensions are approximately 130.93 x 136.74 x 50.01 mm. This is a cropped copy of the current left shell, retaining the complete palm opening/surround, full-height outer wall and adjacent shell. No floor, reinforcement or anti-warp feature was added. The original bed plane is retained; the mesh was translated in X/Y only.
 
 Import as **one object**. Do not split and rearrange its overlapping source components. Inspect the slice and provide accessible supports where required, as for the full shell. The cut edges and partial key openings are artificial test boundaries, not new case features.
