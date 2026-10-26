@@ -9,6 +9,7 @@ A custom unibody keyboard enclosure, maintained in FreeCAD. This repository star
 | `cad/Keyboard.FCStd` | Authoritative editable assembly; useful source history remains inside the file |
 | `cad/reference/` | Modeled clearance guides, **not manufacturing parts** |
 | `print/stl/` | Nine current printable parts, separately placed for printing, in millimeters |
+| `print/tests/` | Separate test pieces, including the left palm bed-lift test |
 | `docs/requirements/` | CAD designer brief in Word and plain text |
 | `docs/photos/` | Nine reference photographs and their index |
 | `docs/design-status.md` | Baseline, pending changes and validation limits |

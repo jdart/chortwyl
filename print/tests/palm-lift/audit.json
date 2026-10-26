@@ -1,0 +1,30 @@
+{
+  "source_sha256": "40780a6ac0fd50a4fb744c8fad37d2bcbcb38297455d5b77cc524f02e4e18678",
+  "crop_native_min_mm": [
+    -225.0,
+    -115.0,
+    -2.0
+  ],
+  "crop_native_max_mm": [
+    -90.0,
+    25.0,
+    55.0
+  ],
+  "print_translation_only_mm": [
+    -38.03419494628906,
+    -48.1286735534668,
+    0.0
+  ],
+  "dimensions_mm": [
+    130.93161010742188,
+    136.74264526367188,
+    50.0146598815918
+  ],
+  "source_components_retained": 33,
+  "triangles": 73170,
+  "float32_component_manifold_checks_pass": true,
+  "no_added_floor_or_reinforcement": true,
+  "slicer_validation": "pending",
+  "physical_print": "pending",
+  "stl_sha256": "a9b7530efd1fbf3c632ba8571256c6385a94b5f3012e532666f7ef070cf8379d"
+}

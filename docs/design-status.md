@@ -18,3 +18,7 @@ The requirements in `requirements/` describe future refinement, not completed CA
 The source contains hidden historical features and overlapping construction solids. This import preserves them; it is not a clean parametric rebuild. STL shells must remain single slicer objects containing their source components. Native coordinates describe assembly alignment; individual STL print placements differ. Clearance guides do not fully describe actual solder, wires or tools.
 
 The baseline manifest proves file identity only. Check actual slicing and physical fit before committing to a complete print.
+
+## Palm lifting test
+
+`print/tests/palm-lift/Palm-lift-test-left.stl` is an unchanged-geometry crop retaining the complete left palm surround, outer wall height and some adjoining shell, in the original print orientation. Approximately 131 x 137 x 50 mm. Exported component closure checks pass; slicer validation and physical test are pending. The crop changes thermal/mechanical behavior, so a flat coupon does not establish that the complete shell will stay flat. See the test README for baseline recording.
