@@ -1,0 +1,34 @@
+[
+  {
+    "side": "Left",
+    "feature": "BaseShellLeft",
+    "removed_volume_mm3": 81.1177483799115,
+    "native_valid_closed": true,
+    "added_volume_mm3": 0.0,
+    "removed_outside_slot_mm3": 0.0
+  },
+  {
+    "side": "Left",
+    "feature": "OuterCaseToPalmSurfaceThickened",
+    "removed_volume_mm3": 2.8572405476449108,
+    "native_valid_closed": true,
+    "added_volume_mm3": 0.0,
+    "removed_outside_slot_mm3": 0.0
+  },
+  {
+    "side": "Right",
+    "feature": "BaseShellRight",
+    "removed_volume_mm3": 81.11774841810701,
+    "native_valid_closed": true,
+    "added_volume_mm3": 0.0,
+    "removed_outside_slot_mm3": 0.0
+  },
+  {
+    "side": "Right",
+    "feature": "RightOuterCaseToPalmSurfaceThickened",
+    "removed_volume_mm3": 2.857240547644917,
+    "native_valid_closed": true,
+    "added_volume_mm3": 0.0,
+    "removed_outside_slot_mm3": 0.0
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Left": {
+    "old_area_mm2": 16475.67453565399,
+    "new_area_mm2": 16475.674526688497,
+    "same_first_layer_contact": true
+  },
+  "Right": {
+    "old_area_mm2": 16542.06465144678,
+    "new_area_mm2": 16542.06436275762,
+    "same_first_layer_contact": true
+  }
+}

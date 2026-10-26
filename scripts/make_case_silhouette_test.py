@@ -3,13 +3,16 @@ from pathlib import Path
 import hashlib
 import json
 import struct
+import subprocess
 import numpy as np
 import manifold3d as M
 
 root = Path(__file__).resolve().parents[1]
 out = root / 'print/tests/palm-lift'
 b = (root / 'print/stl/case/CaseLeft.stl').read_bytes()
-assert hashlib.sha256(b).hexdigest() == '220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7', 'Review component boundaries for the changed source'
+if hashlib.sha256(b).hexdigest() != '220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7':
+    b = subprocess.check_output(['git', 'show', 'e88dac3:print/stl/case/CaseLeft.stl'], cwd=root)
+assert hashlib.sha256(b).hexdigest() == '220d6d9416aba0bb74458727541ff43ddfe3158f9f987e90a13f2859991573d7', 'Pinned test source unavailable'
 info = json.loads((root / 'cad/changes/palm-underside-source-layout.json').read_text())['Left']
 sizes = info['component_triangle_counts'][:]
 sizes[0] = struct.unpack_from('<I', b, 80)[0] - sum(sizes[1:])

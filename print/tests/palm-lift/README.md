@@ -45,3 +45,7 @@ Requires `numpy` and `manifold3d`. Run `python3 scripts/make_palm_lift_test.py -
 The generator verifies the source checksum, clips original closed components independently, preserves orientation and verifies the exported float32 components. It does not globally unite the shell. `crop-definition.json` and `palm-outline.json` record the boundaries; audits record hashes, dimensions and bed-contact area. Those checks do not establish successful slicing or physical behavior.
 
 Slicer validation: pending. Physical print and lifting result: pending.
+
+## Pinned source for these controls
+
+The earlier palm and silhouette variants use the flat-bottom, pre-production-slit shell at Git revision `e88dac3`. The generators retrieve that pinned source from Git history when it differs from the current production STL. Keep repository history available to regenerate these controls. Production shells now have separate mirrored 0.5 mm wall slits; existing controls do not automatically inherit them.

@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import struct
+import subprocess
 import numpy as np
 import manifold3d as M
 
@@ -22,7 +23,9 @@ root = Path(__file__).resolve().parents[1]
 out = root / 'print/tests/palm-lift'
 meta = json.loads((out / 'crop-definition.json').read_text())
 b = (root / meta['source']).read_bytes()
-assert hashlib.sha256(b).hexdigest() == meta['source_sha256'], 'Source changed; review crop metadata'
+if hashlib.sha256(b).hexdigest() != meta['source_sha256'] and meta.get('source_git_revision'):
+    b = subprocess.check_output(['git', 'show', meta['source_git_revision'] + ':' + meta['source']], cwd=root)
+assert hashlib.sha256(b).hexdigest() == meta['source_sha256'], 'Pinned test source unavailable; review crop metadata'
 sizes = meta['component_triangle_counts']
 assert sum(sizes) == struct.unpack_from('<I', b, 80)[0]
 dtype = np.dtype([('n', '<f4', 3), ('v', '<f4', (3, 3)), ('a', '<u2')])

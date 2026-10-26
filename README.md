@@ -17,7 +17,7 @@ A custom unibody keyboard enclosure, maintained in FreeCAD. This repository star
 | `docs/workflow.md` | How to edit, validate, commit and publish |
 | `baseline-manifest.json` | Checksums identifying the imported CAD/STL baseline |
 
-The palm undersides have been leveled flush with the bed-contact plane on both shells. **Other requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
+Both palm undersides are flush with the bed-contact plane, and both palm walls have a 0.5 mm relief slit with a 1.2 mm bottom bridge. **Other requested improvements in the brief are not yet modeled**, including the keywell chamfer and slight forward center-keypad slope. The current center panel is horizontal.
 
 Firmware is checked out separately at sibling `../chortwyl-zmk-config/` and has its own repository: [chortwyl-zmk-config](https://github.com/jdart/chortwyl-zmk-config). It is not duplicated here.
 

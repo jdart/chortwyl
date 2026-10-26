@@ -50,3 +50,11 @@ The owner physically printed the original flat-bottom tray with a slicer negativ
 ## Original tray slit result and 0.3 mm follow-up
 
 The owner reports the original-tray 1.2 mm slit appears to have prevented lifting in the tested crop. A separate `print/tests/original-tray/Original-tray-half-one-slit-0p3mm.stl` narrows that same slit to 0.3 mm, retaining the centerline, 1.2 mm base bridge, coordinates and bed-contact area. Exported gap and connected-mesh checks pass. Slicing, gap remaining open during printing, and physical lifting behavior for the narrow version are pending. No production geometry change.
+
+## Applied: matching 0.5 mm palm-wall slits, 26 October 2026
+
+At the owner's direction, one 0.5 mm vertical relief slit is applied to the outer/front arc of each palm wall in `cad/Keyboard.FCStd` and both production shell STLs. Corresponding positions are mirrored across the case centerline. Both slots stop 1.2 mm above the existing bed plane and extend slightly into the floor edge. The matching overlapping outer-case-to-palm surface is cut too, so it does not close the gap. The earlier 1.2 mm original-tray trial reportedly stopped lifting; the 0.3 mm follow-up and this 0.5 mm full-case application have no reported print results.
+
+Native spatial differences found no added material and no removal outside the slot regions. Bottom-cover interference is zero; covers and fasteners are unchanged. Altered mesh components are closed after float32 export, all untouched chunks are byte-identical, and first-layer contact area is unchanged. These checks are not full-shell slicing or a guarantee of reduced lifting. The legacy native shell's mass properties are unstable under boolean operations; validation used spatial differences instead of a raw before/after volume subtraction. The native model retains named slot tools and pre-cut feature snapshots; it remains a compound construction model.
+
+Earlier palm and silhouette test generators stay pinned to the pre-slit source at Git revision `e88dac3`, retrieved from history if the current shell differs, so old controls do not silently inherit production changes. The existing GitHub baseline release/Fiverr handoff remains the older snapshot; `dist/chortwyl-print-set.zip` is regenerated from the current production STLs.
