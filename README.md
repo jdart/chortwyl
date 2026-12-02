@@ -21,6 +21,8 @@ Quantities are for one keyboard.
 | 4 | M2 × 6 mm countersunk self-tapping screws | Center panel. The length and head style come from the [earlier assembly guide](docs/assembly.md). The [V4 fitment guide](print/fitment/README.md) specifies M2. |
 | 2 | M2 × 6 mm countersunk self-tapping screws | Battery carrier. Size and quantity come from the [earlier assembly guide](docs/assembly.md). |
 
+For the self-tapping screws, see this [countersunk screw assortment on Amazon Canada](https://www.amazon.ca/dp/B09CT54JJZ). The seam machine screws and heat-set inserts are separate items.
+
 ## Original r176 baseline
 
 The original private import records the r176 geometry from 25 October 2026. Its native assembly and matching exports remain available for reference and for the original baseline checks.
