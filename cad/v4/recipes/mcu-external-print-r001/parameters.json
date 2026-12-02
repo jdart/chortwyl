@@ -1,0 +1,45 @@
+{
+  "profile": "cad/v4/inputs/peaked-case-print-r001/profile.json",
+  "slots_input": "cad/v4/inputs/peaked-case-print-r001/slots.json",
+  "cases": {
+    "Left": {
+      "brep": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/Case.brep",
+      "native": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/Case.FCStd",
+      "stl": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/LeftKeyboard.stl",
+      "mount_bases": [
+        [
+          -31.49999999999998,
+          -28.008449977203945,
+          28.855044360180464
+        ],
+        [
+          -31.49999999999998,
+          34.37843835351497,
+          37.62294972066456
+        ]
+      ]
+    },
+    "Right": {
+      "brep": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Case.brep",
+      "native": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Case.FCStd",
+      "stl": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/RightKeyboard.stl",
+      "mount_bases": [
+        [
+          31.49999999999998,
+          -28.008449977203945,
+          28.855044360180464
+        ],
+        [
+          31.49999999999998,
+          34.37843835351497,
+          37.62294972066456
+        ]
+      ]
+    }
+  },
+  "mount_axis": [
+    0.0,
+    -0.13917310096006505,
+    0.9902680687415704
+  ]
+}

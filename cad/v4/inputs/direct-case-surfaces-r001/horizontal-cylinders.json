@@ -1,0 +1,282 @@
+[
+  {
+    "side": "Left",
+    "radius_mm": 2.8,
+    "center": [
+      -0.6,
+      -27.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -0.5000000000000003,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "7cfd25d90890bf3aedfe4a5e3867804c61ee64bf2d9f78a9679bab24d8d53cd1"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 1.7,
+    "center": [
+      -9.1,
+      -27.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -4.199999999999999,
+      -0.09999999999999964
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "203686a39b951fdb3cbc633bda7a8cce692499f94ca3c03d22ed3756a42511a7"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 1.7,
+    "center": [
+      -9.1,
+      64.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -4.199999999999999,
+      -0.09999999999999964
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "fefe99184d1d6ca780d3e9ae38af016c028ed07dfccf139c666cf6044ca6d136"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 2.2,
+    "center": [
+      -4.9,
+      -27.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -4.299999999999999,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "c20c6d00831b1b48dc7851cb7d74ee6bbedc6377072c7ef934ba353fcca163e9"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 2.8,
+    "center": [
+      -0.6,
+      64.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -0.5000000000000003,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "3491203bd06afac349826f8de4a5ccbd71af3dfd75cdf9cbfa6d3d34af676f12"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 0.85,
+    "center": [
+      -17.0,
+      76.5,
+      1.0
+    ],
+    "axis": [
+      -0.0,
+      -1.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -3.0,
+      0.0
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "e9ad10e186814ba0cb5cfab71c4ab780b1774636a0740b911d74867db566a269"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 2.2,
+    "center": [
+      -4.9,
+      64.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -4.299999999999999,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "4222ebf0cdf9e0024b9f6ffe9854feee8c9e0484926f5d6dbd244452e9c01c7e"
+  },
+  {
+    "side": "Left",
+    "radius_mm": 0.85,
+    "center": [
+      -62.0,
+      76.5,
+      1.0
+    ],
+    "axis": [
+      -0.0,
+      -1.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -3.0,
+      0.0
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "4b887faea9141a3efea9a234d0d0f0f849d44d4bd12baf988fa1ccea86c7b03b"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 3.0,
+    "center": [
+      6.199,
+      64.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -2.801,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "a60a4df74bfcc4aa2e2c3b40160b47697b67d29cb2cf4bd8b7ecd3807757ebf6"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 1.65,
+    "center": [
+      0.099,
+      64.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -6.1,
+      -0.0010000000000000009
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "f6bc0585aa94210a4e67332c1b88aeadb621fa72afbf93c8423f7af3cedf1cb1"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 3.0,
+    "center": [
+      6.199,
+      -27.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -2.801,
+      -0.0
+    ],
+    "angle_span_degrees": 360.0000000000004,
+    "surface_identity": "f8fc6c298420bd7cf6fb9900a6e60acdf8f0a0fe365795fee2a08bd5db1e0f99"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 1.65,
+    "center": [
+      0.099,
+      -27.0,
+      3.0
+    ],
+    "axis": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -6.1,
+      -0.0010000000000000009
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "e7f3085d88ec22856bec4f460c951bd29a31f65067eee8708e5b5af487600622"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 0.85,
+    "center": [
+      44.5,
+      84.0012048247964,
+      15.25
+    ],
+    "axis": [
+      -0.0,
+      -1.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -2.5,
+      0.0
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "3f1115486b2ef69c0eed24fb2e621f81bd9889876345ba6444d24c237ce718dc"
+  },
+  {
+    "side": "Right",
+    "radius_mm": 0.85,
+    "center": [
+      25.8,
+      84.0012048247964,
+      15.25
+    ],
+    "axis": [
+      -0.0,
+      -1.0,
+      0.0
+    ],
+    "axial_range_mm": [
+      -2.5,
+      0.0
+    ],
+    "angle_span_degrees": 360.0000000000002,
+    "surface_identity": "d9ac46a2e638159cac7886ad5f31ccb24eb365c703b5da0de7fa00c26a166317"
+  }
+]

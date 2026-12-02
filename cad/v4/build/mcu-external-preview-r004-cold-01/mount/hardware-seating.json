@@ -1,0 +1,22 @@
+{
+  "countersunk_head_seating_offset_mm": 0.10000000000000009,
+  "mounts": [
+    {
+      "x_mm": 25.8,
+      "seated_head_top_y_mm": 86.41497985710309,
+      "seated_tip_y_mm": 78.41497985710309,
+      "nominal_engagement_mm": 5.586224967693312,
+      "blind_floor_clearance_mm": 0.4149798571030914,
+      "case_interference_mm3": 0.0
+    },
+    {
+      "x_mm": 44.5,
+      "seated_head_top_y_mm": 87.53075653362943,
+      "seated_tip_y_mm": 79.53075653362943,
+      "nominal_engagement_mm": 4.470448291166974,
+      "blind_floor_clearance_mm": 1.5307565336294289,
+      "case_interference_mm3": 0.0
+    }
+  ],
+  "scope": "Reference screws translated onto the conical seat; printable case and holder geometry unchanged from the cold-verified recipe. Actual hardware dimensions and printed fit unverified."
+}

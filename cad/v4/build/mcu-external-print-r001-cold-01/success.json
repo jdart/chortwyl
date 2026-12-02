@@ -1,0 +1,21 @@
+{
+  "revision": "mcu-external-print-r001",
+  "stages": [
+    "projects"
+  ],
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "20260928 (Git shallow)",
+      "Unknown",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 4fd3bf320)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "Python": "3.11.14"
+  },
+  "recipe_sha256": "6f4a2ea076ec00a48e10339ecfcae74d240500c83b0dd063456e1fff3e9f20fa"
+}

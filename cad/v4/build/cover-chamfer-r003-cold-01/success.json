@@ -1,0 +1,21 @@
+{
+  "revision": "cover-chamfer-r003",
+  "stages": [
+    "covers"
+  ],
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "20260928 (Git shallow)",
+      "Unknown",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 4fd3bf320)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "Python": "3.11.14"
+  },
+  "recipe_sha256": "cecc249a62ea9a73ea42faaff8cda0763a7e5a7395b96b929a455520031edf62"
+}

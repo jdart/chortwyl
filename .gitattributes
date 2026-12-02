@@ -4,3 +4,12 @@
 *.docx binary
 *.jpg binary
 *.step binary
+
+# Keep byte-exact V4 recipe inputs and print artifacts across platforms.
+cad/v4/** -text
+scripts/v4/** -text
+print/cases/** -text
+print/parts/** -text
+print/fitment/** -text
+*.3mf binary
+*.png binary

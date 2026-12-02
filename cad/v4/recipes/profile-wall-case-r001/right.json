@@ -1,0 +1,39 @@
+{
+  "side": "Right",
+  "parent": "fdm-right",
+  "thickness_mm": 4.0,
+  "region": [
+    [
+      148,
+      70,
+      -2
+    ],
+    [
+      178,
+      90,
+      43
+    ]
+  ],
+  "frames": [
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1FrontUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1MiddleUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1RearUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2FrontUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2MiddleUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2RearUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3FrontUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3MiddleUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3RearUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4FrontUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4MiddleUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4RearUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5FrontUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5MiddleUnderside.brep",
+    "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5RearUnderside.brep"
+  ],
+  "cover_tool": "cad/v4/inputs/right-finishing-work-r002/BottomCoverMountedCaseTool0.brep",
+  "native": "scripts/v4/flare_restart/r100/parallel.py",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py"
+}

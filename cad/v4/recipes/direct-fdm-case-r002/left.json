@@ -1,0 +1,11 @@
+{
+  "side": "Left",
+  "baseline_stage": "direct-left",
+  "holes": "cad/v4/inputs/direct-case-surfaces-r001/horizontal-cylinders.json",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py",
+  "comparison": "scripts/v4/standalone_cases/r004/compare.py",
+  "native": "scripts/v4/flare_restart/r100/parallel.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py",
+  "local": "scripts/v4/direct_case/r003/local.py"
+}

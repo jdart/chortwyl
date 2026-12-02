@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "Case": "cad/v4/build/mcu-external-preview-r004-cold-01/mount/Case.brep",
+    "Holder": "cad/v4/build/mcu-external-preview-r004-cold-01/mount/Holder.brep"
+  },
+  "seated_screws": [
+    "cad/v4/build/mcu-external-preview-r004-cold-01/mount/SeatedScrew0.brep",
+    "cad/v4/build/mcu-external-preview-r004-cold-01/mount/SeatedScrew1.brep"
+  ],
+  "screw_x": [
+    25.8,
+    44.5
+  ],
+  "screw_z": 15.25,
+  "pilot_floor_y": 78.0,
+  "crop_tolerance_budget_mm": 0.01,
+  "coupons": [
+    {
+      "name": "01-Case-wall",
+      "source": "Case",
+      "low": [
+        21.8,
+        83.8,
+        11.0
+      ],
+      "high": [
+        48.5,
+        90.0,
+        21.0
+      ],
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "02-Holder-receiver",
+      "source": "Holder",
+      "low": [
+        22.4,
+        76.8,
+        11.5
+      ],
+      "high": [
+        47.9,
+        84.1,
+        18.6
+      ],
+      "rotation_x_deg": 180
+    }
+  ],
+  "profile": "cad/v4/recipes/mcu-external-coupons-r002/profile.json",
+  "project": "scripts/v4/mcu_external/r007/project.py",
+  "native": "scripts/v4/fitment_coupons/r003/native.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py"
+}

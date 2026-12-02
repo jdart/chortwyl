@@ -1,0 +1,121 @@
+{
+  "native_reopened_checks_passed": true,
+  "stl": {
+    "facets": 794,
+    "topology": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "duplicate_facets": 0,
+      "winding_conflicts": 0,
+      "degenerate_facets": 0,
+      "nonmanifold_vertices": 0
+    },
+    "mesh_closed": true,
+    "mesh_components": 1,
+    "self_intersection_pairs": 0,
+    "intersection_audit": {
+      "candidate_pairs": 0,
+      "actual_intersections": [],
+      "classifications": {},
+      "pairs": [],
+      "predicate": "Exact rational arithmetic on saved binary coordinates"
+    },
+    "signed_volume_mm3": 619.9718246005312,
+    "bounds_mm": [
+      [
+        1.0000005090660125e-07,
+        1.0000003669574653e-07,
+        1.0000029959655876e-07
+      ],
+      [
+        18.0,
+        16.656108856201172,
+        2.5
+      ]
+    ],
+    "section_preflight": {
+      "nominal_layer_step_mm": 0.2,
+      "layers_checked": 12,
+      "all_contours_closed_and_valid": true,
+      "layers": [
+        {
+          "z_mm": 0.17300010000029958,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 0.3730001000002996,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 0.5730001000002996,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 0.7730001000002997,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 0.9730001000002997,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 1.1730001000002996,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 1.3730001000002998,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 1.5730001000002998,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 1.7730001000002997,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 1.9730001000002997,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 2.1730001000002996,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        },
+        {
+          "z_mm": 2.3730001000003,
+          "contours": 2,
+          "closed_and_valid": true,
+          "collapsed_numeric_segments": 0
+        }
+      ],
+      "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+    }
+  },
+  "source_coupon": "10-Cover-screw-mate",
+  "exact_copy_of_validated_stl": true,
+  "original_case_Z_print_orientation": true,
+  "supports_enabled": false
+}

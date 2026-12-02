@@ -1,0 +1,37 @@
+{
+  "source_native": "cad/v4/acceptance/cage-perimeter-chamfer-r007/native/CagePerimeterChamfer.FCStd",
+  "source_sha256": "95ce78115fa824868acfe787f949fff362dd537f2458fd798080c0cb9dfd4424",
+  "role": "Exact accepted native cover solids retained as editable CAD inputs. All three baseline tessellations match current print triangles exactly; no STL-to-CAD conversion.",
+  "parts": [
+    {
+      "name": "LeftBottomCover",
+      "path": "cad/v4/inputs/cover-chamfer-r001/Left.brep",
+      "sha256": "f8b326cb6d0a125f124d407adbee0a6de9664663245102e1a30ed068bf8e2e58",
+      "current_print": "print/parts/LeftBottomCover.stl",
+      "current_stl_sha256": "3cebe98ecc680c76bd5e85d2c55dca801842a31dcfed662efe59cb1605a08f83",
+      "baseline_tessellation_matches_current_triangles_exactly": true,
+      "bottom_z_mm": -4.5,
+      "bottom_outer_edges": 10
+    },
+    {
+      "name": "CenterBottomCover",
+      "path": "cad/v4/inputs/cover-chamfer-r001/Center.brep",
+      "sha256": "804e660a12ff77fef7f6d80196b4b1ac538d576c0304f36db7f97ac6118b371a",
+      "current_print": "print/parts/CenterBottomCover.stl",
+      "current_stl_sha256": "223f0f08474e15da59e4eebee5d193a587b1e0c23edd8b3c202cd0c167b2c6e5",
+      "baseline_tessellation_matches_current_triangles_exactly": true,
+      "bottom_z_mm": -4.5,
+      "bottom_outer_edges": 14
+    },
+    {
+      "name": "RightBottomCover",
+      "path": "cad/v4/inputs/cover-chamfer-r001/Right.brep",
+      "sha256": "ff02f0db5cd99e0696b805fe42878cf5d6b3d9499cc9d6d8550931ec669be6ce",
+      "current_print": "print/parts/RightBottomCover.stl",
+      "current_stl_sha256": "e328b9d5a99548d0f281badb427eb0935c1b71ea0d1b09ef677b334f788230f4",
+      "baseline_tessellation_matches_current_triangles_exactly": true,
+      "bottom_z_mm": -4.5,
+      "bottom_outer_edges": 10
+    }
+  ]
+}

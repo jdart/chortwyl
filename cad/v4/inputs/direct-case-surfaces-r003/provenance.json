@@ -1,0 +1,101 @@
+{
+  "owner_acceptance": "Go ahead and apply the same roof and center seam changes to both halves, update the main generator and print files, and verify both STLs stay watertight.",
+  "prior_atlas": "cad/v4/inputs/direct-case-surfaces-r002",
+  "approved_left": "cad/v4/build/front-roof-left-seam-r001-cold-01/seam/Case.brep",
+  "source_boundary": "Reviewed native open atlases incorporating the approved roof and center seam in the actual left/right bodies. Compiled before FDM bore roofs; runtime remains direct assembly and bore roofs, without repair replay.",
+  "compiler_files": [
+    {
+      "path": "scripts/v4/front_step/r029/compile.py",
+      "sha256": "f78342673b22a203fa481df7f7960014dc8a8585635cfaaff7be0882b9e8b20f"
+    },
+    {
+      "path": "scripts/v4/front_step/r029/seam.py",
+      "sha256": "aa993d4ecac79a19b3a000c04020facf6db3dcfa003065769c1565ffd10501a5"
+    },
+    {
+      "path": "scripts/v4/front_step/r030/finish_right.py",
+      "sha256": "88468c3e4c751678e64c7035a7782a2c4328eddccb32913a342f0fce42c0a881"
+    }
+  ],
+  "proof": {
+    "Left": {
+      "planarized_carriers": 3,
+      "local_plane_merges": [
+        {
+          "input_faces": 7,
+          "output_faces": 1,
+          "normal": [
+            1.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "input_faces": 3,
+          "output_faces": 1,
+          "normal": [
+            0.9999999975432862,
+            7.009584783240704e-05,
+            0.0
+          ]
+        },
+        {
+          "input_faces": 3,
+          "output_faces": 1,
+          "normal": [
+            0.9999999982939559,
+            -5.8413083277682166e-05,
+            0.0
+          ]
+        }
+      ],
+      "maximum_wall_alignment_mm": 1.4603270790196875e-06,
+      "collapsed_zero_width_connector_areas_mm2": [
+        1.1257812380515288e-06,
+        8.544887931596511e-08,
+        5.303083529624336e-05
+      ],
+      "rebuilt_shared_faces": [
+        {
+          "original_area_mm2": 1148.9378172773029,
+          "corrected_area_mm2": 1148.9378260643316,
+          "wires": 1
+        },
+        {
+          "original_area_mm2": 6708.658848676341,
+          "corrected_area_mm2": 6708.6588574200705,
+          "wires": 15
+        }
+      ],
+      "unchanged_distant_native_faces": 2150,
+      "maximum_tolerance_mm": 0.001347015112636,
+      "input_sha256": "a827f02fcb0ab4869d4b937caa88383f4af66bbe28167b68a2263ba0a6f0730b",
+      "addition_sha256": "0d414e2c1cfb6d6c794d6bc6f1e77cb8114142ed660b8bdc2a00d4cf74b13d4a"
+    },
+    "Right": {
+      "unchanged_distant_native_faces": 2112,
+      "distant_equivalent_planar_reparameterizations": [
+        {
+          "area_mm2": 27.813517559222987,
+          "center_mm": [
+            -83.29967900284963,
+            47.49552355441513,
+            14.268908213660877
+          ],
+          "mutual_face_difference_mm2": 0.0,
+          "maximum_vertex_gap_mm": 0.0
+        }
+      ],
+      "maximum_wall_alignment_mm": 1.4603270790194706e-06,
+      "maximum_tolerance_mm": 0.001347015112654,
+      "input_sha256": "b8913ff8988b857a6c5750f9620b528a907919babc2c4bb49562bb4887be1cf6",
+      "addition_sha256": "0d414e2c1cfb6d6c794d6bc6f1e77cb8114142ed660b8bdc2a00d4cf74b13d4a",
+      "native_seam_compiler": "scripts/v4/front_step/r029/seam.py",
+      "checkpoint": {
+        "path": "cad/v4/inputs/direct-case-surfaces-r003/RightCompilation/SharedSeamBoundarySewn.brep",
+        "sha256": "f49e209c90ea7c22ae20d8ba2fc552cd2806e62baee5ea80fbc03ff169e647c6"
+      },
+      "scope": "Same compiled right source as r029; the strict hash mismatch is one planar face with zero geometric difference. Actual right connector/mount features are retained."
+    }
+  }
+}

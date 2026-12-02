@@ -1,18 +1,28 @@
 # Chortwyl keyboard hardware
 
-A custom unibody keyboard enclosure, maintained in FreeCAD. This repository starts from the current **r176 geometry** on 25 October 2026. Legacy scripts, references and notes are grouped under ignored `local-archive/legacy-workspace/`; obsolete geometry snapshots were removed during disk cleanup.
+A custom keyboard enclosure maintained in FreeCAD.
+
+## Current V4 case and print set
+
+- [Print files](print/README.md) has the paired cases, covers, center panel, electronics holders and fitment coupons.
+- [V4 source and rebuild guide](docs/v4-handoff.md) links to the native case and cover files and the retained recipe inputs.
+- [Design status](docs/design-status.md) records the geometry checks and outstanding print and fit checks.
+
+## Original r176 baseline
+
+The original private import records the r176 geometry from 25 October 2026. Its native assembly and matching exports remain available for reference and for the original baseline checks.
 
 ## Controlled shell rebuild
 
 For a fresh session continuing the organic shell redesign, read [the rebuild handoff](docs/rebuild-handoff.md). Start with a separate thumb–palm–outer-wall regional prototype; preserve the current case as the baseline. Provide individual files; do not create ZIP archives unless requested.
 
-## Start here
+## r176 files
 
 | Path | Purpose |
 | --- | --- |
 | `cad/Keyboard.FCStd` | Authoritative editable assembly; useful source history remains inside the file |
 | `cad/reference/` | Modeled clearance guides, **not manufacturing parts** |
-| `print/stl/` | Nine current printable parts, separately placed for printing, in millimeters |
+| `print/stl/` | Nine r176 printable parts, separately placed for printing, in millimeters |
 | `print/tests/` | Separate test pieces, including the left palm bed-lift test |
 | `docs/requirements/` | CAD designer brief in Word and plain text |
 | `docs/photos/` | Nine reference photographs and their index |
@@ -29,7 +39,7 @@ Firmware is checked out separately at sibling `../chortwyl-zmk-config/` and has 
 
 Use GitHub Releases for the STEP exchange files and complete CAD-designer handoff bundle. Use the native FreeCAD model for continued editing; STL is manufacturing output. Released snapshots remain fixed as development continues.
 
-## Quick checks
+## r176 identity check
 
 ```sh
 python3 scripts/check_current.py

@@ -1,0 +1,8 @@
+from pathlib import Path
+import hashlib,json
+R=Path(__file__).resolve().parents[4];P='cad/v4/recipes/cover-chamfer-r001';(R/P).mkdir(exist_ok=False)
+p=dict(sources={side:'cad/v4/inputs/cover-chamfer-r001/'+side+'.brep' for side in ['Left','Center','Right']},chamfer_mm=2.,bottom_z_mm=-4.5,new_geometry_budget_mm=.005,center='scripts/v4/bottom_covers/r004/center.py',signature='scripts/v4/standalone_cases/r004/signature.py',validator='scripts/v4/case_mesh/r034/validate.py',exact='scripts/v4/case_mesh/r027/exact_intersection.py')
+param=P+'/covers.json';(R/param).write_text(json.dumps(p,indent=2));paths=set(p['sources'].values())|{param,p['center'],p['signature'],p['validator'],p['exact'],'scripts/v4/runner/r002/run.py','scripts/v4/bottom_covers/r004/build.py','scripts/v4/bottom_covers/r004/cold.py','scripts/v4/bottom_covers/r004/declare.py','scripts/v4/bottom_covers/r003/capture.py','cad/v4/inputs/cover-chamfer-r001/provenance.json'}
+paths.update(f.relative_to(R).as_posix() for f in (R/'cad/v4/inputs/cover-chamfer-r001').glob('*baseline.stl'))
+environment=json.loads((R/'cad/v4/recipes/mcu-external-case-r003/recipe.json').read_text())['environment'];recipe=dict(revision='cover-chamfer-r001',environment=environment,files=[dict(path=f,sha256=hashlib.sha256((R/f).read_bytes()).hexdigest()) for f in sorted(paths)],stages=[dict(id='covers',depends=[],code='scripts/v4/bottom_covers/r004/build.py',parameters=param)],source_boundary='Retained exact native accepted cover solids; two millimeter underside chamfers. Current source seating geometry preserved; regional preview, production print unchanged.')
+(R/P/'recipe.json').write_text(json.dumps(recipe,indent=2));print('DECLARED COVER CHAMFER',len(paths),'files')

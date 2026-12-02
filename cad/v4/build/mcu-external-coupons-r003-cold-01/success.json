@@ -1,0 +1,21 @@
+{
+  "revision": "mcu-external-coupons-r003",
+  "stages": [
+    "coupons"
+  ],
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "20260928 (Git shallow)",
+      "Unknown",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 4fd3bf320)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "Python": "3.11.14"
+  },
+  "recipe_sha256": "365a4cc86cacdc4d7a66434d9686ec335e054cbd253ae9e7c4c64dd838bd30ff"
+}

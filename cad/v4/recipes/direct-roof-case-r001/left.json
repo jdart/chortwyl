@@ -1,0 +1,5 @@
+{
+  "side": "Left",
+  "boundaries": "cad/v4/inputs/direct-case-surfaces-r003/boundaries.json",
+  "comparison": "scripts/v4/standalone_cases/r004/compare.py"
+}

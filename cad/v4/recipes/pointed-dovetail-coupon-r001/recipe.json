@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "socket_apex_mm": 12,
+    "roof_angle_degrees": 45,
+    "normal_clearance_mm": 0.25,
+    "height_mm": 14
+  },
+  "source_boundary": "Imported exact FrontPeaked native male/socket tools from pointed-dovetail-r001 preview; translated without scaling. Simplified grips/housing; no clamps or case surroundings.",
+  "files": [
+    {
+      "sha256": "5f473bbfd5fc915707dd5aec894503d5c0cd820568ceb89442e580073dc48cb1",
+      "path": "scripts/v4/dovetail_coupon/r001/build.py"
+    },
+    {
+      "sha256": "5cb6522a8590425a9b3587a00d428d956cf508f6b1d0b00f748e258c875de25c",
+      "path": "cad/v4/inputs/pointed-dovetail-coupon-r001/Male.brep"
+    },
+    {
+      "sha256": "ed58a6351a8341b4a1c828e332a3501c19cfd477e3ed8db4effc5789e502cc1d",
+      "path": "cad/v4/inputs/pointed-dovetail-coupon-r001/Socket.brep"
+    }
+  ],
+  "provenance": {
+    "Male": "cad/v4/trials/pointed-dovetail-r001/LeftFrontPeaked.brep",
+    "Socket": "cad/v4/trials/pointed-dovetail-r001/RightFrontPeaked.brep"
+  },
+  "units": "mm",
+  "revision": "pointed-dovetail-coupon-r001"
+}

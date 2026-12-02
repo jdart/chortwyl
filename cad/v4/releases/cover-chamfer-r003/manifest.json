@@ -1,0 +1,121 @@
+{
+  "revision": "cover-chamfer-r003",
+  "files": [
+    {
+      "path": "print/parts/LeftBottomCover.stl",
+      "source": "cad/v4/build/cover-chamfer-r003-cold-01/covers/LeftBottomCover.stl",
+      "sha256": "ceabce876a9e46edbc2bee095298c961f0301e8aca8c274f28986cab9d180c73",
+      "previous_sha256": "5b9e2558269a827816e20dc3ff3071712d433d73240f1040779cfe06c9b055d5"
+    },
+    {
+      "path": "print/parts/CenterBottomCover.stl",
+      "source": "cad/v4/build/cover-chamfer-r003-cold-01/covers/CenterBottomCover.stl",
+      "sha256": "b808856ed98a5ca8bf7cc019f59abb7053d5f5e55fa7e5ad4980fa0a3389cf4d",
+      "previous_sha256": "29cd38f5250e5da06b7e37e30f78278dc7cda340437fb0223231b5e1023bb6c6"
+    },
+    {
+      "path": "print/parts/RightBottomCover.stl",
+      "source": "cad/v4/build/cover-chamfer-r003-cold-01/covers/RightBottomCover.stl",
+      "sha256": "6538ecb38b9af9e720737eeda2624687e1654a6505ffab9a03aa1d5354f51384",
+      "previous_sha256": "433fdea0a805d3b8653ecbe1d13b589573da24bdf66d54243704e93a8866c648"
+    },
+    {
+      "path": "print/fitment/stl/10-Cover-screw-mate.stl",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/10-Cover-screw-mate.stl",
+      "sha256": "79cb7213d83de66633b7b6ae15693024ec70cf13124ca3689073cf70d5d2e205",
+      "previous_sha256": "79cb7213d83de66633b7b6ae15693024ec70cf13124ca3689073cf70d5d2e205"
+    },
+    {
+      "path": "print/fitment/stl/12-Cover-tab-mate.stl",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/12-Cover-tab-mate.stl",
+      "sha256": "7b298f18a14a39057fea92b7426881e8c3d01ff91c9cc1fc1d49205bb4a229f8",
+      "previous_sha256": "7b298f18a14a39057fea92b7426881e8c3d01ff91c9cc1fc1d49205bb4a229f8"
+    },
+    {
+      "path": "print/fitment/FitmentCoupons.3mf",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/FitmentCoupons.3mf",
+      "sha256": "8e6738dc2a2d4b7c5b81caf05fa1389d67a922d976ed4f21a53becf3dde54a9a",
+      "previous_sha256": "0218137d2f7878a8ee1e91b0ce9524d3068586eb92ad924c196d2677125c9fe9"
+    },
+    {
+      "path": "print/fitment/PlateLayout.png",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/PlateLayout.png",
+      "sha256": "d6ca882fafdac72932c4dc97ce9488fb421f41f69f4d81fc850f23ee67f60f4a",
+      "previous_sha256": "d6ca882fafdac72932c4dc97ce9488fb421f41f69f4d81fc850f23ee67f60f4a"
+    },
+    {
+      "path": "print/fitment/cover-chamfer/CoverChamferCoupon.stl",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/rim-coupon/CoverChamferCoupon.stl",
+      "sha256": "79cb7213d83de66633b7b6ae15693024ec70cf13124ca3689073cf70d5d2e205",
+      "previous_sha256": "79cb7213d83de66633b7b6ae15693024ec70cf13124ca3689073cf70d5d2e205"
+    },
+    {
+      "path": "print/fitment/cover-chamfer/CoverChamferCoupon.3mf",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/rim-coupon/CoverChamferCoupon.3mf",
+      "sha256": "14de7084a08381e3df648297c429d4dba3017b70b976d5a7330cd0093285ffcb",
+      "previous_sha256": "d6f5e4117452344781244403962418f8399a4842499461ecb0b2ed301a524bab"
+    },
+    {
+      "path": "print/fitment/cover-chamfer/README.md",
+      "source": "cad/v4/build/cover-chamfer-kit-r003-cold-01/coupons/rim-coupon/README.md",
+      "sha256": "7a5752c6c77642f49e5e25eb3c75497f19df963f332b1adce8aab0c011ea22f9",
+      "previous_sha256": "b45a492a01b956d816e63c4f02399a22d083c74453408a820cae3c3b77345e42"
+    }
+  ],
+  "unchanged_print_files": {
+    "print/cases/LeftCase.3mf": "6b568de90ed3b674a948bda6c557a4eec30a58f4ddd68b91a306838b304c5170",
+    "print/cases/LeftCase.stl": "6d9d322b183b25c905dd8b7c99ac87a0ced0637d168b9d7563c0cdf1596cfdd1",
+    "print/cases/RightCase.3mf": "b63b30c825d16c7d97af925d028f81c6bbef1bb4b89c59ae23e1d882f092199b",
+    "print/cases/RightCase.stl": "e01d18a327d434fbbb5e810f3cc9e6ba75e54b544e10bb19694ec4be71837da6",
+    "print/fitment/mcu-exterior/01-Case-wall.stl": "f4a09b968cdbbb8663c9ab709e62780961b188120b0bc22f20e6be587819325b",
+    "print/fitment/mcu-exterior/02-Holder-receiver.stl": "533db80d5819f31f311827dde1fbea17fa0e295e8df5088ab6063f43bb92631e",
+    "print/fitment/mcu-exterior/MCUMountCoupons.3mf": "8319fed3927ff2422b5d7ab694c0b6afe3a9a45ed9507158a679fda7b130eb64",
+    "print/fitment/mcu-exterior/PrintOrientation.png": "55a3957f326a7620f56e96ac497947fc66cf94fae1c186283519408a5ba9de74",
+    "print/fitment/pointed-dovetail-r001/MaleCoupon.stl": "9cf542a7f5c5895c6da80f11f5104c40f9fc3404d486b74ce0a98bc74ada15a8",
+    "print/fitment/pointed-dovetail-r001/PeakedDovetailCoupon.3mf": "735de0bc82994bcdda1bd55320558ea613bc21774963359dbdaab700db05b1c3",
+    "print/fitment/pointed-dovetail-r001/SocketCoupon.stl": "2d347f7d7e10aa6094d7a972e807677019f7de72ed5ccf5ffa260c5b3121f2a0",
+    "print/fitment/stl/01-Panel-front-case.stl": "ce0c3ec420adf74565a242a981ae4dd6e88b80295dbf82454314e79b6507778e",
+    "print/fitment/stl/02-Panel-front-mate.stl": "2d2a0787fa5d18189cbd4bed5c28bb58ae03e900e203b271cb55978b232c8299",
+    "print/fitment/stl/03-Panel-rear-case.stl": "9035635473fbb61e99c31c867f43382748974f9071be03bb3b85e8796022df90",
+    "print/fitment/stl/04-Panel-rear-mate.stl": "7826d36b60d3cb0e128d1c15621081ed208185239782f5ab301072f26a90035f",
+    "print/fitment/stl/05-Seam-front-left.stl": "20449def1c8ed8174183e1713e582dfe8a54be0a7be4edafb6735ce5559ab536",
+    "print/fitment/stl/06-Seam-front-right.stl": "4886fac47f74f203041838ed8ec32875e5824ffecd3789989e52a8eec139aa5d",
+    "print/fitment/stl/07-Seam-rear-left.stl": "91c0f0b38d4e49a3e3e60213d8519f9cb46abd4a263d4ae78b17936a8874c31f",
+    "print/fitment/stl/08-Seam-rear-right.stl": "7db828c5cdd168066fd5470388f2ea589b5be95490070fb27c1967a3a91435bc",
+    "print/fitment/stl/09-Cover-screw-case.stl": "dd6d0fb25bb1de5ac0fdc40b45834fa38577fb304cd96c8fecaee6f33ec60eae",
+    "print/fitment/stl/11-Cover-tab-case.stl": "00592ad3221037283a35618f7045d7b287a0bfb7139c20c13047dd0af7fe8aa6",
+    "print/fitment/stl/13-Switch-opening.stl": "870b829b446970c7a765fda6dd8f4664e18c8fdbbf4ea4f7e257b1c90f9fbc8c",
+    "print/parts/BatteryCarrier.stl": "9eec203ff2e9107a8862f67ce639bf49081841a2f327ab8f7e608b304255678e",
+    "print/parts/CenterPanel.stl": "1b4b56ac99f30dcd6ca9c6ee3823fd319efd0d31f7450e012e8006c79a816801",
+    "print/parts/InternalMCUHolder.stl": "f3093f95ea02bf5231a308a57b2c4a53af7fa63eb5122cd178873ee5a225b38a",
+    "print/parts/MCUCap.stl": "f7db92620d67ba3b5621e3d009164774de530112588adccdb416b12b9fe29726"
+  },
+  "chamfer_mm": 2.0,
+  "angle_degrees": 40.0,
+  "angle_reference": "Underside plane",
+  "horizontal_inset_mm": 2.38350718518842,
+  "remaining_straight_exterior_rim_mm": 0.5,
+  "internal_seams_chamfered": false,
+  "internal_seam_wall_height_mm": 2.5,
+  "case_geometry_unchanged": true,
+  "cover_recipe": "cad/v4/recipes/cover-chamfer-r003/recipe.json",
+  "fitment_recipe": "cad/v4/recipes/cover-chamfer-kit-r003/recipe.json",
+  "cover_native": "cad/v4/build/cover-chamfer-r003-cold-01/covers/BottomCovers.FCStd",
+  "updated_core_coupon_indices": [
+    10,
+    12
+  ],
+  "package_checks": {
+    "print/fitment/FitmentCoupons.3mf": {
+      "globally_unique_mesh_ids": true,
+      "component_references_valid": true
+    },
+    "print/fitment/cover-chamfer/CoverChamferCoupon.3mf": {
+      "globally_unique_mesh_ids": true,
+      "component_references_valid": true
+    }
+  },
+  "physical_fit_verified": false,
+  "slicing_verified": false,
+  "base_case_release": "cad/v4/releases/mcu-external-r003/manifest.json"
+}

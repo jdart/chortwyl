@@ -1,0 +1,234 @@
+{
+  "sources": {
+    "Cover": "cad/v4/build/cover-chamfer-r002-cold-01/covers/RightBottomCover.brep"
+  },
+  "coupons": [
+    {
+      "name": "01-Panel-front-case",
+      "source": "Right",
+      "low": [
+        26,
+        -39,
+        24
+      ],
+      "high": [
+        46,
+        -21,
+        46
+      ],
+      "purpose": "Front panel locator/recess, M2 screw bearing/driver bore and actual wider attachment",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "02-Panel-front-mate",
+      "source": "Panel",
+      "low": [
+        25.5,
+        -33,
+        25
+      ],
+      "high": [
+        34.5,
+        -22,
+        50
+      ],
+      "purpose": "Actual front right panel peg and tapping pilot",
+      "rotation_x_deg": 172
+    },
+    {
+      "name": "03-Panel-rear-case",
+      "source": "Right",
+      "low": [
+        26,
+        26,
+        34
+      ],
+      "high": [
+        46,
+        40,
+        55
+      ],
+      "purpose": "Rear panel mount and relieved roof edge",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "04-Panel-rear-mate",
+      "source": "Panel",
+      "low": [
+        25.5,
+        27,
+        32
+      ],
+      "high": [
+        34.5,
+        38,
+        50
+      ],
+      "purpose": "Actual rear right panel peg, pilot and rear plate edge",
+      "rotation_x_deg": 172
+    },
+    {
+      "name": "05-Seam-front-left",
+      "source": "Left",
+      "low": [
+        -12,
+        -72,
+        -2
+      ],
+      "high": [
+        5.600000000000001,
+        -19,
+        37
+      ],
+      "purpose": "Front integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "06-Seam-front-right",
+      "source": "Right",
+      "low": [
+        0,
+        -72,
+        -2
+      ],
+      "high": [
+        12,
+        -19,
+        37
+      ],
+      "purpose": "Front integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "07-Seam-rear-left",
+      "source": "Left",
+      "low": [
+        -12,
+        57,
+        -2
+      ],
+      "high": [
+        5.600000000000001,
+        83,
+        48
+      ],
+      "purpose": "Rear integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "08-Seam-rear-right",
+      "source": "Right",
+      "low": [
+        0,
+        57,
+        -2
+      ],
+      "high": [
+        12,
+        83,
+        48
+      ],
+      "purpose": "Rear integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "09-Cover-screw-case",
+      "source": "Right",
+      "low": [
+        151,
+        -112,
+        -2
+      ],
+      "high": [
+        169,
+        -95,
+        9
+      ],
+      "purpose": "Actual 2.5 mm blind case pilot, seat and retained material above",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "10-Cover-screw-mate",
+      "source": "Cover",
+      "low": [
+        151,
+        -112,
+        -5
+      ],
+      "high": [
+        169,
+        -95,
+        0
+      ],
+      "purpose": "Actual matching bottom-cover M3 countersink and 3.3 mm clearance",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "11-Cover-tab-case",
+      "source": "Right",
+      "low": [
+        210,
+        -52,
+        -2
+      ],
+      "high": [
+        224,
+        -36,
+        8
+      ],
+      "purpose": "Actual outer-cover locating slot RightTab03",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "12-Cover-tab-mate",
+      "source": "Cover",
+      "low": [
+        210,
+        -52,
+        -5
+      ],
+      "high": [
+        224,
+        -36,
+        0
+      ],
+      "purpose": "Actual outer-cover locating tab RightTab03",
+      "rotation_x_deg": 0
+    },
+    {
+      "name": "13-Switch-opening",
+      "source": "Right",
+      "low": [
+        108,
+        32,
+        -2
+      ],
+      "high": [
+        132,
+        57,
+        17
+      ],
+      "purpose": "Actual C4 middle switch opening, clips and sloping seating frame",
+      "rotation_x_deg": 0
+    }
+  ],
+  "profile": "cad/v4/inputs/peaked-case-print-r001/profile.json",
+  "helpers": {
+    "native": "scripts/v4/fitment_coupons/r003/native.py",
+    "validator": "scripts/v4/case_mesh/r034/validate.py",
+    "exact": "scripts/v4/case_mesh/r027/exact_intersection.py",
+    "topology": "scripts/v4/source_join/r008/point_clearance.py"
+  },
+  "project": "scripts/v4/mcu_external/r020/kit_project.py",
+  "policy": "No support blockers on panel mounts or mount bores. All coupons use current exact nominal mating geometry; no tolerance variants or scaling. Case coupons retain original world-Z print direction.",
+  "representation_note": "Original source interfaces retained. New cover chamfer is 40 degrees from the underside, 2 mm deep, with a 2/tan(40) horizontal inset. Source tolerances are not reset.",
+  "crop_representation_increment_mm": 2e-07,
+  "retained_native": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/FitmentCoupons.FCStd",
+  "retained_stls": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons",
+  "updated_indices": [
+    10,
+    12
+  ],
+  "rim_project": "scripts/v4/bottom_covers/r007/coupon_project.py",
+  "rim_profile": "cad/v4/recipes/cover-chamfer-kit-r002/rim-profile.json"
+}

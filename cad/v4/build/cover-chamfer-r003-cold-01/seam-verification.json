@@ -1,0 +1,55 @@
+{
+  "parts": [
+    {
+      "side": "Left",
+      "internal_seams": [
+        {
+          "x_mm": -82.15,
+          "verified_square_wall_height_mm": 2.5,
+          "interior_wall_samples": 30,
+          "maximum_native_sample_gap_mm": 0.0
+        }
+      ],
+      "exterior_bevel_min_degrees": 39.92407756811296,
+      "exterior_bevel_max_degrees": 40.01608900554214
+    },
+    {
+      "side": "Center",
+      "internal_seams": [
+        {
+          "x_mm": -81.85,
+          "verified_square_wall_height_mm": 2.5,
+          "interior_wall_samples": 30,
+          "maximum_native_sample_gap_mm": 0.0
+        },
+        {
+          "x_mm": 81.85,
+          "verified_square_wall_height_mm": 2.5,
+          "interior_wall_samples": 30,
+          "maximum_native_sample_gap_mm": 0.0
+        }
+      ],
+      "exterior_bevel_min_degrees": 39.97918170544245,
+      "exterior_bevel_max_degrees": 40.0007342771066
+    },
+    {
+      "side": "Right",
+      "internal_seams": [
+        {
+          "x_mm": 82.15,
+          "verified_square_wall_height_mm": 2.5,
+          "interior_wall_samples": 30,
+          "maximum_native_sample_gap_mm": 0.0
+        }
+      ],
+      "exterior_bevel_min_degrees": 39.924077568079944,
+      "exterior_bevel_max_degrees": 40.01608900560493
+    }
+  ],
+  "construction": "Fresh original cover seeds; internal seam edges excluded before native chamfer construction",
+  "exterior_angle_degrees": 40.0,
+  "vertical_depth_mm": 2.0,
+  "horizontal_inset_mm": 2.38350718518842,
+  "interpanel_clearance_unchanged": true,
+  "scope": "Interior seam walls remain square at the original X positions; exterior-bevel cuts can meet the seam endpoints at the exposed front/rear rim."
+}

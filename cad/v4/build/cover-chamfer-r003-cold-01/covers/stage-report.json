@@ -1,0 +1,668 @@
+{
+  "stage": "covers",
+  "identity": {
+    "recipe_sha256": "cecc249a62ea9a73ea42faaff8cda0763a7e5a7395b96b929a455520031edf62",
+    "stage": {
+      "id": "covers",
+      "depends": [],
+      "code": "scripts/v4/bottom_covers/r008/build.py",
+      "parameters": "cad/v4/recipes/cover-chamfer-r003/covers.json"
+    },
+    "files": [
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/Center.brep",
+        "sha256": "804e660a12ff77fef7f6d80196b4b1ac538d576c0304f36db7f97ac6118b371a"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/CenterBottomCover-baseline.stl",
+        "sha256": "223f0f08474e15da59e4eebee5d193a587b1e0c23edd8b3c202cd0c167b2c6e5"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/Left.brep",
+        "sha256": "f8b326cb6d0a125f124d407adbee0a6de9664663245102e1a30ed068bf8e2e58"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/LeftBottomCover-baseline.stl",
+        "sha256": "3cebe98ecc680c76bd5e85d2c55dca801842a31dcfed662efe59cb1605a08f83"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/Right.brep",
+        "sha256": "ff02f0db5cd99e0696b805fe42878cf5d6b3d9499cc9d6d8550931ec669be6ce"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/RightBottomCover-baseline.stl",
+        "sha256": "e328b9d5a99548d0f281badb427eb0935c1b71ea0d1b09ef677b334f788230f4"
+      },
+      {
+        "path": "cad/v4/inputs/cover-chamfer-r001/provenance.json",
+        "sha256": "0fa462c0d723416ba158a54ec4e43bc1f5634d4f32ec48d264babd58c1db0f29"
+      },
+      {
+        "path": "cad/v4/recipes/cover-chamfer-r001/covers.json",
+        "sha256": "2a71e57fa9ea693010a05c4100bd1b8a81cad977bf5fdc3986e5826977e11e13"
+      },
+      {
+        "path": "cad/v4/recipes/cover-chamfer-r002/covers.json",
+        "sha256": "2bff4aa38f2cfacc8d13afa5a22379c04f0c2c176f58fa470b8a9b8b85c0020b"
+      },
+      {
+        "path": "cad/v4/recipes/cover-chamfer-r003/covers.json",
+        "sha256": "386e11ad664cb987722d300992c826c31b4128f069f0795c431b297e85fe9917"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r003/capture.py",
+        "sha256": "736050dfb9f9c72b6718bbc0ab936942ccb1ac8ea928319b59c7ec14829edbf7"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r004/build.py",
+        "sha256": "7a5b8ce16e4a7bd3a1f5e1c9149895af145c629b48107fe9c328ce1b20c77e9d"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r004/center.py",
+        "sha256": "374d194041520990e5ddf8e1065a63130f97f0a7ee719e4ee433f73cd26c1d18"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r004/cold.py",
+        "sha256": "b5ff624a3ca04c7e25314930096f8b7dcc916518401aa4b08171e00664339192"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r004/declare.py",
+        "sha256": "1c96c31f3bea772ba4fd2b040b1400aea042b92d3a8bd44736ffdaed261b7d51"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r006/build.py",
+        "sha256": "d2daa735ea7cc88cd17f95f9cc9ccdc2868ff67b395a7e869c7044db388eff10"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r006/center.py",
+        "sha256": "893dae728f324d43656c421880397c24cf19eed74bf034d8a3490a90818cf758"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r006/cold.py",
+        "sha256": "5b9447000c0a51026e6008ef727104fd49afb1e3a57a2b1e1f3a178453ebf4e3"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r006/geometry.py",
+        "sha256": "83b800608bf982d53ac743c0dd7f13d65df127115b1bf953231c6098fa64faca"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r006/prepare.py",
+        "sha256": "a1dabee4e7f6548aa956104daa4f0026c38483d4007edf2a00502da387432402"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r008/build.py",
+        "sha256": "a91514f6f3ec2c81c816e378fab491cbe775f571af94375e2874b4368fb8df76"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r008/cold.py",
+        "sha256": "b8ce45934e23c6ab6607a717bdc6403cd4fe819786f8c66f0c7b7420e14e3dbe"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r008/geometry.py",
+        "sha256": "a1cd4b9a8599486d01a8df92e429c490e3389aa8ef3a4b2cf7662f221aa3f729"
+      },
+      {
+        "path": "scripts/v4/bottom_covers/r008/prepare.py",
+        "sha256": "fd57e2f8ed75f6475e68aeabbfef6536a92354c156285aee7be99e740d77c4a3"
+      },
+      {
+        "path": "scripts/v4/case_mesh/r027/exact_intersection.py",
+        "sha256": "11a23740465ffb85a2339082c4c15b6bfa00426a1e0f24313f4e2bef5905f53f"
+      },
+      {
+        "path": "scripts/v4/case_mesh/r034/validate.py",
+        "sha256": "a79539920ed912e4f683779ee01227f3c609821803021bf92e411f7e42f95995"
+      },
+      {
+        "path": "scripts/v4/runner/r002/run.py",
+        "sha256": "074b44def57c35f550a255db8d10761d7968710a1a6399a3739702893810e462"
+      },
+      {
+        "path": "scripts/v4/standalone_cases/r004/signature.py",
+        "sha256": "412b38c218011c9dc398a739c7711d5b380c37c341743619bc790d9da57de9bc"
+      }
+    ],
+    "parents": {},
+    "environment": {
+      "FreeCAD": [
+        "1",
+        "1",
+        "4",
+        "20260928 (Git shallow)",
+        "Unknown",
+        "2026/09/28 13:46:34",
+        "(HEAD detached at 4fd3bf320)",
+        "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+      ],
+      "OCCT": "7.8.1",
+      "Python": "3.11.14"
+    }
+  },
+  "identity_sha256": "c9769d10c727426b518bf05f6de4f727bd1448179b867d8899400fa6f4e932b1",
+  "evidence": {
+    "native_reopened_checks_passed": true,
+    "covers": [
+      {
+        "side": "Left",
+        "chamfer_mm": 2.0,
+        "angle_degrees": 40.0,
+        "angle_reference": "Underside plane",
+        "horizontal_inset_mm": 2.38350718518842,
+        "remaining_straight_rim_mm": 0.5,
+        "excluded_internal_seam_x_mm": [
+          -82.15
+        ],
+        "preserved_interface_faces": 49,
+        "source_maximum_tolerance_mm": 0.000150426169859,
+        "new_maximum_tolerance_mm": 0.00449769531698209,
+        "construction": {
+          "method": "Native unequal-leg chamfer; horizontal inset measured on underside reference face"
+        },
+        "removed_native_volume_mm3": 1040.723168758297,
+        "stl": {
+          "facets": 5262,
+          "topology": {
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "duplicate_facets": 0,
+            "winding_conflicts": 0,
+            "degenerate_facets": 0,
+            "nonmanifold_vertices": 0
+          },
+          "mesh_closed": true,
+          "mesh_components": 1,
+          "self_intersection_pairs": 0,
+          "intersection_audit": {
+            "candidate_pairs": 0,
+            "actual_intersections": [],
+            "classifications": {},
+            "pairs": [],
+            "predicate": "Exact rational arithmetic on saved binary coordinates"
+          },
+          "signed_volume_mm3": 56055.697613794975,
+          "bounds_mm": [
+            [
+              -220.91839599609375,
+              -111.73052215576172,
+              -4.5
+            ],
+            [
+              -82.1500015258789,
+              91.9905776977539,
+              -1.0
+            ]
+          ],
+          "section_preflight": {
+            "nominal_layer_step_mm": 0.2,
+            "layers_checked": 17,
+            "all_contours_closed_and_valid": true,
+            "layers": [
+              {
+                "z_mm": -4.327,
+                "contours": 26,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -4.127,
+                "contours": 26,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.9269999999999996,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.7269999999999994,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.5269999999999992,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.326999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.126999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.9269999999999987,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.7269999999999985,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.5269999999999984,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.326999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.126999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.9269999999999978,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.7269999999999976,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.5269999999999975,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.3269999999999973,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.1269999999999971,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              }
+            ],
+            "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+          }
+        }
+      },
+      {
+        "side": "Center",
+        "chamfer_mm": 2.0,
+        "angle_degrees": 40.0,
+        "angle_reference": "Underside plane",
+        "horizontal_inset_mm": 2.38350718518842,
+        "remaining_straight_rim_mm": 0.5,
+        "excluded_internal_seam_x_mm": [
+          -81.85,
+          81.85
+        ],
+        "preserved_interface_faces": 64,
+        "source_maximum_tolerance_mm": 0.000121843476684,
+        "new_maximum_tolerance_mm": 0.00023726912289854152,
+        "construction": {
+          "method": "Native joined-curve auxiliary bevel envelope, intersected with original cover; all source material above the bevel retained",
+          "sampled_bidirectional_outline_gap_mm": 2.838537993710328e-07,
+          "construction_budget_mm": 0.005
+        },
+        "removed_native_volume_mm3": 926.350771964746,
+        "stl": {
+          "facets": 5038,
+          "topology": {
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "duplicate_facets": 0,
+            "winding_conflicts": 0,
+            "degenerate_facets": 0,
+            "nonmanifold_vertices": 0
+          },
+          "mesh_closed": true,
+          "mesh_components": 1,
+          "self_intersection_pairs": 0,
+          "intersection_audit": {
+            "candidate_pairs": 0,
+            "actual_intersections": [],
+            "classifications": {},
+            "pairs": [],
+            "predicate": "Exact rational arithmetic on saved binary coordinates"
+          },
+          "signed_volume_mm3": 66036.21392365919,
+          "bounds_mm": [
+            [
+              -81.8499984741211,
+              -88.78553009033203,
+              -4.5
+            ],
+            [
+              81.8499984741211,
+              90.65217590332031,
+              -1.0
+            ]
+          ],
+          "section_preflight": {
+            "nominal_layer_step_mm": 0.2,
+            "layers_checked": 17,
+            "all_contours_closed_and_valid": true,
+            "layers": [
+              {
+                "z_mm": -4.327,
+                "contours": 29,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -4.127,
+                "contours": 29,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.9269999999999996,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.7269999999999994,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.5269999999999992,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.326999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.126999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.9269999999999987,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.7269999999999985,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.5269999999999984,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.326999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.126999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.9269999999999978,
+                "contours": 11,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.7269999999999976,
+                "contours": 11,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.5269999999999975,
+                "contours": 11,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.3269999999999973,
+                "contours": 11,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.1269999999999971,
+                "contours": 11,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              }
+            ],
+            "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+          }
+        }
+      },
+      {
+        "side": "Right",
+        "chamfer_mm": 2.0,
+        "angle_degrees": 40.0,
+        "angle_reference": "Underside plane",
+        "horizontal_inset_mm": 2.38350718518842,
+        "remaining_straight_rim_mm": 0.5,
+        "excluded_internal_seam_x_mm": [
+          82.15
+        ],
+        "preserved_interface_faces": 49,
+        "source_maximum_tolerance_mm": 0.000150426169859,
+        "new_maximum_tolerance_mm": 0.00449769533668392,
+        "construction": {
+          "method": "Native unequal-leg chamfer; horizontal inset measured on underside reference face"
+        },
+        "removed_native_volume_mm3": 1047.267630485905,
+        "stl": {
+          "facets": 5240,
+          "topology": {
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "duplicate_facets": 0,
+            "winding_conflicts": 0,
+            "degenerate_facets": 0,
+            "nonmanifold_vertices": 0
+          },
+          "mesh_closed": true,
+          "mesh_components": 1,
+          "self_intersection_pairs": 0,
+          "intersection_audit": {
+            "candidate_pairs": 0,
+            "actual_intersections": [],
+            "classifications": {},
+            "pairs": [],
+            "predicate": "Exact rational arithmetic on saved binary coordinates"
+          },
+          "signed_volume_mm3": 56055.712989998865,
+          "bounds_mm": [
+            [
+              82.1500015258789,
+              -111.73052215576172,
+              -4.5
+            ],
+            [
+              220.91839599609375,
+              91.9905776977539,
+              -1.0
+            ]
+          ],
+          "section_preflight": {
+            "nominal_layer_step_mm": 0.2,
+            "layers_checked": 17,
+            "all_contours_closed_and_valid": true,
+            "layers": [
+              {
+                "z_mm": -4.327,
+                "contours": 26,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -4.127,
+                "contours": 26,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.9269999999999996,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.7269999999999994,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.5269999999999992,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.326999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -3.126999999999999,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.9269999999999987,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.7269999999999985,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.5269999999999984,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.326999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -2.126999999999998,
+                "contours": 5,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.9269999999999978,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.7269999999999976,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.5269999999999975,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.3269999999999973,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              },
+              {
+                "z_mm": -1.1269999999999971,
+                "contours": 8,
+                "closed_and_valid": true,
+                "collapsed_numeric_segments": 0
+              }
+            ],
+            "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+          }
+        }
+      }
+    ],
+    "source_boundary": "Exact accepted native cover solids with baseline tessellations identical to current print triangles; no STL conversion or reconstruction from primitives.",
+    "scope": "Two millimeter deep, 40-degree underside exposed-perimeter chamfers; internal panel splits remain square. Top seats, screw seats/bores and locating tabs preserved. No case or production print edits. Physical fit, stiffness and slicing unverified.",
+    "new_geometry_budget_mm": 0.005,
+    "input_tolerances_reset": false,
+    "mesh_repairs_used": false
+  },
+  "outputs": {
+    "BottomCovers.FCStd": "cf0dc52fbac89d995a5f2a213640ec6d3dd48c601dca0959ad6b6fea29d0f038",
+    "Center-validation.log": "ef47c0a2742509827e4f469d83e58175a23b3671c3e4c90463f07afd9671f959",
+    "CenterAuxChamferEdgeSelection.json": "1de32e4eda0a89dab9f9c4e86fef0a1585461b8d5db46916b424808f070ad63b",
+    "CenterAuxChamferInput.brep": "602045b05283518b01332595f480d14f8b3283b177ed56782240a2221d6f1679",
+    "CenterAuxChamferResult.brep": "c9ffc07beb39e99706f9939c10a76200ad25891ee7780a6467bf938fbe465ffd",
+    "CenterBeveledEnvelope.brep": "973eb91b79e0afa617b2335b4cf08268549b52a495cd0a2dd3fe8002577d7bbe",
+    "CenterBottomCover-mesh-check.json": "7286a4abc5ffe6d7c6a6a59aca036a968d88de6a742ab06b46d8e69fb4821fb0",
+    "CenterBottomCover.brep": "1d819fb6da921d5b0b85863b3c2bf910b994de3d9ea5618b916e0da1c047de11",
+    "CenterBottomCover.stl": "b808856ed98a5ca8bf7cc019f59abb7053d5f5e55fa7e5ad4980fa0a3389cf4d",
+    "CenterEnvelopeProfile.brep": "1294baeeacb9a953d5515bce74eb7794123e33d64f1f235b0aad1d50f05aab94",
+    "Left-validation.log": "0b607e82787840ef1b15ba9016bd94e32255ce5f64db077f7fc4d2cf41755da0",
+    "LeftBottomCover-mesh-check.json": "74d0fde15ff2a21de0bb030bdc2f8e7b73f4022dce224375e25f258ec0ff1956",
+    "LeftBottomCover.brep": "73bbb2e29ad92c87952c5112a3abd00de5b7f92c1f5008435a5f050a2e9b55c2",
+    "LeftBottomCover.stl": "ceabce876a9e46edbc2bee095298c961f0301e8aca8c274f28986cab9d180c73",
+    "LeftChamferEdgeSelection.json": "03d10d12792af07f93318e9428f50455588aad21cdf4bd984a8ad40a4af55862",
+    "LeftChamferInput.brep": "f8b326cb6d0a125f124d407adbee0a6de9664663245102e1a30ed068bf8e2e58",
+    "LeftChamferResult.brep": "7e1991834575db01648179fe5bc757517567ac81850a02e51d2d753f7ee1a20b",
+    "Right-validation.log": "0fdd6e609e2811ca2fb8e64b9e0a408c69276f68fdcf3a12ba40814cfa540d0a",
+    "RightBottomCover-mesh-check.json": "7b1de026a1a9b15f2fe1811370d0a62bf05fc67d7b4597ce2168ee1142b90322",
+    "RightBottomCover.brep": "bde2e031cd3d6aea558569a31cd94c6e661090042116f7775187c44aa21e85dd",
+    "RightBottomCover.stl": "6538ecb38b9af9e720737eeda2624687e1654a6505ffab9a03aa1d5354f51384",
+    "RightChamferEdgeSelection.json": "226c1be0bf1909da478aa9231398558b39c980cf5eb908a8d35420c253e651a7",
+    "RightChamferInput.brep": "ff02f0db5cd99e0696b805fe42878cf5d6b3d9499cc9d6d8550931ec669be6ce",
+    "RightChamferResult.brep": "b6d29d1e321377dff780afaedb1513b2fc3dcdc86a40c08575740112f253a142",
+    "validation.json": "02e97c62fb7106ccdb57f1b4b909ca53820b7b2d0b17855eb35ca7ab5966e7ce"
+  }
+}

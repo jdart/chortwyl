@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "Left": "cad/v4/inputs/cover-chamfer-r001/Left.brep",
+    "Center": "cad/v4/inputs/cover-chamfer-r001/Center.brep",
+    "Right": "cad/v4/inputs/cover-chamfer-r001/Right.brep"
+  },
+  "chamfer_mm": 2.0,
+  "bottom_z_mm": -4.5,
+  "new_geometry_budget_mm": 0.005,
+  "center": "scripts/v4/bottom_covers/r006/center.py",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py",
+  "angle_from_underside_degrees": 40.0,
+  "geometry": "scripts/v4/bottom_covers/r006/geometry.py"
+}

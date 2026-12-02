@@ -1,0 +1,40 @@
+{
+  "skin": "scripts/v4/mcu_external/r005/skin.py",
+  "new_cut_tolerance_budget_mm": 0.005,
+  "interfaces": "cad/v4/inputs/mcu-external-r001",
+  "screw_x": [
+    25.8,
+    44.5
+  ],
+  "screw_z": 15.25,
+  "rear_y": 84.0012048247964,
+  "ear_front_y": 77.0,
+  "pilot_floor_y": 78.0,
+  "screw_length_mm": 8.0,
+  "pilot_radius": 0.85,
+  "clearance_radius": 1.1,
+  "head_radius": 2.0,
+  "shaft_radius": 1.0,
+  "sink_radius": 2.1,
+  "sink_depth_mm": 1.0,
+  "spotface_radius": 2.2,
+  "spotface_recess_mm": 0.1,
+  "reference_names": [
+    "MCUBoardEnvelopeReference",
+    "SuperMiniUSBMeasuredFlushReference",
+    "SuperMiniEndComponentReference",
+    "USBCableOvermoldAllowanceReference",
+    "SuperMiniBatteryWireLeftReference",
+    "SuperMiniBatteryWireRightReference",
+    "SuperMiniRowWiresLeftReference",
+    "SuperMiniRowWiresRightReference",
+    "SuperMiniTopRowWiresLeftReference",
+    "SuperMiniTopRowWiresRightReference"
+  ],
+  "native": "scripts/v4/flare_restart/r100/parallel.py",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py",
+  "side": "Right",
+  "parent": "ramp-right"
+}

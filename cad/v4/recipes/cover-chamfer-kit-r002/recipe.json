@@ -1,0 +1,672 @@
+{
+  "revision": "cover-chamfer-kit-r002",
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "20260928 (Git shallow)",
+      "Unknown",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 4fd3bf320)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "Python": "3.11.14"
+  },
+  "files": [
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/01-Panel-front-case.stl",
+      "sha256": "ce0c3ec420adf74565a242a981ae4dd6e88b80295dbf82454314e79b6507778e"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/02-Panel-front-mate.stl",
+      "sha256": "2d2a0787fa5d18189cbd4bed5c28bb58ae03e900e203b271cb55978b232c8299"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/03-Panel-rear-case.stl",
+      "sha256": "9035635473fbb61e99c31c867f43382748974f9071be03bb3b85e8796022df90"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/04-Panel-rear-mate.stl",
+      "sha256": "7826d36b60d3cb0e128d1c15621081ed208185239782f5ab301072f26a90035f"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/05-Seam-front-left.stl",
+      "sha256": "20449def1c8ed8174183e1713e582dfe8a54be0a7be4edafb6735ce5559ab536"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/06-Seam-front-right.stl",
+      "sha256": "4886fac47f74f203041838ed8ec32875e5824ffecd3789989e52a8eec139aa5d"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/07-Seam-rear-left.stl",
+      "sha256": "91c0f0b38d4e49a3e3e60213d8519f9cb46abd4a263d4ae78b17936a8874c31f"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/08-Seam-rear-right.stl",
+      "sha256": "7db828c5cdd168066fd5470388f2ea589b5be95490070fb27c1967a3a91435bc"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/09-Cover-screw-case.stl",
+      "sha256": "dd6d0fb25bb1de5ac0fdc40b45834fa38577fb304cd96c8fecaee6f33ec60eae"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/10-Cover-screw-mate.stl",
+      "sha256": "4ddbe59508271c59ba687914c00724c3bada7646d2bc24290abbdd1c3b3242c8"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/11-Cover-tab-case.stl",
+      "sha256": "00592ad3221037283a35618f7045d7b287a0bfb7139c20c13047dd0af7fe8aa6"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/12-Cover-tab-mate.stl",
+      "sha256": "2b6893f20a9a5916471c499180f33d15daca3efb5986032ae89ddff423afdb9b"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/13-Switch-opening.stl",
+      "sha256": "870b829b446970c7a765fda6dd8f4664e18c8fdbbf4ea4f7e257b1c90f9fbc8c"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-kit-r001-cold-01/coupons/FitmentCoupons.FCStd",
+      "sha256": "c2f85cdc18c1974484a188592d0d3f8d2f0a7a59e82300d06983389a8c449bdf"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-r001-cold-01/covers/RightBottomCover.brep",
+      "sha256": "dae0a4a0385dbbba66f2a94fb46134e9c6f2a7cc9168afd3e48395c87c9bb9a3"
+    },
+    {
+      "path": "cad/v4/build/cover-chamfer-r002-cold-01/covers/RightBottomCover.brep",
+      "sha256": "03d7220b450ee4af567de4b27dbf6dfaa9f1bdab86f6cd684f66ad6648c7fe89"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/01-Panel-front-case.stl",
+      "sha256": "ce0c3ec420adf74565a242a981ae4dd6e88b80295dbf82454314e79b6507778e"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/02-Panel-front-mate.stl",
+      "sha256": "2d2a0787fa5d18189cbd4bed5c28bb58ae03e900e203b271cb55978b232c8299"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/03-Panel-rear-case.stl",
+      "sha256": "9035635473fbb61e99c31c867f43382748974f9071be03bb3b85e8796022df90"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/04-Panel-rear-mate.stl",
+      "sha256": "7826d36b60d3cb0e128d1c15621081ed208185239782f5ab301072f26a90035f"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/05-Seam-front-left.stl",
+      "sha256": "20449def1c8ed8174183e1713e582dfe8a54be0a7be4edafb6735ce5559ab536"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/06-Seam-front-right.stl",
+      "sha256": "4886fac47f74f203041838ed8ec32875e5824ffecd3789989e52a8eec139aa5d"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/07-Seam-rear-left.stl",
+      "sha256": "91c0f0b38d4e49a3e3e60213d8519f9cb46abd4a263d4ae78b17936a8874c31f"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/08-Seam-rear-right.stl",
+      "sha256": "7db828c5cdd168066fd5470388f2ea589b5be95490070fb27c1967a3a91435bc"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/09-Cover-screw-case.stl",
+      "sha256": "dd6d0fb25bb1de5ac0fdc40b45834fa38577fb304cd96c8fecaee6f33ec60eae"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/10-Cover-screw-mate.stl",
+      "sha256": "863dbcf082f7d4b82253e2f17c487290b95a71e3e6a788b9c91b111e7bd322e3"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/11-Cover-tab-case.stl",
+      "sha256": "00592ad3221037283a35618f7045d7b287a0bfb7139c20c13047dd0af7fe8aa6"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/12-Cover-tab-mate.stl",
+      "sha256": "e71f587cf59773bad0d66409b39ec601094329287417f8d873790abec3a23130"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/13-Switch-opening.stl",
+      "sha256": "870b829b446970c7a765fda6dd8f4664e18c8fdbbf4ea4f7e257b1c90f9fbc8c"
+    },
+    {
+      "path": "cad/v4/build/dovetail-support-kit-r001-cold-01/coupons/FitmentCoupons.FCStd",
+      "sha256": "ae6878756275fa496f5a6c845eae3a1b22f31c341d0ec1ed69daacdaeb0827a1"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/01-Panel-front-case.stl",
+      "sha256": "ce0c3ec420adf74565a242a981ae4dd6e88b80295dbf82454314e79b6507778e"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/02-Panel-front-mate.stl",
+      "sha256": "2d2a0787fa5d18189cbd4bed5c28bb58ae03e900e203b271cb55978b232c8299"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/03-Panel-rear-case.stl",
+      "sha256": "9035635473fbb61e99c31c867f43382748974f9071be03bb3b85e8796022df90"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/04-Panel-rear-mate.stl",
+      "sha256": "7826d36b60d3cb0e128d1c15621081ed208185239782f5ab301072f26a90035f"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/05-Seam-front-left.stl",
+      "sha256": "20449def1c8ed8174183e1713e582dfe8a54be0a7be4edafb6735ce5559ab536"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/06-Seam-front-right.stl",
+      "sha256": "4886fac47f74f203041838ed8ec32875e5824ffecd3789989e52a8eec139aa5d"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/07-Seam-rear-left.stl",
+      "sha256": "91c0f0b38d4e49a3e3e60213d8519f9cb46abd4a263d4ae78b17936a8874c31f"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/08-Seam-rear-right.stl",
+      "sha256": "7db828c5cdd168066fd5470388f2ea589b5be95490070fb27c1967a3a91435bc"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/09-Cover-screw-case.stl",
+      "sha256": "dd6d0fb25bb1de5ac0fdc40b45834fa38577fb304cd96c8fecaee6f33ec60eae"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/10-Cover-screw-mate.stl",
+      "sha256": "863dbcf082f7d4b82253e2f17c487290b95a71e3e6a788b9c91b111e7bd322e3"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/11-Cover-tab-case.stl",
+      "sha256": "00592ad3221037283a35618f7045d7b287a0bfb7139c20c13047dd0af7fe8aa6"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/12-Cover-tab-mate.stl",
+      "sha256": "e71f587cf59773bad0d66409b39ec601094329287417f8d873790abec3a23130"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/13-Switch-opening.stl",
+      "sha256": "870b829b446970c7a765fda6dd8f4664e18c8fdbbf4ea4f7e257b1c90f9fbc8c"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/FitmentCoupons.FCStd",
+      "sha256": "ceed60b6c98daf4f68ac06ec860aec4730c659b6d4a25b13bc0a06700f65008f"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Case.FCStd",
+      "sha256": "235dd07fecc78c04adf0d361399592db934105b96df1e2b02b2477338fc1ba53"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Case.brep",
+      "sha256": "10dfcc5258a7e2b9b952296b268cde8348e379d782e6939208f88e5de472fc1d"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/RightKeyboard.stl",
+      "sha256": "e01d18a327d434fbbb5e810f3cc9e6ba75e54b544e10bb19694ec4be71837da6"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/Case.FCStd",
+      "sha256": "9500236b607f9ccd0388d8968d49936a2fa34940cbfe463af496ac05e5696676"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/Case.brep",
+      "sha256": "9c4fef924030b85b694a723dde9e8985fc378250c6c2b22471baa46eb175adb2"
+    },
+    {
+      "path": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/LeftKeyboard.stl",
+      "sha256": "6d9d322b183b25c905dd8b7c99ac87a0ced0637d168b9d7563c0cdf1596cfdd1"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Center.brep",
+      "sha256": "804e660a12ff77fef7f6d80196b4b1ac538d576c0304f36db7f97ac6118b371a"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/CenterBottomCover-baseline.stl",
+      "sha256": "223f0f08474e15da59e4eebee5d193a587b1e0c23edd8b3c202cd0c167b2c6e5"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Left.brep",
+      "sha256": "f8b326cb6d0a125f124d407adbee0a6de9664663245102e1a30ed068bf8e2e58"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/LeftBottomCover-baseline.stl",
+      "sha256": "3cebe98ecc680c76bd5e85d2c55dca801842a31dcfed662efe59cb1605a08f83"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Right.brep",
+      "sha256": "ff02f0db5cd99e0696b805fe42878cf5d6b3d9499cc9d6d8550931ec669be6ce"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/RightBottomCover-baseline.stl",
+      "sha256": "e328b9d5a99548d0f281badb427eb0935c1b71ea0d1b09ef677b334f788230f4"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/provenance.json",
+      "sha256": "0fa462c0d723416ba158a54ec4e43bc1f5634d4f32ec48d264babd58c1db0f29"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r001/horizontal-cylinders.json",
+      "sha256": "c2771978d55cd02d62ee7795c9d0eb32efce16ea507afca4455b75ffa5568f69"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/LeftBaselineReference.brep",
+      "sha256": "ba55b29a7d162572bc6bbea2d00173040f79c649ab4f61ae5b445749567a47f8"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/LeftSurfaces.FCStd",
+      "sha256": "ed2cb1e0383bde66080562e2de551d3114f81da00c99e5efc90ba35792bac020"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/RightBaselineReference.brep",
+      "sha256": "eb8d69c191d12611cb054488774ffa8a393541e4d4305bcb82b6dce62b54c46d"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/RightSurfaces.FCStd",
+      "sha256": "cd31a9712ef91f8373f7790ba2ac724578522281710dfae6e9beb97f6639951f"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/boundaries.json",
+      "sha256": "1982d0381a2da1b93ffce03da5d1641694d49c9ccf3e4b96013f03ca04ec2da6"
+    },
+    {
+      "path": "cad/v4/inputs/direct-case-surfaces-r003/provenance.json",
+      "sha256": "04645cda01f80e591ab6c8aa73afdd7e847e1c361ca04796135cf18323cbe749"
+    },
+    {
+      "path": "cad/v4/inputs/integral-dovetail-r001/RearFemaleTool.brep",
+      "sha256": "86f809cf33b348b54d4a30abd480c9ae236d2e5676ab06a1b0ebcc9728128600"
+    },
+    {
+      "path": "cad/v4/inputs/integral-dovetail-r001/RearM3InsertReference.brep",
+      "sha256": "97c143a3075f4f046a17b9c0ad1edef98c397b91ac413790a91ee0df623302bf"
+    },
+    {
+      "path": "cad/v4/inputs/integral-dovetail-r001/RearM3ScrewReference.brep",
+      "sha256": "8f7420e096fe2cca0cd1e2c713652156cc7284f8b538e8d4dfde06ca5c1d81fe"
+    },
+    {
+      "path": "cad/v4/inputs/integral-dovetail-r001/RearMaleConstruction.brep",
+      "sha256": "a0ade9ab56702164123eb0a9945d5b4b8a9bde9e45e4685ac256d707c3ad869f"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/InternalHolder.brep",
+      "sha256": "255ea9c0ea65c7f3452a9b5de312c54be88fb00a08f8e325b2a9f9fe0444bda0"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/LoweredBaseReference.brep",
+      "sha256": "71843a0aaf183e88c940b443d85dbd19fb88698084cfaf72256b421a3fac46f5"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/MCUBoardEnvelopeReference.brep",
+      "sha256": "9b13f168c83ecd0a4ca4a974039493c436cad62a634acdb40c234de68cc35cb9"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/PullingVCap.brep",
+      "sha256": "6eca34765f9005fd67cd9f4a487374ae6736968ecc2498dc0f5c48cc5ca080aa"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniBatteryWireLeftReference.brep",
+      "sha256": "4e6aecd9e943d7b5f5f268d7d680807ce748b9f5b04bb69a7f33895f71568018"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniBatteryWireRightReference.brep",
+      "sha256": "08a09ee469b8581fb29255ec7e1f2e368752d82da7b8fbf20879669978a3e080"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniEndComponentReference.brep",
+      "sha256": "ab4b9b7016026f324a4de762ece39c1cd8f6c5cf7f8931936ea2cb7d9855b3e4"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniRowWiresLeftReference.brep",
+      "sha256": "83d87bfefdb7a06015833cd4a89223d184953d41e7b0a42212b527e0af050afc"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniRowWiresRightReference.brep",
+      "sha256": "ea7bfeffb3de4ec8fd9add9fccf1f4b23fc876e2d694545091ab0cdbec23a75a"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniTopRowWiresLeftReference.brep",
+      "sha256": "c30300c23e195585ba31b3ff0701f8365335941c57acb0304f62e59162fe3578"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniTopRowWiresRightReference.brep",
+      "sha256": "6f1ab2eb9fdd0e329eddd99f5b237874d7d0eab20a16e4a6905eadea6d48f919"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/SuperMiniUSBMeasuredFlushReference.brep",
+      "sha256": "3f2a9987dfa700d75791e2d9b1444081da8c1e5adbb8bfb61684b15c91b9c50b"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/USBCableOvermoldAllowanceReference.brep",
+      "sha256": "f664f05dee185616408f07cf1c55d3aa84c3b818bf27eff0f1ceb1e874606ad3"
+    },
+    {
+      "path": "cad/v4/inputs/mcu-external-r001/provenance.json",
+      "sha256": "12502b91205974f94b6ca1b666e949826195f708edb3caf9ddf919dfc228136d"
+    },
+    {
+      "path": "cad/v4/inputs/peaked-case-print-r001/profile.json",
+      "sha256": "285f20242b2ad6eff747423f215e670856426d37d0299d8186b07565a7e8460e"
+    },
+    {
+      "path": "cad/v4/inputs/plain-wall-foundation-r001/CenterPanel.brep",
+      "sha256": "94c50f3b7fa51c2b267a666bfc30c3ff41a2e9c02f32a0c642c01a805c7c221b"
+    },
+    {
+      "path": "cad/v4/inputs/right-finishing-work-r002/BottomCoverMountedCaseTool0.brep",
+      "sha256": "340dc4bfaeebea5ab1d646e2736c2d709c126724dbaa726ca8d138a6f11e8864"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1FrontUnderside.brep",
+      "sha256": "05408b093fd4d04ec0062a929ab022dc7b3722803de0093f64a77a7149a365dd"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1MiddleUnderside.brep",
+      "sha256": "504d086802fd94af420e5c79a9fa4ed79ed59f8d413ce0364653cde04635fb7a"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC1RearUnderside.brep",
+      "sha256": "beaeb82dee9b2b687a684fb345023c8b29166fcb152cb53a70dfa7f670fb3d1c"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2FrontUnderside.brep",
+      "sha256": "71390b04bafcb17da24a47e7b48f46085500eef8c738c5c4797b466f565705a6"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2MiddleUnderside.brep",
+      "sha256": "4ea5bb667935442d2250577f60b66b07bdc1383f7ac71a08a9f19e0d5b6491e5"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC2RearUnderside.brep",
+      "sha256": "651d833abfc49445fc35557012e1e14e271ff58fbe08720b39133bf5196e5719"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3FrontUnderside.brep",
+      "sha256": "9b0653d03158f2cd74f5f87cca568aefc1e01c7746a9701d0249878f2d3d44e4"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3MiddleUnderside.brep",
+      "sha256": "aede205ffcbfcbd255fd4043d7e64df1093f8ab3594862c60bbbfb1ccd09781b"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC3RearUnderside.brep",
+      "sha256": "53b5d5719368d201fd8c5d6a662a3b5ba3219090a5ad594643ee2ea17b3d8c18"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4FrontUnderside.brep",
+      "sha256": "f0aa33c2490180a6b37dc667038032b99473e3b886029afc542b5c90dc8c7cb3"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4MiddleUnderside.brep",
+      "sha256": "18f4f78bed519cd06a9dc50f0bf08da11c1408c83d55d0cec340cb9027fec76b"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC4RearUnderside.brep",
+      "sha256": "f805b4c886d203c54865992c10f19d0195ef5e8c00b22677be4a5e0b95c38650"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5FrontUnderside.brep",
+      "sha256": "6fb7831864960bf5d5df5bd93f71eb2a213e4ae2cc9ca2825bb7117e021df996"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5MiddleUnderside.brep",
+      "sha256": "efc18cc0fb012ef036202191b8a4069779b9b65aff45f3ca170aba236708a5a5"
+    },
+    {
+      "path": "cad/v4/inputs/underside-tools-r001/frame-roots/RightC5RearUnderside.brep",
+      "sha256": "5df87017681f4ee751bd3ac898ecafcaec089e16d4d28fbc27b802c4c650555c"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-kit-r001/parameters.json",
+      "sha256": "9aec940b282af4c6828208b9595452bb7a26542a376cb7dc0c6f3951b91d5ebd"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-kit-r001/rim-profile.json",
+      "sha256": "ef54d35607b46ca5213c89c160fa7a01ef94ecbc304e7e5303cb177071230985"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-kit-r002/parameters.json",
+      "sha256": "80f6cec1862e18d703489bbd9e52adc808eafe37c255211152b614f9b1994f2d"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-kit-r002/rim-profile.json",
+      "sha256": "ef54d35607b46ca5213c89c160fa7a01ef94ecbc304e7e5303cb177071230985"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r001/covers.json",
+      "sha256": "2a71e57fa9ea693010a05c4100bd1b8a81cad977bf5fdc3986e5826977e11e13"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r001/recipe.json",
+      "sha256": "c7b299333fe9347606ad46b996f1cd9f76935c84e0e7b5b12cd012551b6e3b6e"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r002/covers.json",
+      "sha256": "2bff4aa38f2cfacc8d13afa5a22379c04f0c2c176f58fa470b8a9b8b85c0020b"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r002/recipe.json",
+      "sha256": "c7cbae271e45f7158dfc4984b63621b15ea9cd2dc617736e11a76e260da0b7d8"
+    },
+    {
+      "path": "cad/v4/recipes/direct-fdm-case-r002/left.json",
+      "sha256": "1c4dfd7f6511f4e1f78bfe3737cb6ef91beda430adc915ba8ce5a66320db53df"
+    },
+    {
+      "path": "cad/v4/recipes/direct-fdm-case-r002/right.json",
+      "sha256": "ab53adf444591d2d10374b74783d258586473cd87d1b884e6a28144869003128"
+    },
+    {
+      "path": "cad/v4/recipes/direct-roof-case-r001/left.json",
+      "sha256": "71f3166761a288c9ca044e86346b02683b32f318aa99effb135cfb5384e5d798"
+    },
+    {
+      "path": "cad/v4/recipes/direct-roof-case-r001/right.json",
+      "sha256": "f51b1f4600790c49657e1757e7cb3f695a566c347944009236085883a8564e32"
+    },
+    {
+      "path": "cad/v4/recipes/dovetail-support-case-r001/left.json",
+      "sha256": "83b76212f86d7c5fc9971115cd56bb3a37b572ac2ccd79272aaaef4577363d2d"
+    },
+    {
+      "path": "cad/v4/recipes/dovetail-support-case-r001/right.json",
+      "sha256": "87f698ac5440603ff6b9171b8382ee198e1b54d4fe151d22de52203464fdf6bd"
+    },
+    {
+      "path": "cad/v4/recipes/mcu-external-case-r003/recipe.json",
+      "sha256": "9e97a50b1475c6dc6d6cccafdbff84ec69366fc5eb1a6a106ef5adb1db40ccfa"
+    },
+    {
+      "path": "cad/v4/recipes/mcu-external-case-r003/right.json",
+      "sha256": "dfded5c17a02205b00ea74561d1df104ba42d49d779be6091582a3896e0c3469"
+    },
+    {
+      "path": "cad/v4/recipes/mcu-external-kit-r001/parameters.json",
+      "sha256": "7d774574954ec836549530a142bbf4b5b23507f06ae9152d989224f318bb3d55"
+    },
+    {
+      "path": "cad/v4/recipes/profile-wall-case-r001/left.json",
+      "sha256": "8e3754e8b7efd774c830738fd6b1b0ff15bb1ceb4e7b83fee6f27127a12f60b1"
+    },
+    {
+      "path": "cad/v4/recipes/profile-wall-case-r001/right.json",
+      "sha256": "44e36621d42257575baeeb22585290d924a37c2f03d143aa7625498d3c43fa5d"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r003/capture.py",
+      "sha256": "736050dfb9f9c72b6718bbc0ab936942ccb1ac8ea928319b59c7ec14829edbf7"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/build.py",
+      "sha256": "7a5b8ce16e4a7bd3a1f5e1c9149895af145c629b48107fe9c328ce1b20c77e9d"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/center.py",
+      "sha256": "374d194041520990e5ddf8e1065a63130f97f0a7ee719e4ee433f73cd26c1d18"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/cold.py",
+      "sha256": "b5ff624a3ca04c7e25314930096f8b7dcc916518401aa4b08171e00664339192"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/declare.py",
+      "sha256": "1c96c31f3bea772ba4fd2b040b1400aea042b92d3a8bd44736ffdaed261b7d51"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r005/cold.py",
+      "sha256": "0fbd71ff3971a9ced45e829928535845ee0f210981a842b2e01c41594113f004"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r005/coupon_project.py",
+      "sha256": "221f5c6f69627e0bd9b50b7b0ed6e63d6169addddf8d47eddd372d1c270cc015"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r005/kit.py",
+      "sha256": "37cc4e8de25d943250b78db50a410cc5cd435c0a6adb1397d783b795d54e78f9"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r005/prepare.py",
+      "sha256": "679d73cea4823bef6e3424c88af799de37d0908737efc3a3c0d830b6b9be05a9"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/build.py",
+      "sha256": "d2daa735ea7cc88cd17f95f9cc9ccdc2868ff67b395a7e869c7044db388eff10"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/center.py",
+      "sha256": "893dae728f324d43656c421880397c24cf19eed74bf034d8a3490a90818cf758"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/cold.py",
+      "sha256": "5b9447000c0a51026e6008ef727104fd49afb1e3a57a2b1e1f3a178453ebf4e3"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/geometry.py",
+      "sha256": "83b800608bf982d53ac743c0dd7f13d65df127115b1bf953231c6098fa64faca"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/prepare.py",
+      "sha256": "a1dabee4e7f6548aa956104daa4f0026c38483d4007edf2a00502da387432402"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r007/cold.py",
+      "sha256": "5f7cf9d0c4de87253b675c2fae352e7e7238225ff0950b63efbde0df9a6cce7a"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r007/coupon_project.py",
+      "sha256": "219536d89f235d7ebbfa4ab28952b42cca592794d6a5facaafaf6477d0f3a21c"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r007/kit.py",
+      "sha256": "37cc4e8de25d943250b78db50a410cc5cd435c0a6adb1397d783b795d54e78f9"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r007/prepare.py",
+      "sha256": "2a953bc1b34614614edb57cb4901d9d9139160dda5b31668e1344dfd77202c85"
+    },
+    {
+      "path": "scripts/v4/case_mesh/r027/exact_intersection.py",
+      "sha256": "11a23740465ffb85a2339082c4c15b6bfa00426a1e0f24313f4e2bef5905f53f"
+    },
+    {
+      "path": "scripts/v4/case_mesh/r034/validate.py",
+      "sha256": "a79539920ed912e4f683779ee01227f3c609821803021bf92e411f7e42f95995"
+    },
+    {
+      "path": "scripts/v4/direct_case/r002/baseline.py",
+      "sha256": "d3d2259cc6047ebb7b3126f458cc7d846c182c4a797275f3f5e5e8da2aae7c44"
+    },
+    {
+      "path": "scripts/v4/direct_case/r003/holes.py",
+      "sha256": "61d02c2953e6746d5fab608c34b45070601e7634710f139432b74c55b0b16c4d"
+    },
+    {
+      "path": "scripts/v4/direct_case/r003/local.py",
+      "sha256": "e6403245c6c07068eadc119f9e7453de7e6c4c6a7cb3eec504afd6e5c9cfa944"
+    },
+    {
+      "path": "scripts/v4/fitment_coupons/r003/native.py",
+      "sha256": "b541792e0a2b0d34e37805215951d3e82d2c4d4e60d7d925e55903b1702594c4"
+    },
+    {
+      "path": "scripts/v4/flare_restart/r100/parallel.py",
+      "sha256": "bcf327565674280767246a5133deb40ea8e2c54a97ef5992a8d4dc2b918c16cb"
+    },
+    {
+      "path": "scripts/v4/front_step/r029/run.py",
+      "sha256": "f09c388d130555b45bbdfa7b92124deddbe53fa2a35329640e407d495284696e"
+    },
+    {
+      "path": "scripts/v4/mcu_external/r005/skin.py",
+      "sha256": "d3f119af2a01bccf34585f387709f5e3bbbced326860aff278acb43a581705f6"
+    },
+    {
+      "path": "scripts/v4/mcu_external/r009/build.py",
+      "sha256": "f126bfa85373b092eb4a716fc40de0a8d00181242a944e467b7565c51b4086c2"
+    },
+    {
+      "path": "scripts/v4/mcu_external/r020/kit_project.py",
+      "sha256": "916813705db05fc38dfd1305f70af311afd84ab85fad79562f656670449d2d46"
+    },
+    {
+      "path": "scripts/v4/mcu_external/r020/prepare.py",
+      "sha256": "c1b135e3ff4d0fc03fdb44e9b845a65de22b45d619363db621b65fe087a655ce"
+    },
+    {
+      "path": "scripts/v4/mcu_external/r020/run.py",
+      "sha256": "90d804ba9bce9e46601bc8e009aa610d5d3f0b0c0c61f78dfc46210c46a00181"
+    },
+    {
+      "path": "scripts/v4/panel_ribs/r004/build.py",
+      "sha256": "64a1eee815bf0f89f8ef880707efc98c9efd46c33c29e276adf0ec71ab53c24b"
+    },
+    {
+      "path": "scripts/v4/panel_ribs/r004/kit.py",
+      "sha256": "ae14132b33e8c415fd6d846a771952e64026340432d0c720a4bd8e10d82f1ada"
+    },
+    {
+      "path": "scripts/v4/panel_ribs/r004/prepare.py",
+      "sha256": "f31d0c3bdf27fbc33c7549544d08b61c87d2faba0e23b8e5c9104b6a4dec3931"
+    },
+    {
+      "path": "scripts/v4/panel_ribs/r004/run.py",
+      "sha256": "5079def979b6a4a54079ca075f1d8a121ce7a31378a29225c12ec3551fb38d06"
+    },
+    {
+      "path": "scripts/v4/runner/r002/run.py",
+      "sha256": "074b44def57c35f550a255db8d10761d7968710a1a6399a3739702893810e462"
+    },
+    {
+      "path": "scripts/v4/source_join/r008/point_clearance.py",
+      "sha256": "94fc09e7c1cc8c6e8ccbdc34b3838a31e40e44352c7a66dffbb8a30615313065"
+    },
+    {
+      "path": "scripts/v4/standalone_cases/r004/compare.py",
+      "sha256": "092f2aff9d2caf4165e8a30c0746949b3786d54ab5f1a4b31308455732542e51"
+    },
+    {
+      "path": "scripts/v4/standalone_cases/r004/signature.py",
+      "sha256": "412b38c218011c9dc398a739c7711d5b380c37c341743619bc790d9da57de9bc"
+    },
+    {
+      "path": "scripts/v4/wall_thickness/r006/build.py",
+      "sha256": "4d96324302c24244390f014d930b89b1d302e335ac884bc5376bd07776f8ab5b"
+    },
+    {
+      "path": "scripts/v4/wall_thickness/r006/declare.py",
+      "sha256": "69587039f60cf263b0d555587e0ddb83daea053b32ef41698f02c86461379b13"
+    },
+    {
+      "path": "scripts/v4/wall_thickness/r006/run.py",
+      "sha256": "74284ca10de5417ce1cbfb57006a6449142a19a0cf1e3f6ad2df60209d73bb48"
+    }
+  ],
+  "stages": [
+    {
+      "id": "coupons",
+      "depends": [],
+      "code": "scripts/v4/bottom_covers/r007/kit.py",
+      "parameters": "cad/v4/recipes/cover-chamfer-kit-r002/parameters.json"
+    }
+  ],
+  "source_boundary": "Fresh 40-degree cover mates 10/12; eleven other current coupon meshes retained. Dedicated rim coupon copies the exact validated piece 10, original case-Z print orientation."
+}

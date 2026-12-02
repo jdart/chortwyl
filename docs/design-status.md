@@ -1,5 +1,25 @@
 # Design status
 
+## Current V4 case and print set
+
+The current V4 case pair includes the continuous front roofs, PCB reliefs,
+4 mm original-profile corner walls and 45-degree rear dovetail supports. The
+right case and MCU holder use two M2×8 countersunk screws entering from the
+rear exterior. The three bottom covers have a 40-degree, 2 mm deep chamfer
+along the exposed outer rim. The internal cover seams stay square with a
+2.5 mm wall. The fitment kit includes the corresponding cover mates and
+separate cover-rim and MCU-mount coupons.
+
+The recorded builds for the case pair and cover set ran in empty output
+directories and passed native save/reopen and the documented mesh and
+section checks. Current full-case slicing, physical fit, and cover-rim
+strength remain unverified. This repository import checked the mesh and
+recipe input hashes against the handoff records.
+
+See the [print set](../print/README.md), the [V4 source and rebuild guide](v4-handoff.md),
+and the [case](../cad/v4/releases/mcu-external-r003/manifest.json) and
+[cover](../cad/v4/releases/cover-chamfer-r003/manifest.json) release records.
+
 ## Imported baseline: r176
 
 - Current shells, covers, 20 mm pitch center keypad, battery carrier and three MCU retention parts.

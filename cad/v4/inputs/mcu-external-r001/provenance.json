@@ -1,0 +1,25 @@
+{
+  "source": {
+    "path": "cad/v4/build/internal-mcu-r001-cold-01/mcu-tools/InternalMCUTools.FCStd",
+    "source": "cad/v4/inputs/current-case-source-r001/data/97f121cd67b8744a2c826a08c6b376d8f149bbf343a54039f98c4e780325627a.FCStd",
+    "sha256": "97f121cd67b8744a2c826a08c6b376d8f149bbf343a54039f98c4e780325627a",
+    "bytes": 106148
+  },
+  "original_graph_role": "Current retained native MCU holder and unchanged electronics references. Exported as independent native construction inputs; no old file edited.",
+  "current_print_holder_sha256": "9c5041993a9fec03bfc026e982e47cf7d049d4b0d83477dbafae058b9dd5b80e",
+  "files": {
+    "InternalHolder.brep": "255ea9c0ea65c7f3452a9b5de312c54be88fb00a08f8e325b2a9f9fe0444bda0",
+    "LoweredBaseReference.brep": "71843a0aaf183e88c940b443d85dbd19fb88698084cfaf72256b421a3fac46f5",
+    "MCUBoardEnvelopeReference.brep": "9b13f168c83ecd0a4ca4a974039493c436cad62a634acdb40c234de68cc35cb9",
+    "PullingVCap.brep": "6eca34765f9005fd67cd9f4a487374ae6736968ecc2498dc0f5c48cc5ca080aa",
+    "SuperMiniBatteryWireLeftReference.brep": "4e6aecd9e943d7b5f5f268d7d680807ce748b9f5b04bb69a7f33895f71568018",
+    "SuperMiniBatteryWireRightReference.brep": "08a09ee469b8581fb29255ec7e1f2e368752d82da7b8fbf20879669978a3e080",
+    "SuperMiniEndComponentReference.brep": "ab4b9b7016026f324a4de762ece39c1cd8f6c5cf7f8931936ea2cb7d9855b3e4",
+    "SuperMiniRowWiresLeftReference.brep": "83d87bfefdb7a06015833cd4a89223d184953d41e7b0a42212b527e0af050afc",
+    "SuperMiniRowWiresRightReference.brep": "ea7bfeffb3de4ec8fd9add9fccf1f4b23fc876e2d694545091ab0cdbec23a75a",
+    "SuperMiniTopRowWiresLeftReference.brep": "c30300c23e195585ba31b3ff0701f8365335941c57acb0304f62e59162fe3578",
+    "SuperMiniTopRowWiresRightReference.brep": "6f1ab2eb9fdd0e329eddd99f5b237874d7d0eab20a16e4a6905eadea6d48f919",
+    "SuperMiniUSBMeasuredFlushReference.brep": "3f2a9987dfa700d75791e2d9b1444081da8c1e5adbb8bfb61684b15c91b9c50b",
+    "USBCableOvermoldAllowanceReference.brep": "f664f05dee185616408f07cf1c55d3aa84c3b818bf27eff0f1ceb1e874606ad3"
+  }
+}

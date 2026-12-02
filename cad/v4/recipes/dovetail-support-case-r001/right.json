@@ -1,0 +1,24 @@
+{
+  "side": "Right",
+  "parent": "wall-right",
+  "roof_area_mm2": 780.0582112499377,
+  "roof_center_mm": [
+    17.9160413477575,
+    50.16520549100573,
+    43.08816105736631
+  ],
+  "panel": "cad/v4/inputs/plain-wall-foundation-r001/CenterPanel.brep",
+  "slope_deg": 45.0,
+  "block_overlap_mm": 0.5,
+  "roof_overlap_mm": 0.2,
+  "protected_joint_tools": [
+    "cad/v4/inputs/integral-dovetail-r001/RearFemaleTool.brep",
+    "cad/v4/inputs/integral-dovetail-r001/RearMaleConstruction.brep",
+    "cad/v4/inputs/integral-dovetail-r001/RearM3InsertReference.brep",
+    "cad/v4/inputs/integral-dovetail-r001/RearM3ScrewReference.brep"
+  ],
+  "native": "scripts/v4/flare_restart/r100/parallel.py",
+  "signature": "scripts/v4/standalone_cases/r004/signature.py",
+  "validator": "scripts/v4/case_mesh/r034/validate.py",
+  "exact": "scripts/v4/case_mesh/r027/exact_intersection.py"
+}

@@ -1,0 +1,576 @@
+{
+  "native_reopened_checks_passed": true,
+  "coupons": [
+    {
+      "name": "01-Panel-front-case",
+      "source": "Right",
+      "low": [
+        26,
+        -39,
+        24
+      ],
+      "high": [
+        46,
+        -21,
+        46
+      ],
+      "purpose": "Front panel locator/recess, M2 screw bearing/driver bore and actual wider attachment",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        9.999999899999999,
+        9.999999999999993,
+        -3.552713678800501e-15
+      ]
+    },
+    {
+      "name": "02-Panel-front-mate",
+      "source": "Panel",
+      "low": [
+        25.5,
+        -33,
+        25
+      ],
+      "high": [
+        34.5,
+        -22,
+        50
+      ],
+      "purpose": "Actual front right panel peg and tapping pilot",
+      "rotation_x_deg": 172,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        39.99999989999999,
+        9.999999999999993,
+        2.842170943040401e-14
+      ]
+    },
+    {
+      "name": "03-Panel-rear-case",
+      "source": "Right",
+      "low": [
+        26,
+        26,
+        34
+      ],
+      "high": [
+        46,
+        40,
+        55
+      ],
+      "purpose": "Rear panel mount and relieved roof edge",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        58.49999979999997,
+        9.999999999999972,
+        2.842170943040401e-14
+      ]
+    },
+    {
+      "name": "04-Panel-rear-mate",
+      "source": "Panel",
+      "low": [
+        25.5,
+        27,
+        32
+      ],
+      "high": [
+        34.5,
+        38,
+        50
+      ],
+      "purpose": "Actual rear right panel peg, pilot and rear plate edge",
+      "rotation_x_deg": 172,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        88.49999979999997,
+        10.000000000000036,
+        9.237055564881302e-14
+      ]
+    },
+    {
+      "name": "05-Seam-front-left",
+      "source": "Left",
+      "low": [
+        -12,
+        -72,
+        -2
+      ],
+      "high": [
+        5.600000000000001,
+        -19,
+        37
+      ],
+      "purpose": "Front integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        106.59333480266072,
+        9.999999900000006,
+        -1.0000002959031917e-07
+      ]
+    },
+    {
+      "name": "06-Seam-front-right",
+      "source": "Right",
+      "low": [
+        0,
+        -72,
+        -2
+      ],
+      "high": [
+        12,
+        -19,
+        37
+      ],
+      "purpose": "Front integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        134.50000050466244,
+        9.999999900000006,
+        -1.0000002959031917e-07
+      ]
+    },
+    {
+      "name": "07-Seam-rear-left",
+      "source": "Left",
+      "low": [
+        -12,
+        57,
+        -2
+      ],
+      "high": [
+        5.600000000000001,
+        83,
+        48
+      ],
+      "purpose": "Rear integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        156.50000040466244,
+        9.999999899999985,
+        -1.0000000116860974e-07
+      ]
+    },
+    {
+      "name": "08-Seam-rear-right",
+      "source": "Right",
+      "low": [
+        0,
+        57,
+        -2
+      ],
+      "high": [
+        12,
+        83,
+        48
+      ],
+      "purpose": "Rear integral dovetail and M3 retaining clamp, actual mating case half",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        184.00000030466245,
+        9.999999899999985,
+        -1.0000000116860974e-07
+      ]
+    },
+    {
+      "name": "09-Cover-screw-case",
+      "source": "Right",
+      "low": [
+        151,
+        -112,
+        -2
+      ],
+      "high": [
+        169,
+        -95,
+        9
+      ],
+      "purpose": "Actual 2.5 mm blind case pilot, seat and retained material above",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        206.0000002046628,
+        9.999999899999807,
+        -1.0000000116860974e-07
+      ]
+    },
+    {
+      "name": "10-Cover-screw-mate",
+      "source": "Cover",
+      "low": [
+        151,
+        -112,
+        -5
+      ],
+      "high": [
+        169,
+        -95,
+        0
+      ],
+      "purpose": "Actual matching bottom-cover M3 countersink and 3.3 mm clearance",
+      "rotation_x_deg": 0,
+      "stl": {
+        "facets": 794,
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "duplicate_facets": 0,
+          "winding_conflicts": 0,
+          "degenerate_facets": 0,
+          "nonmanifold_vertices": 0
+        },
+        "mesh_closed": true,
+        "mesh_components": 1,
+        "self_intersection_pairs": 0,
+        "intersection_audit": {
+          "candidate_pairs": 0,
+          "actual_intersections": [],
+          "classifications": {},
+          "pairs": [],
+          "predicate": "Exact rational arithmetic on saved binary coordinates"
+        },
+        "signed_volume_mm3": 619.9718246005312,
+        "bounds_mm": [
+          [
+            1.0000005090660125e-07,
+            1.0000003669574653e-07,
+            1.0000029959655876e-07
+          ],
+          [
+            18.0,
+            16.656108856201172,
+            2.5
+          ]
+        ],
+        "section_preflight": {
+          "nominal_layer_step_mm": 0.2,
+          "layers_checked": 12,
+          "all_contours_closed_and_valid": true,
+          "layers": [
+            {
+              "z_mm": 0.17300010000029958,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.3730001000002996,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.5730001000002996,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.7730001000002997,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.9730001000002997,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.1730001000002996,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.3730001000002998,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.5730001000002998,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.7730001000002997,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.9730001000002997,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.1730001000002996,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.3730001000003,
+              "contours": 2,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            }
+          ],
+          "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+        }
+      },
+      "plate_translation_mm": [
+        234.00000010466275,
+        9.999999899999963,
+        -1.0000029959655876e-07
+      ]
+    },
+    {
+      "name": "11-Cover-tab-case",
+      "source": "Right",
+      "low": [
+        210,
+        -52,
+        -2
+      ],
+      "high": [
+        224,
+        -36,
+        8
+      ],
+      "purpose": "Actual outer-cover locating slot RightTab03",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        262.00000000466275,
+        9.999999899998251,
+        -1.000000082740371e-07
+      ]
+    },
+    {
+      "name": "12-Cover-tab-mate",
+      "source": "Cover",
+      "low": [
+        210,
+        -52,
+        -5
+      ],
+      "high": [
+        224,
+        -36,
+        0
+      ],
+      "purpose": "Actual outer-cover locating tab RightTab03",
+      "rotation_x_deg": 0,
+      "stl": {
+        "facets": 118,
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "duplicate_facets": 0,
+          "winding_conflicts": 0,
+          "degenerate_facets": 0,
+          "nonmanifold_vertices": 0
+        },
+        "mesh_closed": true,
+        "mesh_components": 1,
+        "self_intersection_pairs": 0,
+        "intersection_audit": {
+          "candidate_pairs": 0,
+          "actual_intersections": [],
+          "classifications": {},
+          "pairs": [],
+          "predicate": "Exact rational arithmetic on saved binary coordinates"
+        },
+        "signed_volume_mm3": 389.7525927298693,
+        "bounds_mm": [
+          [
+            9.999999406318238e-08,
+            1.000000082740371e-07,
+            1.0000001537946446e-07
+          ],
+          [
+            10.917316436767578,
+            16.0,
+            3.5
+          ]
+        ],
+        "section_preflight": {
+          "nominal_layer_step_mm": 0.2,
+          "layers_checked": 17,
+          "all_contours_closed_and_valid": true,
+          "layers": [
+            {
+              "z_mm": 0.17300010000001537,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.3730001000000154,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.5730001000000153,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.7730001000000155,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 0.9730001000000155,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.1730001000000154,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.3730001000000156,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.5730001000000156,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.7730001000000155,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 1.9730001000000155,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.1730001000000154,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.3730001000000156,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.5730001000000158,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.7730001000000155,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 2.9730001000000157,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 3.1730001000000154,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": 3.3730001000000156,
+              "contours": 1,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            }
+          ],
+          "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+        }
+      },
+      "plate_translation_mm": [
+        9.999999900000006,
+        70.00002650288086,
+        -1.0000001537946446e-07
+      ]
+    },
+    {
+      "name": "13-Switch-opening",
+      "source": "Right",
+      "low": [
+        108,
+        32,
+        -2
+      ],
+      "high": [
+        132,
+        57,
+        17
+      ],
+      "purpose": "Actual C4 middle switch opening, clips and sloping seating frame",
+      "rotation_x_deg": 0,
+      "stl": {
+        "unchanged_accepted_stl": true
+      },
+      "plate_translation_mm": [
+        30.91731623676756,
+        70.00002650288086,
+        -1.0000000116860974e-07
+      ]
+    }
+  ],
+  "updated_case_coupons": [
+    10,
+    12
+  ],
+  "retained_stls_unchanged": true,
+  "source_boundary": "Current native crops and STLs retained where outside the changed cover-chamfer region; exact case crops updated only on intersection.",
+  "slicing_verified": false
+}

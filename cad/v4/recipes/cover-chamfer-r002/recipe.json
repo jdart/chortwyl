@@ -1,0 +1,120 @@
+{
+  "revision": "cover-chamfer-r002",
+  "environment": {
+    "FreeCAD": [
+      "1",
+      "1",
+      "4",
+      "20260928 (Git shallow)",
+      "Unknown",
+      "2026/09/28 13:46:34",
+      "(HEAD detached at 4fd3bf320)",
+      "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+    ],
+    "OCCT": "7.8.1",
+    "Python": "3.11.14"
+  },
+  "files": [
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Center.brep",
+      "sha256": "804e660a12ff77fef7f6d80196b4b1ac538d576c0304f36db7f97ac6118b371a"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/CenterBottomCover-baseline.stl",
+      "sha256": "223f0f08474e15da59e4eebee5d193a587b1e0c23edd8b3c202cd0c167b2c6e5"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Left.brep",
+      "sha256": "f8b326cb6d0a125f124d407adbee0a6de9664663245102e1a30ed068bf8e2e58"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/LeftBottomCover-baseline.stl",
+      "sha256": "3cebe98ecc680c76bd5e85d2c55dca801842a31dcfed662efe59cb1605a08f83"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/Right.brep",
+      "sha256": "ff02f0db5cd99e0696b805fe42878cf5d6b3d9499cc9d6d8550931ec669be6ce"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/RightBottomCover-baseline.stl",
+      "sha256": "e328b9d5a99548d0f281badb427eb0935c1b71ea0d1b09ef677b334f788230f4"
+    },
+    {
+      "path": "cad/v4/inputs/cover-chamfer-r001/provenance.json",
+      "sha256": "0fa462c0d723416ba158a54ec4e43bc1f5634d4f32ec48d264babd58c1db0f29"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r001/covers.json",
+      "sha256": "2a71e57fa9ea693010a05c4100bd1b8a81cad977bf5fdc3986e5826977e11e13"
+    },
+    {
+      "path": "cad/v4/recipes/cover-chamfer-r002/covers.json",
+      "sha256": "2bff4aa38f2cfacc8d13afa5a22379c04f0c2c176f58fa470b8a9b8b85c0020b"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r003/capture.py",
+      "sha256": "736050dfb9f9c72b6718bbc0ab936942ccb1ac8ea928319b59c7ec14829edbf7"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/build.py",
+      "sha256": "7a5b8ce16e4a7bd3a1f5e1c9149895af145c629b48107fe9c328ce1b20c77e9d"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/center.py",
+      "sha256": "374d194041520990e5ddf8e1065a63130f97f0a7ee719e4ee433f73cd26c1d18"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/cold.py",
+      "sha256": "b5ff624a3ca04c7e25314930096f8b7dcc916518401aa4b08171e00664339192"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r004/declare.py",
+      "sha256": "1c96c31f3bea772ba4fd2b040b1400aea042b92d3a8bd44736ffdaed261b7d51"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/build.py",
+      "sha256": "d2daa735ea7cc88cd17f95f9cc9ccdc2868ff67b395a7e869c7044db388eff10"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/center.py",
+      "sha256": "893dae728f324d43656c421880397c24cf19eed74bf034d8a3490a90818cf758"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/cold.py",
+      "sha256": "5b9447000c0a51026e6008ef727104fd49afb1e3a57a2b1e1f3a178453ebf4e3"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/geometry.py",
+      "sha256": "83b800608bf982d53ac743c0dd7f13d65df127115b1bf953231c6098fa64faca"
+    },
+    {
+      "path": "scripts/v4/bottom_covers/r006/prepare.py",
+      "sha256": "a1dabee4e7f6548aa956104daa4f0026c38483d4007edf2a00502da387432402"
+    },
+    {
+      "path": "scripts/v4/case_mesh/r027/exact_intersection.py",
+      "sha256": "11a23740465ffb85a2339082c4c15b6bfa00426a1e0f24313f4e2bef5905f53f"
+    },
+    {
+      "path": "scripts/v4/case_mesh/r034/validate.py",
+      "sha256": "a79539920ed912e4f683779ee01227f3c609821803021bf92e411f7e42f95995"
+    },
+    {
+      "path": "scripts/v4/runner/r002/run.py",
+      "sha256": "074b44def57c35f550a255db8d10761d7968710a1a6399a3739702893810e462"
+    },
+    {
+      "path": "scripts/v4/standalone_cases/r004/signature.py",
+      "sha256": "412b38c218011c9dc398a739c7711d5b380c37c341743619bc790d9da57de9bc"
+    }
+  ],
+  "stages": [
+    {
+      "id": "covers",
+      "depends": [],
+      "code": "scripts/v4/bottom_covers/r006/build.py",
+      "parameters": "cad/v4/recipes/cover-chamfer-r002/covers.json"
+    }
+  ],
+  "source_boundary": "Original accepted unchamfered native cover solids; new 40-degree underside chamfer with 2 mm vertical depth and 2/tan(40) horizontal inset."
+}

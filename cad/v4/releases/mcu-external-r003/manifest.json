@@ -1,0 +1,209 @@
+{
+  "revision": "mcu-external-r003",
+  "files": [
+    {
+      "path": "print/cases/LeftCase.stl",
+      "source": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/LeftKeyboard.stl",
+      "sha256": "6d9d322b183b25c905dd8b7c99ac87a0ced0637d168b9d7563c0cdf1596cfdd1",
+      "previous_sha256": "6d9d322b183b25c905dd8b7c99ac87a0ced0637d168b9d7563c0cdf1596cfdd1"
+    },
+    {
+      "path": "print/cases/LeftCase.3mf",
+      "source": "cad/v4/build/mcu-external-print-r001-cold-01/projects/CaseLeft-Supports.3mf",
+      "sha256": "6b568de90ed3b674a948bda6c557a4eec30a58f4ddd68b91a306838b304c5170",
+      "previous_sha256": "fb132b19dbffb41759b3f73a0e43cd2bf563d94b9c3f63f6946cbcd6825bb98e"
+    },
+    {
+      "path": "print/cases/RightCase.stl",
+      "source": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/RightKeyboard.stl",
+      "sha256": "e01d18a327d434fbbb5e810f3cc9e6ba75e54b544e10bb19694ec4be71837da6",
+      "previous_sha256": "2fd7cb2a884036705efb686d1a9278c4f551145f8a8c9c10d20eae5c603e7cf0"
+    },
+    {
+      "path": "print/cases/RightCase.3mf",
+      "source": "cad/v4/build/mcu-external-print-r001-cold-01/projects/CaseRight-Supports.3mf",
+      "sha256": "b63b30c825d16c7d97af925d028f81c6bbef1bb4b89c59ae23e1d882f092199b",
+      "previous_sha256": "dc8c8b8f64e29438e387cb0e0fd3daef7e6dc62e3a44c4623327f4b097068bbb"
+    },
+    {
+      "path": "print/parts/InternalMCUHolder.stl",
+      "source": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/InternalMCUHolder.stl",
+      "sha256": "f3093f95ea02bf5231a308a57b2c4a53af7fa63eb5122cd178873ee5a225b38a",
+      "previous_sha256": "9c5041993a9fec03bfc026e982e47cf7d049d4b0d83477dbafae058b9dd5b80e"
+    },
+    {
+      "path": "print/fitment/FitmentCoupons.3mf",
+      "source": "cad/v4/build/mcu-external-kit-r001-cold-01/coupons/FitmentCoupons.3mf",
+      "sha256": "4ee5eed8b17dd404951378c93be30c43a5cadc4d10175886998a2d044bcfddca",
+      "previous_sha256": "6f64bb5ec44385e6106c02fde943d7136d1ab9540a7a53dd927d3bd42b822789"
+    }
+  ],
+  "unchanged_print_files": {
+    "print/fitment/PlateLayout.png": "3ff58cdb18e16db90da2d53ac00ecd73bb4af3bc46bb168620a47315af2894be",
+    "print/fitment/mcu-exterior/01-Case-wall.stl": "f4a09b968cdbbb8663c9ab709e62780961b188120b0bc22f20e6be587819325b",
+    "print/fitment/mcu-exterior/02-Holder-receiver.stl": "533db80d5819f31f311827dde1fbea17fa0e295e8df5088ab6063f43bb92631e",
+    "print/fitment/mcu-exterior/MCUMountCoupons.3mf": "8319fed3927ff2422b5d7ab694c0b6afe3a9a45ed9507158a679fda7b130eb64",
+    "print/fitment/mcu-exterior/PrintOrientation.png": "55a3957f326a7620f56e96ac497947fc66cf94fae1c186283519408a5ba9de74",
+    "print/fitment/pointed-dovetail-r001/MaleCoupon.stl": "9cf542a7f5c5895c6da80f11f5104c40f9fc3404d486b74ce0a98bc74ada15a8",
+    "print/fitment/pointed-dovetail-r001/PeakedDovetailCoupon.3mf": "735de0bc82994bcdda1bd55320558ea613bc21774963359dbdaab700db05b1c3",
+    "print/fitment/pointed-dovetail-r001/SocketCoupon.stl": "2d347f7d7e10aa6094d7a972e807677019f7de72ed5ccf5ffa260c5b3121f2a0",
+    "print/fitment/stl/01-Panel-front-case.stl": "ce0c3ec420adf74565a242a981ae4dd6e88b80295dbf82454314e79b6507778e",
+    "print/fitment/stl/02-Panel-front-mate.stl": "2d2a0787fa5d18189cbd4bed5c28bb58ae03e900e203b271cb55978b232c8299",
+    "print/fitment/stl/03-Panel-rear-case.stl": "9035635473fbb61e99c31c867f43382748974f9071be03bb3b85e8796022df90",
+    "print/fitment/stl/04-Panel-rear-mate.stl": "7826d36b60d3cb0e128d1c15621081ed208185239782f5ab301072f26a90035f",
+    "print/fitment/stl/05-Seam-front-left.stl": "20449def1c8ed8174183e1713e582dfe8a54be0a7be4edafb6735ce5559ab536",
+    "print/fitment/stl/06-Seam-front-right.stl": "4886fac47f74f203041838ed8ec32875e5824ffecd3789989e52a8eec139aa5d",
+    "print/fitment/stl/07-Seam-rear-left.stl": "91c0f0b38d4e49a3e3e60213d8519f9cb46abd4a263d4ae78b17936a8874c31f",
+    "print/fitment/stl/08-Seam-rear-right.stl": "7db828c5cdd168066fd5470388f2ea589b5be95490070fb27c1967a3a91435bc",
+    "print/fitment/stl/09-Cover-screw-case.stl": "dd6d0fb25bb1de5ac0fdc40b45834fa38577fb304cd96c8fecaee6f33ec60eae",
+    "print/fitment/stl/10-Cover-screw-mate.stl": "863dbcf082f7d4b82253e2f17c487290b95a71e3e6a788b9c91b111e7bd322e3",
+    "print/fitment/stl/11-Cover-tab-case.stl": "00592ad3221037283a35618f7045d7b287a0bfb7139c20c13047dd0af7fe8aa6",
+    "print/fitment/stl/12-Cover-tab-mate.stl": "e71f587cf59773bad0d66409b39ec601094329287417f8d873790abec3a23130",
+    "print/fitment/stl/13-Switch-opening.stl": "870b829b446970c7a765fda6dd8f4664e18c8fdbbf4ea4f7e257b1c90f9fbc8c",
+    "print/parts/BatteryCarrier.stl": "9eec203ff2e9107a8862f67ce639bf49081841a2f327ab8f7e608b304255678e",
+    "print/parts/CenterBottomCover.stl": "223f0f08474e15da59e4eebee5d193a587b1e0c23edd8b3c202cd0c167b2c6e5",
+    "print/parts/CenterPanel.stl": "1b4b56ac99f30dcd6ca9c6ee3823fd319efd0d31f7450e012e8006c79a816801",
+    "print/parts/LeftBottomCover.stl": "3cebe98ecc680c76bd5e85d2c55dca801842a31dcfed662efe59cb1605a08f83",
+    "print/parts/MCUCap.stl": "f7db92620d67ba3b5621e3d009164774de530112588adccdb416b12b9fe29726",
+    "print/parts/RightBottomCover.stl": "e328b9d5a99548d0f281badb427eb0935c1b71ea0d1b09ef677b334f788230f4"
+  },
+  "current_native": {
+    "Left": "cad/v4/build/mcu-external-r003-cold-01/ramp-left/Case.FCStd",
+    "Right": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Case.FCStd"
+  },
+  "holder_native": "cad/v4/build/mcu-external-r003-cold-01/mcu-right/Holder.FCStd",
+  "assembly_native": "cad/v4/reviews/mcu-external-r003/CasePair.FCStd",
+  "verified_recipe": {
+    "path": "cad/v4/recipes/mcu-external-case-r003/recipe.json",
+    "sha256": "9e97a50b1475c6dc6d6cccafdbff84ec69366fc5eb1a6a106ef5adb1db40ccfa"
+  },
+  "stages_per_half": {
+    "Left": 4,
+    "Right": 5
+  },
+  "elapsed_seconds": 789.155999999959,
+  "screws": "Two M2x8 countersunk for the right MCU holder, entering from rear exterior",
+  "package_audit": {
+    "print/cases/LeftCase.3mf": {
+      "globally_unique_object_ids": true,
+      "component_and_build_references_resolved": true,
+      "mesh_triangle_counts": [
+        0,
+        59102,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "print/cases/RightCase.3mf": {
+      "globally_unique_object_ids": true,
+      "component_and_build_references_resolved": true,
+      "mesh_triangle_counts": [
+        0,
+        59132,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "print/fitment/FitmentCoupons.3mf": {
+      "globally_unique_object_ids": true,
+      "component_and_build_references_resolved": true,
+      "mesh_triangle_counts": [
+        1516,
+        960,
+        1732,
+        960,
+        1478,
+        1374,
+        1422,
+        1818,
+        1418,
+        918,
+        88,
+        208,
+        214,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "print/fitment/mcu-exterior/MCUMountCoupons.3mf": {
+      "globally_unique_object_ids": true,
+      "component_and_build_references_resolved": true,
+      "mesh_triangle_counts": [
+        1464,
+        712,
+        0,
+        0
+      ]
+    },
+    "print/fitment/pointed-dovetail-r001/PeakedDovetailCoupon.3mf": {
+      "globally_unique_object_ids": true,
+      "component_and_build_references_resolved": true,
+      "mesh_triangle_counts": [
+        0,
+        0,
+        32,
+        382
+      ]
+    }
+  },
+  "physical_fit_verified": false,
+  "new_slicing_verified": false
+}

@@ -1,0 +1,499 @@
+{
+  "native_reopened_checks_passed": true,
+  "covers": [
+    {
+      "side": "Left",
+      "chamfer_mm": 2.0,
+      "angle_degrees": 40.0,
+      "angle_reference": "Underside plane",
+      "horizontal_inset_mm": 2.38350718518842,
+      "remaining_straight_rim_mm": 0.5,
+      "excluded_internal_seam_x_mm": [
+        -82.15
+      ],
+      "preserved_interface_faces": 49,
+      "source_maximum_tolerance_mm": 0.000150426169859,
+      "new_maximum_tolerance_mm": 0.00449769531698209,
+      "construction": {
+        "method": "Native unequal-leg chamfer; horizontal inset measured on underside reference face"
+      },
+      "removed_native_volume_mm3": 1040.723168758297,
+      "stl": {
+        "facets": 5262,
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "duplicate_facets": 0,
+          "winding_conflicts": 0,
+          "degenerate_facets": 0,
+          "nonmanifold_vertices": 0
+        },
+        "mesh_closed": true,
+        "mesh_components": 1,
+        "self_intersection_pairs": 0,
+        "intersection_audit": {
+          "candidate_pairs": 0,
+          "actual_intersections": [],
+          "classifications": {},
+          "pairs": [],
+          "predicate": "Exact rational arithmetic on saved binary coordinates"
+        },
+        "signed_volume_mm3": 56055.697613794975,
+        "bounds_mm": [
+          [
+            -220.91839599609375,
+            -111.73052215576172,
+            -4.5
+          ],
+          [
+            -82.1500015258789,
+            91.9905776977539,
+            -1.0
+          ]
+        ],
+        "section_preflight": {
+          "nominal_layer_step_mm": 0.2,
+          "layers_checked": 17,
+          "all_contours_closed_and_valid": true,
+          "layers": [
+            {
+              "z_mm": -4.327,
+              "contours": 26,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -4.127,
+              "contours": 26,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.9269999999999996,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.7269999999999994,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.5269999999999992,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.326999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.126999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.9269999999999987,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.7269999999999985,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.5269999999999984,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.326999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.126999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.9269999999999978,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.7269999999999976,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.5269999999999975,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.3269999999999973,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.1269999999999971,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            }
+          ],
+          "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+        }
+      }
+    },
+    {
+      "side": "Center",
+      "chamfer_mm": 2.0,
+      "angle_degrees": 40.0,
+      "angle_reference": "Underside plane",
+      "horizontal_inset_mm": 2.38350718518842,
+      "remaining_straight_rim_mm": 0.5,
+      "excluded_internal_seam_x_mm": [
+        -81.85,
+        81.85
+      ],
+      "preserved_interface_faces": 64,
+      "source_maximum_tolerance_mm": 0.000121843476684,
+      "new_maximum_tolerance_mm": 0.00023726912289854152,
+      "construction": {
+        "method": "Native joined-curve auxiliary bevel envelope, intersected with original cover; all source material above the bevel retained",
+        "sampled_bidirectional_outline_gap_mm": 2.838537993710328e-07,
+        "construction_budget_mm": 0.005
+      },
+      "removed_native_volume_mm3": 926.350771964746,
+      "stl": {
+        "facets": 5038,
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "duplicate_facets": 0,
+          "winding_conflicts": 0,
+          "degenerate_facets": 0,
+          "nonmanifold_vertices": 0
+        },
+        "mesh_closed": true,
+        "mesh_components": 1,
+        "self_intersection_pairs": 0,
+        "intersection_audit": {
+          "candidate_pairs": 0,
+          "actual_intersections": [],
+          "classifications": {},
+          "pairs": [],
+          "predicate": "Exact rational arithmetic on saved binary coordinates"
+        },
+        "signed_volume_mm3": 66036.21392365919,
+        "bounds_mm": [
+          [
+            -81.8499984741211,
+            -88.78553009033203,
+            -4.5
+          ],
+          [
+            81.8499984741211,
+            90.65217590332031,
+            -1.0
+          ]
+        ],
+        "section_preflight": {
+          "nominal_layer_step_mm": 0.2,
+          "layers_checked": 17,
+          "all_contours_closed_and_valid": true,
+          "layers": [
+            {
+              "z_mm": -4.327,
+              "contours": 29,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -4.127,
+              "contours": 29,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.9269999999999996,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.7269999999999994,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.5269999999999992,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.326999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.126999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.9269999999999987,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.7269999999999985,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.5269999999999984,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.326999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.126999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.9269999999999978,
+              "contours": 11,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.7269999999999976,
+              "contours": 11,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.5269999999999975,
+              "contours": 11,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.3269999999999973,
+              "contours": 11,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.1269999999999971,
+              "contours": 11,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            }
+          ],
+          "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+        }
+      }
+    },
+    {
+      "side": "Right",
+      "chamfer_mm": 2.0,
+      "angle_degrees": 40.0,
+      "angle_reference": "Underside plane",
+      "horizontal_inset_mm": 2.38350718518842,
+      "remaining_straight_rim_mm": 0.5,
+      "excluded_internal_seam_x_mm": [
+        82.15
+      ],
+      "preserved_interface_faces": 49,
+      "source_maximum_tolerance_mm": 0.000150426169859,
+      "new_maximum_tolerance_mm": 0.00449769533668392,
+      "construction": {
+        "method": "Native unequal-leg chamfer; horizontal inset measured on underside reference face"
+      },
+      "removed_native_volume_mm3": 1047.267630485905,
+      "stl": {
+        "facets": 5240,
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "duplicate_facets": 0,
+          "winding_conflicts": 0,
+          "degenerate_facets": 0,
+          "nonmanifold_vertices": 0
+        },
+        "mesh_closed": true,
+        "mesh_components": 1,
+        "self_intersection_pairs": 0,
+        "intersection_audit": {
+          "candidate_pairs": 0,
+          "actual_intersections": [],
+          "classifications": {},
+          "pairs": [],
+          "predicate": "Exact rational arithmetic on saved binary coordinates"
+        },
+        "signed_volume_mm3": 56055.712989998865,
+        "bounds_mm": [
+          [
+            82.1500015258789,
+            -111.73052215576172,
+            -4.5
+          ],
+          [
+            220.91839599609375,
+            91.9905776977539,
+            -1.0
+          ]
+        ],
+        "section_preflight": {
+          "nominal_layer_step_mm": 0.2,
+          "layers_checked": 17,
+          "all_contours_closed_and_valid": true,
+          "layers": [
+            {
+              "z_mm": -4.327,
+              "contours": 26,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -4.127,
+              "contours": 26,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.9269999999999996,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.7269999999999994,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.5269999999999992,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.326999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -3.126999999999999,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.9269999999999987,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.7269999999999985,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.5269999999999984,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.326999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -2.126999999999998,
+              "contours": 5,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.9269999999999978,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.7269999999999976,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.5269999999999975,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.3269999999999973,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            },
+            {
+              "z_mm": -1.1269999999999971,
+              "contours": 8,
+              "closed_and_valid": true,
+              "collapsed_numeric_segments": 0
+            }
+          ],
+          "scope": "Geometric horizontal sections of the exact STL; not printer-specific G-code or physical print validation."
+        }
+      }
+    }
+  ],
+  "source_boundary": "Exact accepted native cover solids with baseline tessellations identical to current print triangles; no STL conversion or reconstruction from primitives.",
+  "scope": "Two millimeter deep, 40-degree underside exposed-perimeter chamfers; internal panel splits remain square. Top seats, screw seats/bores and locating tabs preserved. No case or production print edits. Physical fit, stiffness and slicing unverified.",
+  "new_geometry_budget_mm": 0.005,
+  "input_tolerances_reset": false,
+  "mesh_repairs_used": false
+}
