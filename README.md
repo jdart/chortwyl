@@ -16,7 +16,7 @@ Quantities are for one keyboard.
 | ---: | --- | --- |
 | 1 | SuperMini MCU board | The right-case holder is designed for this board. [MCU mount fit test](print/fitment/mcu-exterior/README.md) |
 | 12 | M3 × 8 mm countersunk self-tapping screws | Four per bottom cover, including the center cover. [Cover fit test](print/fitment/cover-chamfer/README.md) |
-| 2 | M3 × 10 mm machine screws | One at the front seam and one at the rear seam. Optional for a dry fit. [Seam fit tests](print/fitment/README.md) |
+| 2 | M3 machine screws, 10 mm or slightly longer | One at the front seam and one at the rear seam. Optional for a dry fit. [Seam fit tests](print/fitment/README.md) |
 | 2 | Voron-style M3 brass heat-set inserts, 5 mm outer diameter × 4 mm long | One in the left case half at each seam. Optional for a dry fit. [Voron insert dimensions](https://www.vorondesign.com/voron_downdraft) |
 | 2 | M2 × 8 mm countersunk screws | Secure the MCU holder through the rear wall from outside the right case. [MCU mount fit test](print/fitment/mcu-exterior/README.md) |
 | 4 | M2 × 6 mm countersunk self-tapping screws | Center panel. The length and head style come from the [earlier assembly guide](docs/assembly.md). The [V4 fitment guide](print/fitment/README.md) specifies M2. |
