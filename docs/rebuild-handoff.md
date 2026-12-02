@@ -4,7 +4,7 @@ Prepared 26 October 2026. This is an internal working handoff for continuing the
 
 ## Start here
 
-The owner likes the keyboard's general shape and layout but wants smoother, more organic integration of the keywells, thumb surrounds, palm surrounds and outer case. Local patching has produced awkward ridges, converging wedges, thin joins and a complicated surface network. Several Fiverr designers were contacted, but no agreement has been reached.
+The owner likes the keyboard's general shape and layout but wants smoother, more organic integration of the keywells, thumb surrounds, palm surrounds and outer case. Local patching has produced awkward ridges, converging wedges, thin joins and a complicated surface network.
 
 The agreed next direction is a **controlled rebuild of the surrounding shell**, preserving established functional geometry. Do not restart the entire keyboard layout or immediately replace the complete enclosure. First demonstrate the approach on **one thumb–palm–outer-wall junction**, then assess whether to extend it around the shell.
 
@@ -12,7 +12,7 @@ Read, in order:
 
 1. `AGENTS.md` and `README.md`.
 2. This handoff and `docs/design-status.md` (later entries supersede earlier historical descriptions).
-3. `docs/requirements/Requirements.txt` and `docs/photos/Photo_index.txt`.
+3. `docs/requirements/Requirements.txt`.
 4. The actual current native model, `cad/Keyboard.FCStd`.
 
 A suitable opening instruction for the new session is:
@@ -33,13 +33,12 @@ The local repository is the existing `chortwyl` workspace, backed by the private
 | `print/stl/holders/` | MCU cradle, USB clamp, end keeper and battery carrier |
 | `print/tests/` and `cad/tests/` | Separate experiments and fit-test assemblies |
 | `docs/requirements/` | Original CAD designer brief, Word and plain text |
-| `docs/photos/` | Nine original prototype photographs and caption index |
 | `cad/changes/` | Definitions/audits for accepted local geometry changes |
 | `scripts/` | Current portable checks, local modifications and test generators |
 | `local-archive/` | Ignored local fallbacks and legacy workspace; not a build dependency to assume exists on a fresh clone |
 | `dist/` | Ignored generated artifacts; old ZIPs may still exist but do not generate new ones without request |
 
-The original GitHub release `baseline-r176` and the Fiverr handoff prepared on 24 October are **older snapshots**. They do not include the later flush palm undersides or production 0.5 mm palm slits. Do not take their full-history model or STEP files as the current master.
+The original GitHub release `baseline-r176` predates the flush palm undersides and production 0.5 mm palm slits. Use `cad/Keyboard.FCStd` as the editing master for this handoff.
 
 Firmware is an independent repository, https://github.com/jdart/chortwyl-zmk-config, in sibling `../chortwyl-zmk-config/`. Unrelated modeling projects are in sibling `../modeling/`. Do not modify either as a side effect of this rebuild.
 
@@ -93,23 +92,9 @@ Specific owner requests:
 
 No numerical wall-thickness target or final surface radii have been agreed for the rebuild. Measure the baseline and propose targets based on the local function and intended print setup; do not silently thin critical roots to achieve a fair surface.
 
-## Photo guide
+## Earlier prototype observations
 
-These are photographs of an **earlier physical prototype**. They identify the owner's aesthetic and printability concerns; they do not prove every pictured hole still exists in today's CAD. The original images are unmarked. Captions in `docs/photos/Photo_index.txt` record the explanations given with the owner's marked-up chat images.
-
-| Reference | What to inspect |
-| --- | --- |
-| P01 | Short underside wall not joining the roof; wall/cover-lip overhang; palm underside (the recess has since been filled in current CAD) |
-| P02 | Broad internal overhang and two unintended fins near thumb PCB space |
-| P03 | Palm rim fillet-to-flat transition |
-| P04 | Unwanted bump and clunky thumb/keypad/outer-shell convergence |
-| P05 | Abrupt rear thumb-wall wedge into adjacent keywell |
-| P06 | Literal palm-rim hole and awkward neighboring blend; inspect current geometry before claiming it remains |
-| P07 | Thumb/palm/outer-wall valley; locally lowering the outer wall was an option to explore |
-| P08 | Another view of P06, not a separate defect |
-| P09 | Rear thumb-wall slope and clearance; owner accepted the later thumb coupon's slicer preview, so do not reopen a presumed unfixed thumb-void repair solely from this old image |
-
-Start with P04/P05/P07 for the first region. Read P01/P02 to avoid making the underside worse while improving the visible skin.
+For the first region, inspect the bump at the thumb and center-keypad junction, the rear thumb-wall wedge into the keywell, and the valley where the thumb surround, palm rim and outer wall meet. Check the short underside wall's attachment to the roof, the cover-lip overhang and the fins near the thumb PCB. Inspect the palm rim and adjacent blend in the current CAD to see whether the earlier opening persists. The owner accepted the later thumb coupon's slicer preview.
 
 ## First rebuild task and review gates
 

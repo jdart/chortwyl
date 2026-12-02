@@ -49,7 +49,7 @@ After slicer review, a palm-only variant was added: `print/tests/palm-lift/Palm-
 
 Both palm underside pockets are filled by 1 mm down to native Z=-2 (the existing bed-contact plane). The upper palm seating surfaces and bottom covers are unchanged. Named extrusion profiles and fill features are retained inside the native source; the base shell includes the fill as an overlapping construction solid, consistent with existing source construction. Production STL base components were locally united with the fill; all other source mesh chunks are byte-identical. Added material is approximately 6444.73 mm3 per side. Native checks found no removed material or bottom-cover interference. Mesh closure checks passed for the altered base chunks. Slicing, physical fit and lifting behavior remain untested.
 
-Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller palm test with the rear stock removed and underside recess filled. The older `-trimmed.stl` remains the recessed control. The larger test file now follows the filled production shell. The frozen r176 baseline manifest intentionally differs from the current model and shell STLs; use `scripts/check_current.py` for current hashes. The original GitHub release/Fiverr ZIP remains the earlier snapshot and has not been silently replaced.
+Use `print/tests/palm-lift/Palm-lift-test-left-flat-bottom.stl` for the smaller palm test with the rear stock removed and underside recess filled. The older `-trimmed.stl` remains the recessed control. The larger test file now follows the filled production shell. The frozen r176 baseline manifest identifies the original GitHub release. Use `scripts/check_current.py` for the current model and shell STL hashes.
 
 ## Palm wall slit experiment
 
@@ -77,7 +77,7 @@ At the owner's direction, one 0.5 mm vertical relief slit is applied to the oute
 
 Native spatial differences found no added material and no removal outside the slot regions. Bottom-cover interference is zero; covers and fasteners are unchanged. Altered mesh components are closed after float32 export, all untouched chunks are byte-identical, and first-layer contact area is unchanged. These checks are not full-shell slicing or a guarantee of reduced lifting. The legacy native shell's mass properties are unstable under boolean operations; validation used spatial differences instead of a raw before/after volume subtraction. The native model retains named slot tools and pre-cut feature snapshots; it remains a compound construction model.
 
-Earlier palm and silhouette test generators stay pinned to the pre-slit source at Git revision `e88dac3`, retrieved from history if the current shell differs, so old controls do not silently inherit production changes. The existing GitHub baseline release/Fiverr handoff remains the older snapshot; `dist/chortwyl-print-set.zip` is regenerated from the current production STLs.
+Earlier palm and silhouette test generators stay pinned to the pre-slit source at Git revision `e88dac3`, retrieved from history if the current shell differs, so old controls do not silently inherit production changes. The GitHub baseline release documents the earlier snapshot. The generated `dist/chortwyl-print-set.zip` uses the current production STLs.
 
 ## Newer MCU mount fit coupon, 26 October 2026
 

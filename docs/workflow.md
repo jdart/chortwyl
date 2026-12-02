@@ -2,7 +2,7 @@
 
 ## Sources and outputs
 
-Edit `cad/Keyboard.FCStd`, not a dated checkpoint or an STL. The reference file is for clearance inspection. Update requirements in Word and synchronize `Requirements.txt` when scope changes. Photos belong in `docs/photos/`; avoid duplicate copies of the same evidence.
+Edit `cad/Keyboard.FCStd`, not a dated checkpoint or an STL. The reference file is for clearance inspection. Update requirements in Word and synchronize `Requirements.txt` when scope changes.
 
 The requirements brief describes the downloadable handoff bundle's numbered folders. In this repository the equivalent files live under `cad/`, `print/stl/` and `docs/`; the release bundle retains the brief's folder names.
 

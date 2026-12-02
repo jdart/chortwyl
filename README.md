@@ -40,7 +40,6 @@ For a fresh session continuing the organic shell redesign, read [the rebuild han
 | `print/stl/` | Nine r176 printable parts, separately placed for printing, in millimeters |
 | `print/tests/` | Separate test pieces, including the left palm bed-lift test |
 | `docs/requirements/` | CAD designer brief in Word and plain text |
-| `docs/photos/` | Nine reference photographs and their index |
 | `docs/design-status.md` | Baseline, pending changes and validation limits |
 | `docs/assembly.md` | Hardware and print notes |
 | `docs/workflow.md` | How to edit, validate, commit and publish |
@@ -66,7 +65,7 @@ No license is granted by this initial private import. Review third-party design 
 
 ## Local folders outside version control
 
-- `dist/`: generated print/STEP bundles and the current Fiverr handoff ZIP.
+- `dist/`: generated print and STEP bundles.
 - `local-archive/`: two MCU recovery ZIPs, cleanup logs and `legacy-workspace/` for old references, layouts and experimental scripts.
 - The sibling `../modeling/` folder contains unrelated modeling projects.
 

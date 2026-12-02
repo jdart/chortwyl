@@ -127,4 +127,4 @@ Photo references 7 to 8
 Photo reference 9
 
 
-See 05_Photos/Photo_index.txt for the full numbered photo descriptions.
+See the earlier prototype observations in ../rebuild-handoff.md.
